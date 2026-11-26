@@ -1,11 +1,21 @@
 import {describe,it,expect} from 'vitest';
 import {createDeck} from '../cheers/cheersCards';
-import {chooseDealer,createHigherLowerGame,guessRank,isRankComplete,nextHigherLowerRound,rankValue} from './higherLowerGameLogic';
+import {RANKS} from '../cheers/cheersTypes';
+import {chooseDealer,createHigherLowerGame,dismissDealerChange,END_GAME_PENALTY_SIPS,guessRank,isRankComplete,nextHigherLowerRound,rankValue} from './higherLowerGameLogic';
 import type {Player} from '../cheers/cheersTypes';
 
 const players:Player[]=['a','b','c'].map(id=>({id,name:id,gender:'unspecified'}));
 const orderedDeck=()=>createDeck();
 const startedGame=()=>chooseDealer({...createHigherLowerGame(players,()=>0),deck:orderedDeck()},0);
+const finishRound=(game:ReturnType<typeof startedGame>,result:'right'|'rightSecond'|'wrong')=>{
+ const rank=game.currentCard!.rank;
+ if(result==='right')return guessRank(game,rank);
+ const firstWrong=RANKS.find(candidate=>candidate!==rank)!;
+ const first=guessRank(game,firstWrong);
+ if(result==='rightSecond')return guessRank(first,rank);
+ const secondWrong=RANKS.find(candidate=>candidate!==rank&&candidate!==firstWrong)!;
+ return guessRank(first,secondWrong);
+};
 
 describe('Higher or Lower logic',()=>{
  it('starts with a hidden first card and no revealed cards',()=>{
@@ -50,7 +60,41 @@ describe('Higher or Lower logic',()=>{
   const game={...startedGame(),revealedCards:tens,currentCard:createDeck().find(card=>card.rank==='2')!};
   expect(guessRank(game,'10')).toBe(game);
  });
- it('rotates the dealer and keeps playing until all 52 unique cards are revealed',()=>{
+ it('keeps the dealer for two correct cards and rotates on the third',()=>{
+  let game=startedGame();
+  for(let i=1;i<=2;i++){
+   game=nextHigherLowerRound(finishRound(game,'right'));
+   expect(game).toMatchObject({dealerIndex:0,guessStreak:'right',guessStreakCount:i});
+  }
+  game=nextHigherLowerRound(finishRound(game,'right'));
+  expect(game).toMatchObject({dealerIndex:1,guessStreak:null,guessStreakCount:0,dealerChanged:true});
+  expect(dismissDealerChange(game)).toMatchObject({dealerIndex:1,dealerChanged:false});
+ });
+ it('resets a wrong streak when a card is guessed correctly',()=>{
+  let game=startedGame();
+  game=nextHigherLowerRound(finishRound(game,'wrong'));
+  game=nextHigherLowerRound(finishRound(game,'wrong'));
+  expect(game).toMatchObject({dealerIndex:0,guessStreak:'wrong',guessStreakCount:2});
+  game=nextHigherLowerRound(finishRound(game,'rightSecond'));
+  expect(game).toMatchObject({dealerIndex:0,guessStreak:'right',guessStreakCount:1});
+ });
+ it('rotates the dealer after three consecutive wrong cards',()=>{
+  let game=startedGame();
+  for(let i=1;i<=3;i++){
+   game=nextHigherLowerRound(finishRound(game,'wrong'));
+   if(i<3)expect(game).toMatchObject({dealerIndex:0,guessStreak:'wrong',guessStreakCount:i});
+  }
+  expect(game).toMatchObject({dealerIndex:1,guessStreak:null,guessStreakCount:0});
+ });
+ it('keeps the last dealer when the final card completes a streak of three',()=>{
+  const game={...startedGame(),deck:[],guessStreak:'right' as const,guessStreakCount:2};
+  const finished=nextHigherLowerRound(finishRound(game,'right'));
+  expect(finished).toMatchObject({phase:'over',dealerIndex:0,dealerChanged:false});
+ });
+ it('sets the final dealer punishment to 10 sips',()=>{
+  expect(END_GAME_PENALTY_SIPS).toBe(10);
+ });
+ it('rotates the dealer every three consecutive correct cards while revealing all 52 unique cards',()=>{
   let game=chooseDealer({...createHigherLowerGame(players,()=>0),deck:orderedDeck()},0);
   const seen=new Set<string>();
   for(let i=0;i<52;i++){
@@ -59,7 +103,7 @@ describe('Higher or Lower logic',()=>{
    current.revealedCards.forEach(card=>seen.add(card.id));
    if(i<51){
     game=nextHigherLowerRound(current);
-    expect(game.dealerIndex).toBe((i+1)%players.length);
+    expect(game.dealerIndex).toBe(Math.floor((i+1)/3)%players.length);
    }else{
     game=nextHigherLowerRound(current);
    }
