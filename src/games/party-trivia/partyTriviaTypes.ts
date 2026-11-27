@@ -10,8 +10,8 @@ export const TRIVIA_CATEGORIES = [
 ] as const;
 
 export type TriviaCategory = typeof TRIVIA_CATEGORIES[number];
-export type TriviaDifficulty = 'easy' | 'medium' | 'hard' | 'mixed';
-export type QuestionDifficulty = Exclude<TriviaDifficulty, 'mixed'>;
+export type TriviaDifficulty = 'easy' | 'normal' | 'hard';
+export type QuestionDifficulty = 'easy' | 'medium' | 'hard';
 export type TriviaMode = 'players' | 'teams';
 export type TriviaImageType = 'flag' | 'outline' | 'landmark' | 'natural_landmark' | 'map' | 'country-outline' | 'animal' | 'other';
 

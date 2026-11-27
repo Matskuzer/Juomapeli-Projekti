@@ -21,6 +21,6 @@ export type GameEvent=
 export interface GameState{
  players:Player[];playerOrder:string[];turn:number;deck:Card[];usedCards:Card[];
  currentCard:Card|null;activeRules:string[];activePartners:[string,string][];
- activeQuestionMaster:string|null;kingMode:KingMode;
+ activeQuestionMaster:string|null;kingMode:KingMode;shoutWord:string;
  status:'playing'|'over';kingCount:number;aceCount:number;reactionTimes:Record<string,number>;event:GameEvent|null;
 }

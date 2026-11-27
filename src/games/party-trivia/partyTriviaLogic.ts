@@ -73,6 +73,11 @@ function shuffle<T>(items: T[], random: () => number): T[] {
   return shuffled;
 }
 
+// Setup difficulty is independent of each question's original difficulty label.
+export function matchesTriviaDifficulty(question: TriviaQuestion, difficulty: TriviaDifficulty): boolean {
+  return difficulty === 'normal' || question.difficulty === 'medium' || question.difficulty === difficulty;
+}
+
 export function getAvailableQuestionCount(
   bank: readonly TriviaQuestion[],
   categories: readonly TriviaCategory[],
@@ -82,7 +87,7 @@ export function getAvailableQuestionCount(
   const seen = new Set<string>();
   return bank.filter(isValidQuestion).filter(question => {
     if (seen.has(question.id) || !categories.includes(question.category)) return false;
-    if (difficulty !== 'mixed' && question.difficulty !== difficulty) return false;
+    if (!matchesTriviaDifficulty(question, difficulty)) return false;
     seen.add(question.id);
     return true;
   }).length;
@@ -97,14 +102,25 @@ export function createTriviaSession(
   const seen = new Set<string>();
   const matchingQuestions = bank.filter(isValidQuestion).filter(question => {
     if (seen.has(question.id) || !selectedCategories.has(question.category)) return false;
-    if (setup.difficulty !== 'mixed' && question.difficulty !== setup.difficulty) return false;
+    if (!matchesTriviaDifficulty(question, setup.difficulty)) return false;
     seen.add(question.id);
     return true;
   });
   if (!matchingQuestions.length || setup.questionCount < 1) return null;
 
-  const questions: SessionQuestion[] = shuffle(matchingQuestions, random)
-    .slice(0, Math.floor(setup.questionCount))
+  const count = Math.min(matchingQuestions.length, Math.floor(setup.questionCount));
+  let selectedQuestions: ValidTriviaQuestion[];
+  if (setup.difficulty !== 'normal') {
+    const primary = shuffle(matchingQuestions.filter(question => question.difficulty === setup.difficulty), random);
+    const medium = shuffle(matchingQuestions.filter(question => question.difficulty === 'medium'), random);
+    // Fill shortages from the other allowed pool without repeats.
+    const ratio = setup.difficulty === 'easy' ? 0.7 : 0.6;
+    const primaryCount = Math.min(primary.length, Math.max(Math.round(count * ratio), count - medium.length));
+    selectedQuestions = shuffle([...primary.slice(0, primaryCount), ...medium.slice(0, count - primaryCount)], random);
+  } else {
+    selectedQuestions = shuffle(matchingQuestions, random).slice(0, count);
+  }
+  const questions: SessionQuestion[] = selectedQuestions
     .map(question => {
       const answerOrder = shuffle([0, 1, 2, 3], random);
       const answers: SessionQuestion['answers'] = [

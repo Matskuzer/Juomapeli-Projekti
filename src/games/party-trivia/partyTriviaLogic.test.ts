@@ -28,14 +28,14 @@ const bank: TriviaQuestion[] = [
 describe('Party Trivia question selection', () => {
   it('loads all Party Trivia banks and filters their questions', () => {
     expect(questionBank).toHaveLength(2550);
-    expect(getAvailableQuestionCount(questionBank, ['sports'], 'mixed')).toBe(400);
-    expect(getAvailableQuestionCount(questionBank, ['geography'], 'mixed')).toBe(400);
-    expect(getAvailableQuestionCount(questionBank, ['movies-tv'], 'mixed')).toBe(400);
-    expect(getAvailableQuestionCount(questionBank, ['science'], 'mixed')).toBe(150);
-    expect(getAvailableQuestionCount(questionBank, ['music-facts'], 'mixed')).toBe(300);
-    expect(getAvailableQuestionCount(questionBank, ['general-knowledge'], 'mixed')).toBe(400);
-    expect(getAvailableQuestionCount(questionBank, ['history'], 'mixed')).toBe(300);
-    expect(getAvailableQuestionCount(questionBank, ['weird-facts'], 'mixed')).toBe(200);
+    expect(getAvailableQuestionCount(questionBank, ['sports'], 'normal')).toBe(400);
+    expect(getAvailableQuestionCount(questionBank, ['geography'], 'normal')).toBe(400);
+    expect(getAvailableQuestionCount(questionBank, ['movies-tv'], 'normal')).toBe(400);
+    expect(getAvailableQuestionCount(questionBank, ['science'], 'normal')).toBe(150);
+    expect(getAvailableQuestionCount(questionBank, ['music-facts'], 'normal')).toBe(300);
+    expect(getAvailableQuestionCount(questionBank, ['general-knowledge'], 'normal')).toBe(400);
+    expect(getAvailableQuestionCount(questionBank, ['history'], 'normal')).toBe(300);
+    expect(getAvailableQuestionCount(questionBank, ['weird-facts'], 'normal')).toBe(200);
 
     const categoryCounts = questionBank.reduce<Record<string, number>>((counts, question) => {
       counts[question.category] = (counts[question.category] ?? 0) + 1;
@@ -332,7 +332,7 @@ describe('Party Trivia question selection', () => {
       mode: 'players',
       participantNames: ['Alex', 'Sam'],
       categories: ['geography'],
-      difficulty: 'mixed',
+      difficulty: 'normal',
       questionCount: 8,
     }, () => 0);
     expect(outlineSession?.questions).toHaveLength(8);
@@ -508,7 +508,7 @@ describe('Party Trivia question selection', () => {
       mode: 'players',
       participantNames: ['Alex', 'Sam'],
       categories: ['geography'],
-      difficulty: 'mixed',
+      difficulty: 'normal',
       questionCount: 15,
     }, () => 0);
     expect(photoSession?.questions).toHaveLength(15);
@@ -556,12 +556,12 @@ describe('Party Trivia question selection', () => {
     }, () => 0);
 
     expect(session?.questions).toHaveLength(8);
-    expect(session?.questions.every(question => question.category === 'sports' && question.difficulty === 'hard')).toBe(true);
+    expect(session?.questions.every(question => question.category === 'sports' && question.difficulty !== 'easy')).toBe(true);
   });
 
   it('handles an empty bank and filters by selected categories and difficulty', () => {
-    expect(getAvailableQuestionCount([], ['history'], 'mixed')).toBe(0);
-    expect(getAvailableQuestionCount(bank, ['history'], 'easy')).toBe(1);
+    expect(getAvailableQuestionCount([], ['history'], 'normal')).toBe(0);
+    expect(getAvailableQuestionCount(bank, ['history'], 'normal')).toBe(1);
     expect(getAvailableQuestionCount(bank, ['history'], 'hard')).toBe(0);
   });
 
@@ -570,7 +570,7 @@ describe('Party Trivia question selection', () => {
       mode: 'players',
       participantNames: ['Alex', 'Sam'],
       categories: ['history', 'science'],
-      difficulty: 'mixed',
+      difficulty: 'normal',
       questionCount: 10,
     }, () => 0);
 
@@ -604,7 +604,7 @@ describe('Party Trivia question selection', () => {
       mode: 'players',
       participantNames: ['Alex', 'Sam'],
       categories: ['geography'],
-      difficulty: 'mixed',
+      difficulty: 'normal',
       questionCount: 400,
     }, () => 0);
     if (!session) throw new Error('Expected a trivia session.');
@@ -623,7 +623,7 @@ describe('Party Trivia question selection', () => {
       mode: 'players',
       participantNames: ['Alex', 'Sam'],
       categories: ['history'],
-      difficulty: 'mixed',
+      difficulty: 'normal',
       questionCount: 1,
     }, () => 0);
     if (!session) throw new Error('Expected a trivia session.');

@@ -201,7 +201,7 @@ function localState(room:Room):State{
  };
 }
 
-export default function BusDriverGame({players:setupPlayers,onExit}:{players:SetupPlayer[];onExit:()=>void}){
+export default function BusDriverGame({players:setupPlayers,onExit,active=true}:{players:SetupPlayer[];onExit:()=>void;active?:boolean}){
  const [language,setLanguage]=useState<Language>('en');
  const t=copy[language];
  const [room]=useState(()=>createLocalRoom(setupPlayers));
@@ -243,12 +243,12 @@ export default function BusDriverGame({players:setupPlayers,onExit}:{players:Set
  }
 
  useEffect(()=>{
-  if(!state.autoAdvancing)return;
+  if(!active||!state.autoAdvancing)return;
   const timer=window.setInterval(()=>{
    if(advanceAutoPyramid(room)){setState(localState(room));setError('');}
   },100);
   return()=>window.clearInterval(timer);
- },[room,state.autoAdvancing]);
+ },[room,state.autoAdvancing,active]);
 
  function act(action:Action){
   setBusy(true);setError('');

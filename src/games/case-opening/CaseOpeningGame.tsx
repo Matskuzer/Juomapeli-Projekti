@@ -8,7 +8,7 @@ const REEL_TIME_MS=10000;
 const DEFAULT_SIPS:Record<(typeof CASE_RARITIES)[number],number>={standard:1,rare:2,epic:3,legendary:4,mythic:5};
 const MAX_SIPS=20;
 
-export default function CaseOpeningGame({onExit}:{onExit:()=>void}){
+export default function CaseOpeningGame({onExit,active=true}:{onExit:()=>void;active?:boolean}){
  const [players,setPlayers]=useState<CasePlayer[]>([]);
  const [nameDraft,setNameDraft]=useState('');
  const [notice,setNotice]=useState('');
@@ -59,7 +59,7 @@ export default function CaseOpeningGame({onExit}:{onExit:()=>void}){
  }
 
  useEffect(()=>{
-  if(!isSpinning||!roll)return;
+  if(!active||!isSpinning||!roll)return;
   const viewport=viewportRef.current;
   const track=trackRef.current;
   const card=winnerCardRef.current;
@@ -88,7 +88,7 @@ export default function CaseOpeningGame({onExit}:{onExit:()=>void}){
     animationRef.current=null;
    }
   };
- },[isSpinning,roll]);
+ },[isSpinning,roll,active]);
 
  const removePlayer=(id:string)=>{
   if(isSpinning)return;

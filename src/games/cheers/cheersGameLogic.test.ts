@@ -72,3 +72,25 @@ describe('Cheers logic',()=>{
  it('rules and reset',()=>{const g=addRule(createGame(ps),'No names');expect(g.activeRules.length).toBe(1);expect(createGame(ps).activeRules.length).toBe(0);});
  it('ranks reactions',()=>{expect(rankReactions({a:300,b:200},['a','b','c'])).toEqual(['b','a','c']);});
 });
+
+describe('Custom word for 4 and 5',()=>{
+ it('keeps the default and trims custom words',()=>{
+  expect(createGame(ps).shoutWord).toBe('Cheers!');
+  expect(createGame(ps,()=>0,'cup','  Kippis!  ').shoutWord).toBe('Kippis!');
+  expect(createGame(ps,()=>0,'cup','   ').shoutWord).toBe('Cheers!');
+ });
+ it('preserves the chosen word across both shout cards and player turns',()=>{
+  const base=createGame(ps,()=>0,'cup','Kippis!');
+  const cards=createDeck().filter(card=>card.rank==='4'||card.rank==='5');
+  let state={...base,deck:cards};
+  const order=state.playerOrder;
+  for(const card of cards){
+   state=drawCard(state);
+   expect(state.currentCard?.rank).toBe(card.rank);
+   expect(state.event?.type).toBe('cheers');
+   expect(state.shoutWord).toBe('Kippis!');
+   expect(state.playerOrder).toEqual(order);
+   state=endEvent(state);
+  }
+ });
+});

@@ -1,7 +1,7 @@
 import {BeerMug} from '../../components/BeerMug';
 ﻿import type {CSSProperties} from 'react';
 import PlayingCardDecorations from '../../components/PlayingCardDecorations';
-import {useCallback, useEffect, useMemo, useState} from 'react';
+import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {ArrowLeft, Check, ChevronRight, Maximize2, Minimize2, Plus, Trophy, Ghost, Clapperboard, FlaskConical, Gauge, GraduationCap, Landmark, List, Map, Music, Play, Timer, UserRound, Users, X, Volleyball} from 'lucide-react';
 import {Btn} from '../../components/ui';
 import englishQuestions from './questions';
@@ -10,6 +10,7 @@ import {
   answerTriviaQuestion,
   createTriviaSession,
   getAvailableQuestionCount,
+  matchesTriviaDifficulty,
   POINTS_PER_ANSWER,
   skipTriviaQuestion,
 } from './partyTriviaLogic';
@@ -18,6 +19,7 @@ import {TRIVIA_CATEGORIES} from './partyTriviaTypes';
 import type {
   TriviaCategory,
   TriviaDifficulty,
+  QuestionDifficulty,
   TriviaMode,
   TriviaSession,
 } from './partyTriviaTypes';
@@ -87,7 +89,7 @@ type Copy = {
   leaveConfirm: string;
   imageLoadError: string;
   categoriesById: Record<TriviaCategory, string>;
-  difficulties: Record<TriviaDifficulty, string>;
+  difficulties: Record<TriviaDifficulty | QuestionDifficulty, string>;
   modes: Record<TriviaMode, string>;
 };
 
@@ -165,7 +167,7 @@ const copy: Copy = {
       science: 'Science',
       'weird-facts': 'Weird Facts',
     },
-    difficulties: {easy: 'Easy', medium: 'Medium', hard: 'Hard', mixed: 'Mixed (Recommended)'},
+    difficulties: {easy: 'Easy', medium: 'Medium', hard: 'Hard', normal: 'Normal (Recommended)'},
     modes: {players: 'Player turns', teams: 'Teams'},
 };
 
@@ -187,13 +189,13 @@ function format(template: string, values: Record<string, string | number>): stri
   return template.replace(/\{(\w+)\}/g, (_, key: string) => String(values[key] ?? ''));
 }
 
-export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
+export default function PartyTriviaGame({onExit, active = true, view = 'play', onStartSession, onSetup}: {onExit: () => void; active?: boolean; view?: 'setup' | 'play'; onStartSession?: () => void; onSetup?: () => void}) {
   const [drinkingRules, setDrinkingRules] = useState(false);
   const [mode, setMode] = useState<TriviaMode>('players');
   const [playerNames, setPlayerNames] = useState(['Player 1', 'Player 2']);
   const [teamNames, setTeamNames] = useState(['Team 1', 'Team 2']);
   const [categories, setCategories] = useState<TriviaCategory[]>([...TRIVIA_CATEGORIES]);
-  const [difficulty, setDifficulty] = useState<TriviaDifficulty>('mixed');
+  const [difficulty, setDifficulty] = useState<TriviaDifficulty>('normal');
   const [questionCount, setQuestionCount] = useState(10);
   const [timerSeconds, setTimerSeconds] = useState<number | null>(20);
   const [session, setSession] = useState<TriviaSession | null>(null);
@@ -201,6 +203,10 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
   const [secondsLeft, setSecondsLeft] = useState(20);
   const [notice, setNotice] = useState('');
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const activeRef = useRef(active);
+  activeRef.current = active;
+  const clock = useRef({questionId: '', remaining: 0});
+  const visible = active && (view === 'play' || !onStartSession);
   const t = copy;
   const questionBank = englishBank;
   const availableCount = getAvailableQuestionCount(questionBank, categories, difficulty);
@@ -250,13 +256,15 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
   }, []);
 
   useEffect(() => {
-    if (!session || session.phase !== 'question' || timerSeconds === null) return;
+    if (!visible || !session || session.phase !== 'question' || timerSeconds === null) return;
     const questionIndex = session.questionIndex;
     // A deadline avoids accumulating drift from the interval's update cadence.
-    const deadline = Date.now() + timerSeconds * 1000;
-    setSecondsLeft(timerSeconds);
+    if (clock.current.questionId !== currentQuestion?.id) clock.current = {questionId: currentQuestion?.id ?? '', remaining: timerSeconds};
+    const deadline = Date.now() + clock.current.remaining * 1000;
+    setSecondsLeft(clock.current.remaining);
     const interval = window.setInterval(() => {
       const remaining = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      clock.current.remaining = remaining;
       setSecondsLeft(remaining);
       if (remaining === 0) {
         window.clearInterval(interval);
@@ -269,11 +277,11 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
       }
     }, 200);
     return () => window.clearInterval(interval);
-  }, [session?.phase, currentQuestion?.id, timerSeconds]);
+  }, [session?.phase, currentQuestion?.id, timerSeconds, visible]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
-      if (!session) return;
+      if (!visible || !session) return;
       const target = event.target;
       // Game shortcuts should not intercept text or control-key input in form fields.
       if (target instanceof HTMLElement && (target.isContentEditable || target.matches('input, textarea, select'))) return;
@@ -291,7 +299,7 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [session, handleAnswer, handleNextQuestion, toggleFullscreen]);
+  }, [session, handleAnswer, handleNextQuestion, toggleFullscreen, visible]);
 
   async function startGame() {
     if (isPreparing) return;
@@ -307,9 +315,10 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
     try {
       const matchingQuestions = questionBank.filter(question => (
         categories.some(category => category === question.category)
-        && (difficulty === 'mixed' || question.difficulty === difficulty)
+        && matchesTriviaDifficulty(question, difficulty)
       ));
       const readyQuestions = await preloadQuestionImages(matchingQuestions);
+      if (!activeRef.current) return;
       const nextSession = createTriviaSession(readyQuestions, {
         mode,
         participantNames: trimmedNames,
@@ -322,7 +331,9 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
         return;
       }
       setNotice('');
+      clock.current = {questionId: '', remaining: 0};
       setSession(nextSession);
+      onStartSession?.();
     } finally {
       setIsPreparing(false);
     }
@@ -344,7 +355,7 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
   }
 
   function leave() {
-    if (session && session.phase !== 'complete' && !window.confirm(t.leaveConfirm)) return;
+    if (visible && session && session.phase !== 'complete' && !window.confirm(t.leaveConfirm)) return;
     onExit();
   }
 
@@ -380,7 +391,7 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
     </header>
   );
 
-  if (session?.phase === 'complete') {
+  if (visible && session?.phase === 'complete') {
     return (
       <main className="mx-auto flex min-h-screen max-w-6xl flex-col gap-5 p-4 sm:p-8">
         {header}
@@ -403,14 +414,14 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
           <p className="text-sm text-zinc-400">{winners.length > 1 ? `${t.winners}: ${winners.map(winner => winner.name).join(', ')}` : format(t.questionsCompleted, {count: session.questions.length})}</p>
           <div className="mx-auto grid w-full max-w-lg gap-3 sm:grid-cols-2">
             <Btn onClick={replay} className="bg-gradient-to-r from-violet-600 to-fuchsia-600">{t.playAgain}</Btn>
-            <Btn tone="ghost" onClick={() => setSession(null)}>{t.editSettings}</Btn>
+            <Btn tone="ghost" onClick={() => {setSession(null); onSetup?.();}}>{t.editSettings}</Btn>
           </div>
         </section>
       </main>
     );
   }
 
-  if (session && currentQuestion && currentParticipant) {
+  if (visible && session && currentQuestion && currentParticipant) {
     const revealed = session.phase === 'reveal';
     const progress = timerSeconds === null ? 0 : (secondsLeft / timerSeconds) * 100;
     return (
@@ -505,13 +516,13 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
         </nav>
         <header className="trivia-setup-heading">
           <div><p className="trivia-eyebrow">{t.title}</p><h1>Party <span>Trivia</span></h1><p className="trivia-subtitle">{t.subtitle}</p></div>
-          <img src="/party-trivia-logo.webp" alt=""/>
+          <img src="/game-logos/trivia.svg" alt=""/>
         </header>
         <div className="trivia-setup-columns">
           <section className="trivia-panel trivia-controls" aria-label={t.setup}>
             <h2>{t.gameMode}</h2>
             <div className="trivia-mode" role="group" aria-label={t.chooseMode}>
-              {(['players', 'teams'] as const).map(option => <button key={option} aria-pressed={mode === option} title={option === 'players' ? t.playersDescription : t.teamsDescription} onClick={() => setMode(option)}><Users size={20}/>{option === 'players' ? t.playerLabel : t.teams}</button>)}
+              {(['players', 'teams'] as const).map(option => <button key={option} aria-pressed={mode === option} title={option === 'players' ? t.playersDescription : t.teamsDescription} onClick={() => setMode(option)}>{option === 'players' ? <UserRound size={20}/> : <Users size={20}/>}{option === 'players' ? t.playerLabel : t.teams}</button>)}
             </div>
             <section className="trivia-participants">
               <h2>{mode === 'teams' ? t.teams : t.playerLabel}</h2>
@@ -527,7 +538,7 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
             </section>
             <section className="trivia-settings">
               <h2>{t.gameSettings}</h2>
-              <label><Gauge size={19}/><span>{t.difficulty}</span><select value={difficulty} onChange={event => setDifficulty(event.target.value as TriviaDifficulty)}>{(['easy', 'medium', 'hard', 'mixed'] as const).map(value => <option key={value} value={value}>{t.difficulties[value]}</option>)}</select></label>
+              <label className="trivia-difficulty-setting"><Gauge size={19}/><span>{t.difficulty}</span><select value={difficulty} onChange={event => setDifficulty(event.target.value as TriviaDifficulty)}>{(['easy', 'normal', 'hard'] as const).map(value => <option key={value} value={value}>{t.difficulties[value]}</option>)}</select></label>
               <label><List size={19}/><span>{t.questionCount}</span><select value={questionCount} onChange={event => setQuestionCount(Number(event.target.value))}>{QUESTION_COUNTS.map(count => <option key={count} value={count}>{count}</option>)}</select></label>
               <label><Timer size={19}/><span>{t.answerTimer}</span><select value={timerSeconds === null ? 'no-limit' : timerSeconds} onChange={event => setTimerSeconds(event.target.value === 'no-limit' ? null : Number(event.target.value))}><option value="no-limit">{t.noTimeLimit}</option>{TIMER_LENGTHS.map(seconds => <option key={seconds} value={seconds}>{seconds} {t.seconds}</option>)}</select></label>
               <label><BeerMug/><span>{t.drinkingRules}</span><select value={drinkingRules ? 'on' : 'off'} onChange={event => setDrinkingRules(event.target.value === 'on')} aria-describedby={drinkingRules ? 'trivia-drinking-description' : undefined}><option value="off">{t.drinkingOff}</option><option value="on">{t.drinkingOn}</option></select></label>
