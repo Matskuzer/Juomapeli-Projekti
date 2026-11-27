@@ -27,7 +27,7 @@ const bank: TriviaQuestion[] = [
 
 describe('Party Trivia question selection', () => {
   it('loads all Party Trivia banks and filters their questions', () => {
-    expect(questionBank).toHaveLength(2550);
+    expect(questionBank).toHaveLength(3050);
     expect(getAvailableQuestionCount(questionBank, ['sports'], 'normal')).toBe(400);
     expect(getAvailableQuestionCount(questionBank, ['geography'], 'normal')).toBe(400);
     expect(getAvailableQuestionCount(questionBank, ['movies-tv'], 'normal')).toBe(400);
@@ -41,7 +41,7 @@ describe('Party Trivia question selection', () => {
       counts[question.category] = (counts[question.category] ?? 0) + 1;
       return counts;
     }, {});
-    expect(categoryCounts).toEqual({sports: 400, geography: 400, 'movies-tv': 400, science: 150, 'music-facts': 300, 'general-knowledge': 400, history: 300, 'weird-facts': 200});
+    expect(categoryCounts).toEqual({sports: 400, geography: 400, 'movies-tv': 400, science: 150, 'music-facts': 300, 'general-knowledge': 400, history: 300, 'weird-facts': 200, 'video-games': 500});
 
     const difficultyCounts = questionBank.reduce<Record<string, Record<string, number>>>((counts, question) => {
       counts[question.category] ??= {};
@@ -57,6 +57,7 @@ describe('Party Trivia question selection', () => {
       'general-knowledge': {easy: 200, medium: 140, hard: 60},
       history: {easy: 150, medium: 105, hard: 45},
       'weird-facts': {easy: 100, medium: 70, hard: 30},
+      'video-games': {easy: 250, medium: 175, hard: 75},
     });
     expect([0, 1, 2, 3].map(index => (
       questionBank.filter(question => question.category === 'movies-tv' && question.correctAnswerIndex === index).length
@@ -76,8 +77,8 @@ describe('Party Trivia question selection', () => {
     expect([0, 1, 2, 3].map(index => (
       questionBank.filter(question => question.category === 'weird-facts' && question.correctAnswerIndex === index).length
     ))).toEqual([50, 50, 50, 50]);
-    expect(new Set(questionBank.map(question => question.id)).size).toBe(2550);
-    expect(new Set(questionBank.filter(question => !question.image).map(question => question.question)).size).toBe(2456);
+    expect(new Set(questionBank.map(question => question.id)).size).toBe(3050);
+    expect(new Set(questionBank.filter(question => !question.image).map(question => question.question)).size).toBe(2956);
     for (const question of questionBank) {
       expect(new Set(question.answers).size).toBe(4);
       expect(Number.isInteger(question.correctAnswerIndex)).toBe(true);

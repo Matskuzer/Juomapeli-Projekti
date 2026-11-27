@@ -2,7 +2,7 @@ import {BeerMug} from '../../components/BeerMug';
 ﻿import type {CSSProperties} from 'react';
 import PlayingCardDecorations from '../../components/PlayingCardDecorations';
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
-import {ArrowLeft, Check, ChevronRight, Maximize2, Minimize2, Plus, Trophy, Ghost, Clapperboard, FlaskConical, Gauge, GraduationCap, Landmark, List, Map, Music, Play, Timer, UserRound, Users, X, Volleyball} from 'lucide-react';
+import {ArrowLeft, Check, ChevronRight, Maximize2, Minimize2, Plus, Trophy, Gamepad2, Ghost, Clapperboard, FlaskConical, Gauge, GraduationCap, Landmark, List, Map, Music, Play, Timer, UserRound, Users, X, Volleyball} from 'lucide-react';
 import {Btn} from '../../components/ui';
 import englishQuestions from './questions';
 import {
@@ -166,6 +166,7 @@ const copy: Copy = {
       'music-facts': 'Music Facts',
       science: 'Science',
       'weird-facts': 'Weird Facts',
+      'video-games': 'Video Games',
     },
     difficulties: {easy: 'Easy', medium: 'Medium', hard: 'Hard', normal: 'Normal (Recommended)'},
     modes: {players: 'Player turns', teams: 'Teams'},
@@ -182,6 +183,7 @@ const CATEGORY_VISUALS = {
  'music-facts': {icon: Music, accent: '#c6a474'},
  science: {icon: FlaskConical, accent: '#7dbfce'},
  'weird-facts': {icon: Ghost, accent: '#b78ad7'},
+ 'video-games': {icon: Gamepad2, accent: '#86b8ad'},
 };
 const TIMER_LENGTHS = [10, 15, 20, 30, 45, 60];
 

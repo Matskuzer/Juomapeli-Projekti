@@ -6,7 +6,7 @@ export type GameId='cheers'|'ravit'|'higher-lower'|'bus'|'trivia';
 export default function Home({onStart,onCaseOpening,onPrivacyPolicy}:{onStart:(game:GameId)=>void;onCaseOpening:()=>void;onPrivacyPolicy:()=>void}){
  const quit=()=>{window.close();if(!window.closed)window.alert('Your browser does not allow this app to close its tab. Close the tab manually to quit.');};
  const games=[
-  {title:"King's Cup",description:"Draw a card, follow its rule, and see who gets the fourth King.",players:'3+ players',duration:'20–40 min',difficulty:'Easy',action:()=>onStart('cheers'),label:"Play King's Cup"},
+  {title:"King's Cup",description:"Take turns drawing cards, making rules, testing your reactions, and giving out sips.",players:'3+ players',duration:'20–40 min',difficulty:'Easy',action:()=>onStart('cheers'),label:"Play King's Cup"},
   {title:'Ace Race',description:'Back a suit, reveal the track cards, and cheer your ace to the finish.',players:'2+ players',duration:'10–15 min',difficulty:'Easy',action:()=>onStart('ravit'),label:'Play Ace Race'},
   {title:'Higher or Lower',description:"Guess the hidden card's rank. Miss twice and pass the deck.",players:'2+ players',duration:'15–25 min',difficulty:'Easy',action:()=>onStart('higher-lower'),label:'Play Higher or Lower'},
   {title:'Beer Opening',description:'Open a case to pick a friend at random. The drop rarity decides their sips.',players:'2+ players',duration:'5–10 min',difficulty:'Easy',action:onCaseOpening,label:'Play Beer Opening'},

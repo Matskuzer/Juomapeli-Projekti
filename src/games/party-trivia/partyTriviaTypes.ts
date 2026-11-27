@@ -7,6 +7,7 @@ export const TRIVIA_CATEGORIES = [
   'music-facts',
   'science',
   'weird-facts',
+  'video-games',
 ] as const;
 
 export type TriviaCategory = typeof TRIVIA_CATEGORIES[number];

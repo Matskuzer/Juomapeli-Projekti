@@ -1,4 +1,4 @@
-import {useEffect,useReducer} from 'react';
+import {useEffect,useReducer,useState} from 'react';
 import {ArrowLeft,Flag,RotateCcw,Trophy} from 'lucide-react';
 import {Btn,Reminder} from '../../components/ui';
 import {createGame} from './ravitGameLogic';
@@ -19,14 +19,15 @@ function TrackCard({card,hidden}:{card?:GameState['trackCards'][number];hidden:b
 }
 export default function RavitGame({players,onExit,onRestart,active=true}:{players:Player[];active?:boolean;onExit:()=>void;onRestart:()=>void}){
  const [{game:state,running},dispatch]=useReducer(racePlaybackReducer,players,players=>({game:createGame(players),running:false}));
+ const [drawDelay,setDrawDelay]=useState(2);
  const start=()=>dispatch({type:'start'});
  const toggle=()=>dispatch({type:'toggle'});
  useEffect(()=>{
   if(!active){dispatch({type:'pause'});return;}
   if(!running||state.status!=='racing')return;
-  const timer=window.setTimeout(()=>dispatch({type:'tick'}),2000);
+  const timer=window.setTimeout(()=>dispatch({type:'tick'}),drawDelay*1000);
   return()=>window.clearTimeout(timer);
- },[active,running,state]);
+ },[active,running,state,drawDelay]);
  useEffect(()=>{
   if(!active)return;
   const onKeyDown=(event:KeyboardEvent)=>{
@@ -40,6 +41,7 @@ export default function RavitGame({players,onExit,onRestart,active=true}:{player
   window.addEventListener('keydown',onKeyDown);
   return()=>window.removeEventListener('keydown',onKeyDown);
  },[active,state.status]);
+ const delayControl=<label className="flex items-center justify-between gap-3 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-zinc-300"><span>Auto-play delay</span><select value={drawDelay} onChange={event=>setDrawDelay(Number(event.target.value))} className="h-10 rounded-lg border border-white/10 bg-zinc-900 px-3 font-semibold text-white outline-none focus:border-amber-400">{Array.from({length:10},(_,i)=>i+1).map(seconds=><option key={seconds} value={seconds}>{seconds} {seconds===1?'second':'seconds'}</option>)}</select></label>;
  const bettors=state.winner?players.filter(player=>state.bets[player.id]?.suit===state.winner):[];
  const losers=state.winner?players.filter(player=>state.bets[player.id]?.suit!==state.winner):[];
 
@@ -64,6 +66,7 @@ export default function RavitGame({players,onExit,onRestart,active=true}:{player
     </div>;
    })}</section>
    <p className="rounded-2xl border border-amber-400/25 bg-amber-500/10 px-4 py-3 text-center text-base font-semibold text-amber-100">If your horse wins, give out <strong className="font-black text-amber-300">twice your stake</strong> in sips.</p>
+   {delayControl}
    <div className="mt-auto"><Btn tone="amber" onClick={start}>Start the race</Btn></div>
   </main>}
 
@@ -94,7 +97,7 @@ export default function RavitGame({players,onExit,onRestart,active=true}:{player
     <p className="mt-3 text-center text-xs text-zinc-400">When all four horses pass the next card, its suit falls back one space. Players backing that suit drink the card's value in sips.</p>
    </section>
    <div className="flex items-center justify-center gap-4 rounded-2xl bg-black/20 p-3">
-    {state.lastCard?<><SuitCard suit={state.lastCard.suit} rank={state.lastCard.rank}/><p className="text-sm"><b>{SUIT_NAMES[state.lastCard.suit]}</b> horse moves forward one space.</p></>:<p className="text-sm text-zinc-400">Cards are drawn automatically, two seconds apart.</p>}
+    {state.lastCard?<><SuitCard suit={state.lastCard.suit} rank={state.lastCard.rank}/><p className="text-sm"><b>{SUIT_NAMES[state.lastCard.suit]}</b> horse moves forward one space.</p></>:<p className="text-sm text-zinc-400">Cards are drawn automatically, {drawDelay} {drawDelay===1?'second':'seconds'} apart.</p>}
    </div>
    {state.revealedThisTurn.map(card=>{
     const affected=players.filter(player=>state.bets[player.id]?.suit===card.suit);
@@ -104,7 +107,7 @@ export default function RavitGame({players,onExit,onRestart,active=true}:{player
      {affected.length>0?<p className="text-base font-bold text-amber-200">{affected.map(player=>player.name).join(', ')}: {(amount===null?"drink the card's value in sips":"drink "+amount+" sips")+(affected.length>1?" each.":".")}</p>:<p className="text-xs text-zinc-400">No players backed {SUIT_NAMES[card.suit]}.</p>}
     </div>;
    })}
-   <div className="mt-auto space-y-2"><Btn tone="amber" onClick={toggle}>{running?'Pause race':state.revealedThisTurn.length?'Continue race':'Resume race'}</Btn><p role="status" className="text-center text-xs text-zinc-400">{running?'Automatic draws every 2 seconds. Enter: pause':'Race paused. Press Enter or the button to continue.'}</p></div>
+   <div className="mt-auto space-y-2">{delayControl}<Btn tone="amber" onClick={toggle}>{running?'Pause race':state.revealedThisTurn.length?'Continue race':'Resume race'}</Btn><p role="status" className="text-center text-xs text-zinc-400">{running?`Automatic draws every ${drawDelay} ${drawDelay===1?'second':'seconds'}. Enter: pause`:'Race paused. Press Enter or the button to continue.'}</p></div>
   </main>}
 
   {state.status==='over'&&state.winner&&<main className="pop flex flex-1 flex-col justify-center gap-5 text-center">
