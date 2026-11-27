@@ -1,15 +1,17 @@
-import {ArrowUpRight,BookOpen,Clock3,Gauge,Sparkles,Users} from 'lucide-react';
+import {BookOpen,Sparkles} from 'lucide-react';
+import {VioletGameCard} from '../components/home/VioletGameCard';
+import './game-cards.css';
 import {Reminder} from '../components/ui';
 export type GameId='cheers'|'ravit'|'higher-lower'|'bus'|'trivia';
 export default function Home({onStart,onCaseOpening,onPrivacyPolicy}:{onStart:(game:GameId)=>void;onCaseOpening:()=>void;onPrivacyPolicy:()=>void}){
  const quit=()=>{window.close();if(!window.closed)window.alert('Your browser does not allow this app to close its tab. Close the tab manually to quit.');};
  const games=[
-  {title:"King's Cup",description:"Draw a card, follow its rule, and see who gets the fourth King.",players:'3+ players',duration:'20–40 min',difficulty:'Easy',action:()=>onStart('cheers'),label:"Play King's Cup",art:<div className="relative h-44 overflow-hidden bg-[#160d20]"><img src="/kings-cup-art.png" alt="" className="absolute inset-0 h-full w-full object-cover opacity-75 transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918] via-[#100918]/15 to-transparent"/><span className="absolute bottom-4 left-4 rounded-full border border-white/15 bg-black/35 px-3 py-1 text-[10px] font-bold uppercase tracking-[.2em] text-white/85">The classic</span><span className="absolute right-4 top-3 text-3xl text-white/80">♠</span></div>},
-  {title:'Ace Race',description:'Back a suit, reveal the track cards, and cheer your ace to the finish.',players:'2+ players',duration:'10–15 min',difficulty:'Easy',action:()=>onStart('ravit'),label:'Play Ace Race',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/ace-race-art.png" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/60 via-transparent to-transparent"/></div>},
-  {title:'Higher or Lower',description:"Guess the hidden card's rank. Miss twice and pass the deck.",players:'2+ players',duration:'15–25 min',difficulty:'Easy',action:()=>onStart('higher-lower'),label:'Play Higher or Lower',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/higher-lower-art.png" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/60 via-transparent to-transparent"/></div>},
-  {title:'Beer Opening',description:'Add your friends, spin the bottle, and see who gets picked.',players:'2+ players',duration:'5–10 min',difficulty:'Easy',action:onCaseOpening,label:'Play Beer Opening',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/beer-opening-art.png" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/50 via-transparent to-transparent"/></div>},
-  {title:'Bus Driver',description:'Play through the guesses, pyramid, and final bus challenge.',players:'1–6 players',duration:'20–30 min',difficulty:'Medium',action:()=>onStart('bus'),label:'Play Bus Driver',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/bus-driver-art.png" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/50 via-transparent to-transparent"/></div>},
-  {title:'Party Trivia',description:'Choose categories, answer out loud, and compete for the top score.',players:'2+ players',duration:'10–20 min',difficulty:'All levels',action:()=>onStart('trivia'),label:'Play Party Trivia',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/party-trivia-logo.webp" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/50 via-transparent to-transparent"/></div>},
+  {title:"King's Cup",description:"Draw a card, follow its rule, and see who gets the fourth King.",players:'3+ players',duration:'20–40 min',difficulty:'Easy',action:()=>onStart('cheers'),label:"Play King's Cup"},
+  {title:'Ace Race',description:'Back a suit, reveal the track cards, and cheer your ace to the finish.',players:'2+ players',duration:'10–15 min',difficulty:'Easy',action:()=>onStart('ravit'),label:'Play Ace Race'},
+  {title:'Higher or Lower',description:"Guess the hidden card's rank. Miss twice and pass the deck.",players:'2+ players',duration:'15–25 min',difficulty:'Easy',action:()=>onStart('higher-lower'),label:'Play Higher or Lower'},
+  {title:'Beer Opening',description:'Open a case to pick a friend at random. The drop rarity decides their sips.',players:'2+ players',duration:'5–10 min',difficulty:'Easy',action:onCaseOpening,label:'Play Beer Opening'},
+  {title:'Bus Driver',description:'Play through the guesses, pyramid, and final bus challenge.',players:'1–6 players',duration:'20–30 min',difficulty:'Medium',action:()=>onStart('bus'),label:'Play Bus Driver'},
+  {title:'Party Trivia',description:'Choose categories, answer out loud, and compete for the top score.',players:'2+ players',duration:'10–20 min',difficulty:'All levels',action:()=>onStart('trivia'),label:'Play Party Trivia'},
  ];
  return <div className="home-shell relative isolate min-h-screen overflow-hidden">
   <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden overflow-hidden xl:block">
@@ -31,7 +33,7 @@ export default function Home({onStart,onCaseOpening,onPrivacyPolicy}:{onStart:(g
    <section id="top" className="pb-7 pt-9 sm:pb-9 sm:pt-12">
     <p className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-[.22em] text-violet-300"><Sparkles size={14}/>Make tonight a game</p>
     <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
-     <div><h1 className="max-w-2xl text-4xl font-bold tracking-[-.04em] text-white sm:text-5xl">Pick your kind of <span className="text-violet-300">chaos.</span></h1><p className="mt-3 max-w-xl text-sm leading-6 text-zinc-400 sm:text-base">Quick rounds, friendly rivalries, and good times with your group.</p></div>
+     <div><h1 className="max-w-2xl text-4xl font-bold tracking-[-.04em] text-white sm:text-5xl">Get the party <span className="text-violet-300">started.</span></h1><p className="mt-3 max-w-xl text-sm leading-6 text-zinc-400 sm:text-base">Quick rounds, friendly rivalries, and good times with your group.</p></div>
     </div>
    </section>
    <section id="games" aria-labelledby="games-heading" className="scroll-mt-6">
@@ -40,19 +42,7 @@ export default function Home({onStart,onCaseOpening,onPrivacyPolicy}:{onStart:(g
      <span className="hidden text-xs text-zinc-500 sm:block">6 games · Pick one to get started</span>
     </div>
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-     {games.map(game=><button type="button" key={game.title} onClick={game.action} aria-label={`${game.label}. ${game.players}, ${game.duration}, ${game.difficulty} difficulty.`} className="group flex min-h-full flex-col overflow-hidden rounded-3xl border border-white/[.09] bg-[#100e15]/85 text-left shadow-[0_12px_36px_rgba(0,0,0,.2)] transition-all duration-200 hover:-translate-y-1 hover:border-violet-300/35 hover:shadow-[0_18px_48px_rgba(49,22,72,.38)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-300">
-      {game.art}
-      <div className="flex flex-1 flex-col p-4 sm:p-5">
-       <div className="flex items-center gap-3"><h3 className="text-lg font-bold tracking-tight text-white">{game.title}</h3></div>
-       <p className="mt-3 min-h-10 flex-1 text-sm leading-5 text-zinc-400">{game.description}</p>
-       <div className="mt-4 flex flex-wrap gap-2 border-t border-white/[.07] pt-3 text-xs text-zinc-400">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-white/[.04] px-2.5 py-1.5"><Users size={13} className="text-violet-300"/>{game.players}</span>
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-white/[.04] px-2.5 py-1.5"><Clock3 size={13} className="text-violet-300"/>{game.duration}</span>
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-white/[.04] px-2.5 py-1.5"><Gauge size={13} className="text-violet-300"/>{game.difficulty}</span>
-       </div>
-       <div aria-hidden="true" className="mt-4 flex items-center justify-between text-sm font-bold text-violet-200"><span>{game.label}</span><ArrowUpRight size={17} className="transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"/></div>
-      </div>
-     </button>)}
+     {games.map((game,index)=><VioletGameCard key={game.title} name={game.title} description={game.description} players={game.players} duration={game.duration} onPlay={game.action} logo={["cheers","ravit","higher-lower","case","bus","trivia"][index]} intensity={(["Heavy","Medium","Medium","Light","Medium","Light"] as const)[index]}/>)}
     </div>
    </section>
    <section id="how-to-play" aria-labelledby="how-to-play-heading" className="mt-8 scroll-mt-6 rounded-3xl border border-white/[.08] bg-white/[.025] p-5 sm:mt-10 sm:p-6">

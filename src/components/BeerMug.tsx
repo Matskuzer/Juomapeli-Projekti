@@ -1,0 +1,3 @@
+export function BeerMug({active = true, className = ''}: {active?: boolean; className?: string}) {
+ return <svg viewBox="0 0 20 20" aria-hidden="true" width={19} height={19} className={(active ? 'violet-mug-on ' : 'violet-mug-off ') + className}><path d="M13 6h3q2 0 2 3v3q0 3-5 3" fill="none" stroke="currentColor" strokeWidth="1.7"/><path d="M3 5h10v12H3z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round"/><path d="M5 8h6v7H5z" fill="currentColor"/><path d="M3 5q-2-3 2-3 2-2 4 0 4-1 4 3" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg>;
+}

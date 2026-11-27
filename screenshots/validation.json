@@ -1,0 +1,169 @@
+{
+  "layouts": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "columns": "356px 356px 356px",
+      "images": true,
+      "buttons": [
+        {
+          "top": 439.859375,
+          "height": 44
+        },
+        {
+          "top": 439.859375,
+          "height": 44
+        },
+        {
+          "top": 439.859375,
+          "height": 44
+        },
+        {
+          "top": 759.859375,
+          "height": 44
+        },
+        {
+          "top": 759.859375,
+          "height": 44
+        },
+        {
+          "top": 759.859375,
+          "height": 44
+        }
+      ],
+      "height": 965
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "columns": "356px 356px 356px",
+      "images": true,
+      "buttons": [
+        {
+          "top": 439.859375,
+          "height": 44
+        },
+        {
+          "top": 439.859375,
+          "height": 44
+        },
+        {
+          "top": 439.859375,
+          "height": 44
+        },
+        {
+          "top": 759.859375,
+          "height": 44
+        },
+        {
+          "top": 759.859375,
+          "height": 44
+        },
+        {
+          "top": 759.859375,
+          "height": 44
+        }
+      ],
+      "height": 965
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "columns": "328px",
+      "images": true,
+      "buttons": [
+        {
+          "top": 498.96875,
+          "height": 44
+        },
+        {
+          "top": 826.96875,
+          "height": 44
+        },
+        {
+          "top": 1154.96875,
+          "height": 44
+        },
+        {
+          "top": 1482.96875,
+          "height": 44
+        },
+        {
+          "top": 1810.96875,
+          "height": 44
+        },
+        {
+          "top": 2138.96875,
+          "height": 44
+        }
+      ],
+      "height": 2412
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "columns": "343px",
+      "images": true,
+      "buttons": [
+        {
+          "top": 498.96875,
+          "height": 44
+        },
+        {
+          "top": 826.96875,
+          "height": 44
+        },
+        {
+          "top": 1154.96875,
+          "height": 44
+        },
+        {
+          "top": 1482.96875,
+          "height": 44
+        },
+        {
+          "top": 1810.96875,
+          "height": 44
+        },
+        {
+          "top": 2138.96875,
+          "height": 44
+        }
+      ],
+      "height": 2412
+    }
+  ],
+  "navigation": [
+    {
+      "name": "King's Cup",
+      "homepage": false,
+      "text": "Back\nWho's playing?\n\nAdd players in the order you sit around the table.\n\nADD PLAYER\n\nNeed at least 3 players\n\nKing card rule\nKing's Cup\nEach King adds a little to the shared cup. The player who draws the 4th King drinks "
+    },
+    {
+      "name": "Ace Race",
+      "homepage": false,
+      "text": "Back\nWho's playing?\nADD PLAYER\n\nNeed at least 2 players\n\nSTART PLAYING\n\nPlease drink responsibly. Sips only, skip any turn you want, and never drink and drive. 18+."
+    },
+    {
+      "name": "Higher or Lower",
+      "homepage": false,
+      "text": "Back\nWho's playing?\nADD PLAYER\n\nNeed at least 2 players\n\nSTART PLAYING\n\nPlease drink responsibly. Sips only, skip any turn you want, and never drink and drive. 18+."
+    },
+    {
+      "name": "Beer Opening",
+      "homepage": false,
+      "text": "Back to games\nCASE OPENING\n\nYour friends. Your skins. One spin.\n\nAdd usernames\n\nEnter names separated by commas or put each name on a new line.\n\nAdd players\n\nNo usernames added yet.\n\nPLAYER COLLECTION\n0 SKINS\nAdd at leas"
+    },
+    {
+      "name": "Bus Driver",
+      "homepage": false,
+      "text": "Back\nWho's playing?\nADD PLAYER\n\nNeed at least 1 players\n\nSTART PLAYING\n\nPlease drink responsibly. Sips only, skip any turn you want, and never drink and drive. 18+."
+    },
+    {
+      "name": "Party Trivia",
+      "homepage": false,
+      "text": "Back to games\n\nPARTY TRIVIA\n\nParty Trivia\n\nOne screen. One room. Who knows the most?\n\nGame mode\nPlayers\nTeams\nPlayers\nAdd player\nGame settings\nDifficulty\nEasy\nMedium\nHard\nMixed (Recommended)\nNumber of questions\n5\n10\n15\n2"
+    }
+  ],
+  "errors": []
+}

@@ -1,5 +1,8 @@
+import {BeerMug} from '../../components/BeerMug';
+﻿import type {CSSProperties} from 'react';
+import PlayingCardDecorations from '../../components/PlayingCardDecorations';
 import {useCallback, useEffect, useMemo, useState} from 'react';
-import {ArrowLeft, Check, ChevronRight, Maximize2, Minimize2, Plus, Trash2, Trophy} from 'lucide-react';
+import {ArrowLeft, Check, ChevronRight, Maximize2, Minimize2, Plus, Trophy, Ghost, Clapperboard, FlaskConical, Gauge, GraduationCap, Landmark, List, Map, Music, Play, Timer, UserRound, Users, X, Volleyball} from 'lucide-react';
 import {Btn} from '../../components/ui';
 import englishQuestions from './questions';
 import {
@@ -37,9 +40,19 @@ type Copy = {
   addTeam: string;
   categories: string;
   selectAll: string;
+  playerLabel: string;
+  clearAll: string;
+  gameSettings: string;
+  gameMode: string;
   difficulty: string;
   questionCount: string;
   answerTimer: string;
+  drinkingRules: string;
+  drinkingOff: string;
+  drinkingOn: string;
+  drinkingDescription: string;
+  takeSip: string;
+  teamSip: string;
   seconds: string;
   playerUnit: string;
   teamUnit: string;
@@ -96,9 +109,19 @@ const copy: Copy = {
     addTeam: 'Add team',
     categories: 'Categories',
     selectAll: 'Select all',
+    playerLabel: 'Players',
+    clearAll: 'Clear all',
+    gameSettings: 'Game settings',
+    gameMode: 'Game mode',
     difficulty: 'Difficulty',
     questionCount: 'Number of questions',
     answerTimer: 'Answer timer',
+    drinkingRules: 'Drinking rules',
+    drinkingOff: 'Off',
+    drinkingOn: 'On',
+    drinkingDescription: 'A wrong answer comes with a sip.',
+    takeSip: 'Take a sip!',
+    teamSip: 'Team sip!',
     seconds: 'seconds',
     playerUnit: 'players',
     teamUnit: 'teams',
@@ -148,6 +171,16 @@ const copy: Copy = {
 
 const englishBank = englishQuestions;
 const QUESTION_COUNTS = Array.from({length: 20}, (_, index) => (index + 1) * 5);
+const CATEGORY_VISUALS = {
+ 'general-knowledge': {icon: GraduationCap, accent: '#bd8bdf'},
+ history: {icon: Landmark, accent: '#cd8593'},
+ geography: {icon: Map, accent: '#80afd2'},
+ sports: {icon: Volleyball, accent: '#94b780'},
+ 'movies-tv': {icon: Clapperboard, accent: '#c88ca7'},
+ 'music-facts': {icon: Music, accent: '#c6a474'},
+ science: {icon: FlaskConical, accent: '#7dbfce'},
+ 'weird-facts': {icon: Ghost, accent: '#b78ad7'},
+};
 const TIMER_LENGTHS = [10, 15, 20, 30, 45, 60];
 
 function format(template: string, values: Record<string, string | number>): string {
@@ -155,6 +188,7 @@ function format(template: string, values: Record<string, string | number>): stri
 }
 
 export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
+  const [drinkingRules, setDrinkingRules] = useState(false);
   const [mode, setMode] = useState<TriviaMode>('players');
   const [playerNames, setPlayerNames] = useState(['Player 1', 'Player 2']);
   const [teamNames, setTeamNames] = useState(['Team 1', 'Team 2']);
@@ -450,6 +484,7 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
                 {session.isCorrect && <span className="ml-2 text-base font-bold">+{POINTS_PER_ANSWER} {t.points}</span>}
               </p>
               <p className="mt-2 text-base leading-relaxed text-zinc-200 sm:text-lg">{currentQuestion.explanation}</p>
+              {drinkingRules && !session.isCorrect && <p className="mt-2 flex items-center gap-2 text-sm font-semibold text-violet-300"><BeerMug className="shrink-0"/>{session.mode === 'teams' ? t.teamSip : t.takeSip}</p>}
             </div>
           )}
           {notice && <p role="alert" className="rounded-xl border border-rose-400/30 bg-rose-500/10 p-3 text-sm text-rose-100">{notice}</p>}
@@ -461,82 +496,63 @@ export default function PartyTriviaGame({onExit}: {onExit: () => void}) {
   }
 
   return (
-    <main className="mx-auto flex min-h-screen max-w-6xl flex-col gap-5 p-4 sm:p-7">
-      {header}
-      <section className="flex items-center gap-4 rounded-3xl border border-violet-300/15 bg-gradient-to-r from-violet-950/40 to-zinc-950/50 p-4 sm:p-6">
-        <img src="/party-trivia-logo.webp" alt="" className="size-14 shrink-0 rounded-2xl object-cover sm:size-16"/>
-        <div><p className="text-xs font-bold uppercase tracking-[.22em] text-violet-300">{t.setup}</p><h1 className="text-3xl font-black tracking-tight sm:text-4xl">{t.title}</h1><p className="mt-1 text-sm text-zinc-400 sm:text-base">{t.subtitle}</p></div>
-      </section>
-
-      <div className="grid flex-1 items-start gap-5 lg:grid-cols-[minmax(0,1.15fr)_minmax(20rem,.85fr)]">
-        <div className="space-y-5">
-          <section className="rounded-3xl border border-white/10 bg-white/[.035] p-4 sm:p-5">
-            <h2 className="mb-3 text-lg font-black">{t.chooseMode}</h2>
-            <div className="grid gap-2 sm:grid-cols-3">
-              {(['players', 'teams'] as const).map(option => (
-                <button key={option} onClick={() => setMode(option)} aria-pressed={mode === option} className={`rounded-2xl border p-3 text-left transition ${mode === option ? 'border-violet-300/50 bg-violet-500/15 text-white' : 'border-white/10 bg-black/15 text-zinc-300 hover:bg-white/[.06]'}`}>
-                  <span className="block font-black">{t.modes[option]}</span>
-                  <span className="mt-1 block text-xs leading-relaxed text-zinc-400">{option === 'players' ? t.playersDescription : t.teamsDescription}</span>
-                </button>
-              ))}
+    <div className="home-shell trivia-setup-shell">
+      <PlayingCardDecorations/>
+      <main className="trivia-setup">
+        <nav className="trivia-setup-nav" aria-label={t.setup}>
+          <button onClick={leave}><ArrowLeft size={18}/>{t.back}</button>
+          <button onClick={() => void toggleFullscreen()} aria-label={isFullscreen ? t.exitFullscreen : t.fullscreen}>{isFullscreen ? <Minimize2 size={18}/> : <Maximize2 size={18}/>}</button>
+        </nav>
+        <header className="trivia-setup-heading">
+          <div><p className="trivia-eyebrow">{t.title}</p><h1>Party <span>Trivia</span></h1><p className="trivia-subtitle">{t.subtitle}</p></div>
+          <img src="/party-trivia-logo.webp" alt=""/>
+        </header>
+        <div className="trivia-setup-columns">
+          <section className="trivia-panel trivia-controls" aria-label={t.setup}>
+            <h2>{t.gameMode}</h2>
+            <div className="trivia-mode" role="group" aria-label={t.chooseMode}>
+              {(['players', 'teams'] as const).map(option => <button key={option} aria-pressed={mode === option} title={option === 'players' ? t.playersDescription : t.teamsDescription} onClick={() => setMode(option)}><Users size={20}/>{option === 'players' ? t.playerLabel : t.teams}</button>)}
             </div>
+            <section className="trivia-participants">
+              <h2>{mode === 'teams' ? t.teams : t.playerLabel}</h2>
+              <div className="trivia-name-list">
+                {names.map((name, index) => <div key={`${mode}-${index}`} className="trivia-name-row">
+                  <span className="trivia-avatar" aria-hidden="true">{mode === 'teams' ? <Users size={18}/> : <UserRound size={18}/>}</span>
+                  <input aria-label={format(mode === 'teams' ? t.teamName : t.playerName, {number: index + 1})} value={name} maxLength={24} onChange={event => updateName(mode === 'teams' ? setTeamNames : setPlayerNames, index, event.target.value)}/>
+                  <button aria-label={`Remove ${name || (mode === 'teams' ? t.teams : t.players)}`} disabled={names.length <= 2} onClick={() => removeName(mode === 'teams' ? setTeamNames : setPlayerNames, index)}><X size={16}/></button>
+                </div>)}
+              </div>
+              <button className="trivia-add" disabled={names.length >= (mode === 'teams' ? 6 : 8)} onClick={() => addName(mode === 'teams' ? setTeamNames : setPlayerNames, names.length, mode === 'teams' ? 'team' : 'player')}><Plus size={18}/>{mode === 'teams' ? t.addTeam : t.addPlayer}</button>
+              {!namesAreValid && <p className="trivia-validation" role="status">{t.fixNames}</p>}
+            </section>
+            <section className="trivia-settings">
+              <h2>{t.gameSettings}</h2>
+              <label><Gauge size={19}/><span>{t.difficulty}</span><select value={difficulty} onChange={event => setDifficulty(event.target.value as TriviaDifficulty)}>{(['easy', 'medium', 'hard', 'mixed'] as const).map(value => <option key={value} value={value}>{t.difficulties[value]}</option>)}</select></label>
+              <label><List size={19}/><span>{t.questionCount}</span><select value={questionCount} onChange={event => setQuestionCount(Number(event.target.value))}>{QUESTION_COUNTS.map(count => <option key={count} value={count}>{count}</option>)}</select></label>
+              <label><Timer size={19}/><span>{t.answerTimer}</span><select value={timerSeconds === null ? 'no-limit' : timerSeconds} onChange={event => setTimerSeconds(event.target.value === 'no-limit' ? null : Number(event.target.value))}><option value="no-limit">{t.noTimeLimit}</option>{TIMER_LENGTHS.map(seconds => <option key={seconds} value={seconds}>{seconds} {t.seconds}</option>)}</select></label>
+              <label><BeerMug/><span>{t.drinkingRules}</span><select value={drinkingRules ? 'on' : 'off'} onChange={event => setDrinkingRules(event.target.value === 'on')} aria-describedby={drinkingRules ? 'trivia-drinking-description' : undefined}><option value="off">{t.drinkingOff}</option><option value="on">{t.drinkingOn}</option></select></label>
+              {drinkingRules && <p id="trivia-drinking-description" className="mt-1 text-xs leading-relaxed text-violet-300">{t.drinkingDescription}</p>}
+            </section>
           </section>
-
-          <section className="rounded-3xl border border-white/10 bg-white/[.035] p-4 sm:p-5">
-            <div className="mb-3 flex items-center justify-between"><h2 className="text-lg font-black">{mode === 'teams' ? t.teams : t.players}</h2><span className="text-xs text-zinc-500">{names.length} {mode === 'teams' ? t.teamUnit : t.playerUnit}</span></div>
-            <div className="space-y-2">
-                {names.map((name, index) => (
-                  <div key={`${mode}-${index}`} className="flex items-center gap-2">
-                    <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-white/[.06] text-sm font-black text-violet-200">{index + 1}</span>
-                    <input aria-label={format(mode === 'teams' ? t.teamName : t.playerName, {number: index + 1})} value={name} maxLength={24} onChange={event => updateName(mode === 'teams' ? setTeamNames : setPlayerNames, index, event.target.value)} className="h-12 min-w-0 flex-1 rounded-xl border border-white/10 bg-black/30 px-4 font-bold text-white outline-none transition focus:border-violet-300/50"/>
-                    <button aria-label={`Remove ${name || (mode === 'teams' ? t.teams : t.players)}`} disabled={names.length <= 2} onClick={() => removeName(mode === 'teams' ? setTeamNames : setPlayerNames, index)} className="grid size-11 shrink-0 place-items-center rounded-xl text-zinc-500 transition hover:bg-rose-500/10 hover:text-rose-200 disabled:opacity-30"><Trash2 size={17}/></button>
-                  </div>
-                ))}
-                <button disabled={names.length >= (mode === 'teams' ? 6 : 8)} onClick={() => addName(mode === 'teams' ? setTeamNames : setPlayerNames, names.length, mode === 'teams' ? 'team' : 'player')} className="flex min-h-11 items-center gap-2 rounded-xl px-3 text-sm font-bold text-violet-200 transition hover:bg-violet-400/10 disabled:opacity-40"><Plus size={17}/>{mode === 'teams' ? t.addTeam : t.addPlayer}</button>
-            </div>
-          </section>
-
-          <section className="rounded-3xl border border-white/10 bg-white/[.035] p-4 sm:p-5">
-            <div className="mb-3 flex items-center justify-between gap-3"><h2 className="text-lg font-black">{t.categories}</h2><button onClick={() => setCategories([...TRIVIA_CATEGORIES])} className="rounded-lg px-2 py-1 text-xs font-bold text-violet-200 hover:bg-violet-400/10">{t.selectAll}</button></div>
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+          <section className="trivia-panel trivia-categories" aria-labelledby="trivia-categories-heading">
+            <div className="trivia-category-heading"><h2 id="trivia-categories-heading">{t.categories} <span>{categories.length}/{TRIVIA_CATEGORIES.length}</span></h2><button onClick={() => setCategories(categories.length === TRIVIA_CATEGORIES.length ? [] : [...TRIVIA_CATEGORIES])}>{categories.length === TRIVIA_CATEGORIES.length ? t.clearAll : t.selectAll}</button></div>
+            <div className="trivia-category-grid">
               {TRIVIA_CATEGORIES.map(category => {
                 const selected = categories.includes(category);
-                return <button key={category} onClick={() => toggleCategory(category)} aria-pressed={selected} className={`min-h-12 rounded-xl border px-3 py-2 text-left text-xs font-bold transition sm:text-sm ${selected ? 'border-violet-300/35 bg-violet-500/10 text-violet-100' : 'border-white/10 bg-black/15 text-zinc-400 hover:bg-white/[.06]'}`}>
-                  <span className={`mr-2 inline-block size-2 rounded-full ${selected ? 'bg-violet-300' : 'bg-zinc-700'}`}/>{t.categoriesById[category]}
-                </button>;
+                const {icon: Icon, accent} = CATEGORY_VISUALS[category];
+                return <button key={category} onClick={() => toggleCategory(category)} aria-pressed={selected} className="trivia-category" style={{'--category-accent': accent} as CSSProperties}><Icon className="trivia-category-icon" size={32} strokeWidth={1.7}/><span>{t.categoriesById[category]}</span><span className="trivia-category-check" aria-hidden="true">{selected && <Check size={15} strokeWidth={3}/>}</span></button>;
               })}
             </div>
+            <div className="trivia-category-help" role="status"><p>{format(t.questionsAvailable, {count: availableCount})}</p><p>{questionBank.length === 0 ? t.noQuestions : availableCount === 0 ? (categories.length ? t.noMatchingQuestions : t.selectCategory) : t.howToPlay}</p></div>
           </section>
         </div>
-
-        <aside className="space-y-5 lg:sticky lg:top-5">
-          <section className="space-y-4 rounded-3xl border border-white/10 bg-white/[.035] p-4 sm:p-5">
-            <h2 className="text-lg font-black">{t.setup}</h2>
-            <label className="block space-y-2 text-sm font-bold text-zinc-300">{t.difficulty}
-              <select value={difficulty} onChange={event => setDifficulty(event.target.value as TriviaDifficulty)} className="h-12 w-full rounded-xl border border-white/10 bg-zinc-900 px-4 text-base text-white outline-none focus:border-violet-300/50">
-                {(['easy', 'medium', 'hard', 'mixed'] as const).map(value => <option key={value} value={value}>{t.difficulties[value]}</option>)}
-              </select>
-            </label>
-            <label className="block space-y-2 text-sm font-bold text-zinc-300">{t.questionCount}
-              <select value={questionCount} onChange={event => setQuestionCount(Number(event.target.value))} className="h-12 w-full rounded-xl border border-white/10 bg-zinc-900 px-4 text-base text-white outline-none focus:border-violet-300/50">
-                {QUESTION_COUNTS.map(count => <option key={count} value={count}>{count}</option>)}
-              </select>
-            </label>
-            <label className="block space-y-2 text-sm font-bold text-zinc-300">{t.answerTimer}
-              <select value={timerSeconds === null ? 'no-limit' : timerSeconds} onChange={event => setTimerSeconds(event.target.value === 'no-limit' ? null : Number(event.target.value))} className="h-12 w-full rounded-xl border border-white/10 bg-zinc-900 px-4 text-base text-white outline-none focus:border-violet-300/50">
-                <option value="no-limit">{t.noTimeLimit}</option>
-                {TIMER_LENGTHS.map(seconds => <option key={seconds} value={seconds}>{seconds} {t.seconds}</option>)}
-              </select>
-            </label>
-            <p className="rounded-xl border border-white/5 bg-black/20 p-3 text-sm text-zinc-300">{format(t.questionsAvailable, {count: availableCount})}</p>
-            <div role="status" className={`rounded-xl border p-3 text-sm leading-relaxed ${availableCount ? 'border-emerald-300/15 bg-emerald-500/[.06] text-emerald-100/80' : 'border-amber-300/20 bg-amber-400/[.06] text-amber-100/90'}`}>
-              {questionBank.length === 0 ? t.noQuestions : availableCount === 0 ? (categories.length ? t.noMatchingQuestions : t.selectCategory) : t.howToPlay}
-            </div>
-            {notice && <p role="alert" className="rounded-xl border border-rose-400/30 bg-rose-500/10 p-3 text-sm text-rose-100">{notice}</p>}
-            <Btn disabled={!availableCount || !namesAreValid || !categories.length || isPreparing} aria-busy={isPreparing} onClick={startGame} className="bg-gradient-to-r from-violet-600 to-fuchsia-600">{isPreparing ? t.preparing : t.start}<ChevronRight className="ml-2 inline" size={20}/></Btn>
-          </section>
-        </aside>
-      </div>
-    </main>
+        {notice && <p role="alert" className="trivia-validation">{notice}</p>}
+        <footer className="trivia-action-bar">
+          <div className="trivia-summary" role="status" aria-live="polite"><Users size={23}/><div><p>{names.length} {mode === 'teams' ? t.teamUnit : t.playerUnit} · {Math.min(questionCount, availableCount)} {t.question.toLowerCase()}s · {t.difficulties[difficulty]}</p><p>{categories.length}/{TRIVIA_CATEGORIES.length} {t.categories.toLowerCase()} · {timerSeconds === null ? t.noTimeLimit : `${timerSeconds} ${t.seconds}`}</p></div></div>
+          <button className="trivia-start" disabled={!availableCount || !namesAreValid || !categories.length || isPreparing} aria-busy={isPreparing} onClick={startGame}><Play size={21}/>{isPreparing ? t.preparing : t.start}</button>
+        </footer>
+      </main>
+    </div>
   );
 }
+
