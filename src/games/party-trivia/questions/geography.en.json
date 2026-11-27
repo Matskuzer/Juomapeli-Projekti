@@ -1,0 +1,5784 @@
+[
+  {
+    "id": "geo_0001",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is directly south of the United States?",
+    "answers": [
+      "Canada",
+      "Brazil",
+      "Mexico",
+      "Colombia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The two countries share a long land border from the Pacific to the Gulf of Mexico."
+  },
+  {
+    "id": "geo_0002",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which is the largest US state by land area?",
+    "answers": [
+      "Montana",
+      "California",
+      "Alaska",
+      "Texas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Alaska is more than twice the size of Texas."
+  },
+  {
+    "id": "geo_0003",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What does erosion do to rocks and soil?",
+    "answers": [
+      "Wears them away",
+      "Makes them heavier",
+      "Stops them moving",
+      "Turns them into metal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Water, wind and ice can remove and transport surface material."
+  },
+  {
+    "id": "geo_0004",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which natural hazard is most likely near an active volcano?",
+    "answers": [
+      "Coastal tides",
+      "Avalanches in all seasons",
+      "Ashfall",
+      "Sandstorms only"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Volcanic eruptions can send ash high into the atmosphere."
+  },
+  {
+    "id": "geo_0005",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which strait separates Spain from Morocco?",
+    "answers": [
+      "Strait of Gibraltar",
+      "Strait of Hormuz",
+      "Bosphorus",
+      "Bering Strait"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It links the Atlantic Ocean and the Mediterranean Sea."
+  },
+  {
+    "id": "geo_0006",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is shown in this outline?",
+    "image": "./outlines/italy.svg",
+    "imageType": "outline",
+    "answers": [
+      "Italy",
+      "Spain",
+      "Greece",
+      "Croatia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Italian peninsula extends into the Mediterranean, with Sicily near its toe."
+  },
+  {
+    "id": "geo_0007",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is the midnight sun?",
+    "answers": [
+      "A bright star near the horizon",
+      "A full moon in summer",
+      "Sunlight visible at midnight",
+      "An eclipse at noon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "In polar regions the Sun can remain above the horizon throughout a summer day."
+  },
+  {
+    "id": "geo_0008",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Canada",
+      "United Kingdom",
+      "United States",
+      "Australia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The United States flag has 50 stars for its 50 states and 13 stripes for the original colonies.",
+    "image": "./flags/us.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0009",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "In which general direction is Italy from Germany?",
+    "answers": [
+      "West",
+      "North",
+      "South",
+      "Northwest"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Italy lies south of Germany, beyond the Alps."
+  },
+  {
+    "id": "geo_0010",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of India?",
+    "answers": [
+      "Chennai",
+      "Kolkata",
+      "New Delhi",
+      "Mumbai"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "New Delhi is a district within the larger Delhi urban area."
+  },
+  {
+    "id": "geo_0011",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which tiny country is home to the famous Monte Carlo casino?",
+    "answers": [
+      "France",
+      "Monaco",
+      "Switzerland",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Monte Carlo is a district of Monaco on the Mediterranean coast."
+  },
+  {
+    "id": "geo_0012",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Why does the same moment have different local times around the world?",
+    "answers": [
+      "The oceans move",
+      "Earth rotates",
+      "Earth changes size",
+      "The Moon changes shape"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Different longitudes face the Sun at different times."
+  },
+  {
+    "id": "geo_0013",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of Iceland?",
+    "answers": [
+      "Akureyri",
+      "Reykjavík",
+      "Keflavík",
+      "Selfoss"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Reykjavík lies on the southwestern coast of Iceland."
+  },
+  {
+    "id": "geo_0014",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the region of Normandy?",
+    "answers": [
+      "Belgium",
+      "Spain",
+      "France",
+      "United Kingdom"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Normandy lies along the English Channel in northern France."
+  },
+  {
+    "id": "geo_0015",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries is crossed by the equator?",
+    "answers": [
+      "Japan",
+      "Kenya",
+      "Spain",
+      "Morocco"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The equator passes through central Kenya."
+  },
+  {
+    "id": "geo_0016",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the region of Bavaria?",
+    "answers": [
+      "Austria",
+      "Belgium",
+      "Switzerland",
+      "Germany"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bavaria is Germany's largest state by area and borders the Alps."
+  },
+  {
+    "id": "geo_0017",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Italy",
+      "France",
+      "Ireland",
+      "Netherlands"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "France gave the Statue of Liberty to the United States as a gift, and it was unveiled in New York in 1886.",
+    "image": "./flags/fr.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0018",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Belgium",
+      "Austria",
+      "Germany",
+      "Netherlands"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Germany is home to Cologne Cathedral, which took more than six centuries to complete.",
+    "image": "./flags/de.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0019",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which natural feature is usually shown by contour lines on a map?",
+    "answers": [
+      "Population",
+      "National borders",
+      "Elevation",
+      "Rainfall"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Contour lines join places of equal height above a reference level."
+  },
+  {
+    "id": "geo_0020",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which European country is known for reclaiming land from the sea using dikes?",
+    "answers": [
+      "Hungary",
+      "Netherlands",
+      "Austria",
+      "Switzerland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Dutch polders are low-lying areas protected from flooding and drained for use."
+  },
+  {
+    "id": "geo_0021",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of the Netherlands?",
+    "answers": [
+      "Rotterdam",
+      "The Hague",
+      "Utrecht",
+      "Amsterdam"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The government is based in The Hague even though Amsterdam is the capital."
+  },
+  {
+    "id": "geo_0022",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries is landlocked?",
+    "answers": [
+      "Norway",
+      "Greece",
+      "Switzerland",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Switzerland has no direct access to an ocean or sea."
+  },
+  {
+    "id": "geo_0023",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is the imaginary line around Earth's middle called?",
+    "answers": [
+      "Prime meridian",
+      "Equator",
+      "Tropic of Cancer",
+      "Arctic Circle"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The equator divides Earth into Northern and Southern Hemispheres."
+  },
+  {
+    "id": "geo_0024",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the city of Cape Town?",
+    "answers": [
+      "South Africa",
+      "Kenya",
+      "New Zealand",
+      "Australia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cape Town sits beneath Table Mountain near Africa's southwestern tip."
+  },
+  {
+    "id": "geo_0025",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/br.svg",
+    "imageType": "flag",
+    "answers": [
+      "Argentina",
+      "Mexico",
+      "Brazil",
+      "Colombia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Brazil contains roughly two-thirds of the Amazon River basin, which stretches across several countries."
+  },
+  {
+    "id": "geo_0026",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country borders the contiguous United States to the north?",
+    "answers": [
+      "Mexico",
+      "Canada",
+      "Russia",
+      "Iceland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The border stretches from the Atlantic to the Pacific."
+  },
+  {
+    "id": "geo_0027",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city lies across the Øresund from Malmö?",
+    "answers": [
+      "Copenhagen",
+      "Helsinki",
+      "Hamburg",
+      "Oslo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A bridge and tunnel link southern Sweden to Denmark."
+  },
+  {
+    "id": "geo_0028",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "France",
+      "Ireland",
+      "Italy",
+      "Spain"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Italy completely surrounds two independent countries: Vatican City and San Marino.",
+    "image": "./flags/it.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0029",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of Thailand?",
+    "answers": [
+      "Phuket",
+      "Chiang Mai",
+      "Bangkok",
+      "Pattaya"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bangkok lies on the Chao Phraya River."
+  },
+  {
+    "id": "geo_0030",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these cities is farthest north?",
+    "answers": [
+      "Rome",
+      "Madrid",
+      "Athens",
+      "Reykjavík"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Iceland's capital lies around 64 degrees north."
+  },
+  {
+    "id": "geo_0031",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Spain",
+      "Portugal",
+      "Italy",
+      "Romania"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Spain is famous for La Tomatina, a festival in which people throw tomatoes at one another.",
+    "image": "./flags/es.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0032",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which place would generally have the longest summer daylight?",
+    "answers": [
+      "Equatorial Kenya",
+      "Southern Italy",
+      "Southern Spain",
+      "Northern Norway"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "High northern latitudes experience very long days during the Northern Hemisphere summer."
+  },
+  {
+    "id": "geo_0033",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these places is closest to the equator?",
+    "answers": [
+      "London",
+      "Singapore",
+      "Sydney",
+      "Tokyo"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Singapore lies just over one degree north of the equator."
+  },
+  {
+    "id": "geo_0034",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country has the Canary Islands?",
+    "answers": [
+      "Morocco",
+      "France",
+      "Spain",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The volcanic islands lie off the northwestern coast of Africa."
+  },
+  {
+    "id": "geo_0035",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Why do ships use canals such as the Panama Canal?",
+    "answers": [
+      "To avoid carrying cargo",
+      "To shorten travel routes",
+      "To increase ocean depth",
+      "To stop all storms"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Canals connect bodies of water that would otherwise require a much longer voyage."
+  },
+  {
+    "id": "geo_0036",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which mountain is shown in this photo?",
+    "answers": [
+      "Mount Kilimanjaro",
+      "Mount Fuji",
+      "Mount Rainier",
+      "Mount Etna"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mount Fuji is Japan's highest mountain and an iconic volcano known for its symmetrical shape.",
+    "image": "./landmarks/mount-fuji.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0037",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/ie.svg",
+    "imageType": "flag",
+    "answers": [
+      "Italy",
+      "France",
+      "Ireland",
+      "Belgium"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ireland is often called the Emerald Isle because of its lush green countryside."
+  },
+  {
+    "id": "geo_0038",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Vietnam",
+      "China",
+      "Turkey",
+      "Japan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "China uses a single official time zone despite stretching across a vast part of Asia.",
+    "image": "./flags/cn.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0039",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is Ibiza part of?",
+    "answers": [
+      "Croatia",
+      "Spain",
+      "Greece",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ibiza lies in the western Mediterranean near Spain's mainland."
+  },
+  {
+    "id": "geo_0040",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "New Zealand",
+      "United Kingdom",
+      "Australia",
+      "United States"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Australia is home to the platypus, one of the few mammals that lay eggs.",
+    "image": "./flags/au.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0041",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is the largest ocean on Earth?",
+    "answers": [
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Pacific covers more area than all of Earth's land combined."
+  },
+  {
+    "id": "geo_0042",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Ireland",
+      "Pakistan",
+      "India",
+      "Bangladesh"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "India is the birthplace of the ancient board game chaturanga, an ancestor of modern chess.",
+    "image": "./flags/in.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0043",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/gb.svg",
+    "imageType": "flag",
+    "answers": [
+      "United Kingdom",
+      "Canada",
+      "France",
+      "Ireland"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The United Kingdom's flag combines crosses associated with England, Scotland and Ireland, but does not include the Welsh dragon."
+  },
+  {
+    "id": "geo_0044",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of Egypt?",
+    "answers": [
+      "Luxor",
+      "Aswan",
+      "Alexandria",
+      "Cairo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cairo grew near the southern end of the Nile Delta."
+  },
+  {
+    "id": "geo_0045",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which sea lies between southern Europe and northern Africa?",
+    "answers": [
+      "Baltic Sea",
+      "Mediterranean Sea",
+      "North Sea",
+      "Caribbean Sea"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Mediterranean connects to the Atlantic through the Strait of Gibraltar."
+  },
+  {
+    "id": "geo_0046",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is the smallest independent state by area?",
+    "answers": [
+      "Liechtenstein",
+      "Monaco",
+      "Vatican City",
+      "San Marino"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Vatican City covers less than one square kilometre inside Rome."
+  },
+  {
+    "id": "geo_0047",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Greece",
+      "Finland",
+      "Iceland",
+      "Uruguay"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Greece hosted the first modern Olympic Games in Athens in 1896.",
+    "image": "./flags/gr.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0048",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries has a Pacific coastline?",
+    "answers": [
+      "Paraguay",
+      "Argentina",
+      "Uruguay",
+      "Peru"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Peru's western coast faces the Pacific Ocean."
+  },
+  {
+    "id": "geo_0049",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is famous for its annual Rio Carnival?",
+    "answers": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Buenos Aires",
+      "Lima"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The celebration includes samba parades in the city's Sambadrome."
+  },
+  {
+    "id": "geo_0050",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which continent has no permanent native human population?",
+    "answers": [
+      "Antarctica",
+      "South America",
+      "Australia",
+      "Africa"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Scientists and support staff live in research stations, often for limited periods."
+  },
+  {
+    "id": "geo_0051",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which sea separates Saudi Arabia from northeastern Africa?",
+    "answers": [
+      "Black Sea",
+      "Arabian Sea",
+      "Caspian Sea",
+      "Red Sea"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Red Sea connects to the Indian Ocean through the Bab el-Mandeb strait."
+  },
+  {
+    "id": "geo_0052",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "In which city is this landmark located?",
+    "answers": [
+      "Brussels",
+      "Paris",
+      "London",
+      "Rome"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Eiffel Tower was completed in 1889 for the World's Fair in Paris.",
+    "image": "./landmarks/eiffel-tower.webp",
+    "imageType": "landmark"
+  },
+  {
+    "id": "geo_0053",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is home to this landmark?",
+    "answers": [
+      "New York City",
+      "Boston",
+      "Philadelphia",
+      "Washington, D.C."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Statue of Liberty stands on Liberty Island in New York Harbor.",
+    "image": "./landmarks/statue-of-liberty.webp",
+    "imageType": "landmark"
+  },
+  {
+    "id": "geo_0054",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is famous for its fjords along the Atlantic coast?",
+    "answers": [
+      "Netherlands",
+      "Norway",
+      "Belgium",
+      "Poland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Glaciers carved Norway's deep, narrow coastal valleys."
+  },
+  {
+    "id": "geo_0055",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Tunisia",
+      "Turkey",
+      "Algeria",
+      "Pakistan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Turkey's largest city, Istanbul, straddles Europe and Asia, with the Bosphorus separating its two sides.",
+    "image": "./flags/tr.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0056",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which sea lies between Italy and Croatia?",
+    "answers": [
+      "Adriatic Sea",
+      "Aegean Sea",
+      "Baltic Sea",
+      "Black Sea"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Adriatic is the northern arm of the Mediterranean between the two coasts."
+  },
+  {
+    "id": "geo_0057",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which sea lies between Great Britain and Denmark?",
+    "answers": [
+      "Baltic Sea",
+      "North Sea",
+      "Norwegian Sea",
+      "Irish Sea"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The North Sea lies between Great Britain and Denmark, with Norway along its northeastern coast."
+  },
+  {
+    "id": "geo_0058",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is home to the Vatican?",
+    "answers": [
+      "Rome",
+      "Athens",
+      "Paris",
+      "Madrid"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Vatican City is an independent state enclosed by Rome."
+  },
+  {
+    "id": "geo_0059",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which ocean separates Europe from North America?",
+    "answers": [
+      "Arctic Ocean",
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Transatlantic flights cross this ocean between the two continents."
+  },
+  {
+    "id": "geo_0060",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/gb-wls.svg",
+    "imageType": "flag",
+    "answers": [
+      "Wales",
+      "Northern Ireland",
+      "England",
+      "Scotland"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wales has a red dragon on its flag, a symbol linked to an old legend about a battle between red and white dragons."
+  },
+  {
+    "id": "geo_0061",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is the name for a city and its surrounding built-up suburbs?",
+    "answers": [
+      "Archipelago",
+      "Metropolitan area",
+      "National park",
+      "Watershed"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A metropolitan area includes the central city and nearby connected communities."
+  },
+  {
+    "id": "geo_0062",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries has the largest land area?",
+    "answers": [
+      "Germany",
+      "France",
+      "Japan",
+      "Canada"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Canada is the second-largest country by total area, after Russia."
+  },
+  {
+    "id": "geo_0063",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Why do tropical regions near the equator generally stay warm throughout the year?",
+    "answers": [
+      "They are much closer to the Moon",
+      "They receive more direct sunlight",
+      "They have no clouds",
+      "They rotate more slowly"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sunlight strikes these regions at a relatively high angle throughout the year."
+  },
+  {
+    "id": "geo_0064",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is famous for its canals and Anne Frank House?",
+    "answers": [
+      "Brussels",
+      "Copenhagen",
+      "Venice",
+      "Amsterdam"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Amsterdam's ring of canals was developed extensively during the seventeenth century."
+  },
+  {
+    "id": "geo_0065",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What can cause a volcanic island to grow larger?",
+    "answers": [
+      "Sand turning into salt",
+      "Ocean tides rising",
+      "Glaciers melting",
+      "Lava cooling into rock"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "New lava can form solid land when it reaches the sea."
+  },
+  {
+    "id": "geo_0066",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What does a map scale help you work out?",
+    "answers": [
+      "Air temperature",
+      "Local time",
+      "Population",
+      "Real-world distance"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A scale shows how a distance on the map relates to actual distance."
+  },
+  {
+    "id": "geo_0067",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is famous for the skyscraper called the Empire State Building?",
+    "answers": [
+      "Toronto",
+      "Chicago",
+      "New York City",
+      "Boston"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Art Deco tower opened in Manhattan in 1931."
+  },
+  {
+    "id": "geo_0068",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these Nordic countries is not usually counted as part of Scandinavia?",
+    "answers": [
+      "Finland",
+      "Sweden",
+      "Norway",
+      "Denmark"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Scandinavia normally means Denmark, Norway and Sweden; Finland is a Nordic country."
+  },
+  {
+    "id": "geo_0069",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is famous for the island of Santorini?",
+    "answers": [
+      "Turkey",
+      "Spain",
+      "Italy",
+      "Greece"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Santorini's curved island group surrounds a volcanic caldera."
+  },
+  {
+    "id": "geo_0070",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the famous Lake Como?",
+    "answers": [
+      "Austria",
+      "France",
+      "Switzerland",
+      "Italy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The lake lies in the foothills of the Alps in northern Italy."
+  },
+  {
+    "id": "geo_0071",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the famous Black Forest?",
+    "answers": [
+      "Switzerland",
+      "Austria",
+      "France",
+      "Germany"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The forested mountain region lies in southwestern Germany."
+  },
+  {
+    "id": "geo_0072",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of Mexico?",
+    "answers": [
+      "Mexico City",
+      "Cancún",
+      "Monterrey",
+      "Guadalajara"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Mexico City was built on the site of the Aztec capital Tenochtitlan."
+  },
+  {
+    "id": "geo_0073",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Norway",
+      "Finland",
+      "Iceland",
+      "Sweden"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Iceland established its parliament around 930, making it one of the oldest parliamentary institutions in the world.",
+    "image": "./flags/is.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0074",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which ocean surrounds the geographic North Pole?",
+    "answers": [
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean",
+      "Pacific Ocean"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Unlike the South Pole, the North Pole lies over an ocean."
+  },
+  {
+    "id": "geo_0075",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Japan",
+      "Mongolia",
+      "South Korea",
+      "China"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "South Korea uses Hangul, an alphabet created in the 15th century under King Sejong to make reading and writing more accessible.",
+    "image": "./flags/kr.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0076",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of China?",
+    "answers": [
+      "Beijing",
+      "Guangzhou",
+      "Hong Kong",
+      "Shanghai"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Beijing lies in northern China and has served as capital under several dynasties."
+  },
+  {
+    "id": "geo_0077",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Mexico",
+      "Italy",
+      "Ireland",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Mexico has a long history of cacao use, and Indigenous peoples there drank chocolate long before modern chocolate bars existed.",
+    "image": "./flags/mx.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0078",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these landmasses is largest by area?",
+    "answers": [
+      "Borneo",
+      "Greenland",
+      "Madagascar",
+      "Australia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Many world maps exaggerate the size of places near the poles."
+  },
+  {
+    "id": "geo_0079",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which landscape is associated with the Australian Outback?",
+    "answers": [
+      "Dry, remote inland areas",
+      "High Alpine glaciers",
+      "Tropical islands only",
+      "Dense Arctic forest"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Outback covers vast sparsely populated parts of inland Australia."
+  },
+  {
+    "id": "geo_0080",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which is the largest of these European countries by area?",
+    "answers": [
+      "Belgium",
+      "Portugal",
+      "Spain",
+      "Netherlands"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Spain covers most of the Iberian Peninsula."
+  },
+  {
+    "id": "geo_0081",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which sea would you cross to travel by ferry from Helsinki to Tallinn?",
+    "answers": [
+      "North Sea",
+      "Black Sea",
+      "Baltic Sea",
+      "Mediterranean Sea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The two capitals face each other across the Gulf of Finland."
+  },
+  {
+    "id": "geo_0082",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is known as the Eternal City?",
+    "answers": [
+      "Paris",
+      "Rome",
+      "Venice",
+      "Athens"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Rome's long history inspired the nickname."
+  },
+  {
+    "id": "geo_0083",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/se.svg",
+    "imageType": "flag",
+    "answers": [
+      "Norway",
+      "Finland",
+      "Sweden",
+      "Denmark"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sweden is home to the original IKEA, founded by Ingvar Kamprad when he was just 17 years old."
+  },
+  {
+    "id": "geo_0084",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "When it is summer in Finland, what season is it in most of New Zealand?",
+    "answers": [
+      "Spring",
+      "Winter",
+      "Summer",
+      "Autumn"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The opposite hemispheres receive their strongest sunlight at different times of year."
+  },
+  {
+    "id": "geo_0085",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which ocean lies between Africa and Australia?",
+    "answers": [
+      "Atlantic Ocean",
+      "Arctic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Indian Ocean also washes the southern shores of Asia."
+  },
+  {
+    "id": "geo_0086",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "In which country can you visit Santa Claus Village near the Arctic Circle?",
+    "answers": [
+      "Iceland",
+      "Finland",
+      "Switzerland",
+      "Canada"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Santa Claus Village is a tourist attraction near Rovaniemi in Finnish Lapland."
+  },
+  {
+    "id": "geo_0087",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these places is most associated with tropical cyclones?",
+    "answers": [
+      "Caribbean Sea",
+      "Arctic Ocean",
+      "Sahara Desert",
+      "Antarctic Plateau"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Warm tropical ocean water provides energy for cyclones."
+  },
+  {
+    "id": "geo_0088",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What usually happens to a river's speed when it enters a broad flat floodplain?",
+    "answers": [
+      "It flows uphill",
+      "It stops permanently",
+      "It slows down",
+      "It always doubles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A gentler slope usually reduces flow speed, allowing sediment to settle."
+  },
+  {
+    "id": "geo_0089",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Uruguay",
+      "Argentina",
+      "Guatemala",
+      "Honduras"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Argentina and Brazil share Iguazu Falls, a spectacular waterfall system made up of hundreds of cascades.",
+    "image": "./flags/ar.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0090",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What makes a desert a desert?",
+    "answers": [
+      "High temperatures all year",
+      "Very little precipitation",
+      "No plants at all",
+      "Sand dunes everywhere"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Deserts can be hot or cold; the defining feature is dryness."
+  },
+  {
+    "id": "geo_0091",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which island is shown in this outline?",
+    "image": "./outlines/great-britain.svg",
+    "imageType": "outline",
+    "answers": [
+      "Ibiza",
+      "Cyprus",
+      "Crete",
+      "Great Britain"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Great Britain covers over 200,000 square kilometres."
+  },
+  {
+    "id": "geo_0092",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which sea is famous for being extremely salty, making floating easy?",
+    "answers": [
+      "Baltic Sea",
+      "Dead Sea",
+      "Red Sea",
+      "Black Sea"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Its high salt concentration makes water unusually dense."
+  },
+  {
+    "id": "geo_0093",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Spain",
+      "Italy",
+      "Portugal",
+      "Mexico"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Portugal is the birthplace of Cristiano Ronaldo, who was born on the island of Madeira.",
+    "image": "./flags/pt.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0094",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which continent is the smallest by land area?",
+    "answers": [
+      "South America",
+      "Europe",
+      "Antarctica",
+      "Australia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Australia is the smallest continent in the conventional seven-continent model."
+  },
+  {
+    "id": "geo_0095",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which ocean would you cross on a direct route from California to Japan?",
+    "answers": [
+      "Arctic Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Both places face opposite sides of the North Pacific."
+  },
+  {
+    "id": "geo_0096",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is an oasis?",
+    "answers": [
+      "A snow-covered mountain",
+      "A dry river mouth",
+      "A place with water and vegetation in a desert",
+      "A small ocean island"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Groundwater or springs can support plants in otherwise dry areas."
+  },
+  {
+    "id": "geo_0097",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which two bodies of water does the Suez Canal connect?",
+    "answers": [
+      "North Sea and Baltic Sea",
+      "Mediterranean Sea and Red Sea",
+      "Black Sea and Baltic Sea",
+      "Atlantic and Pacific"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The canal provides a shorter shipping route between Europe and Asia."
+  },
+  {
+    "id": "geo_0098",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Latvia",
+      "Poland",
+      "Hungary",
+      "Austria"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mozart was born in Salzburg, in present-day Austria, and began composing music as a child.",
+    "image": "./flags/at.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0099",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Czechia",
+      "Slovakia",
+      "Slovenia",
+      "Croatia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Czechia gave the world the word 'robot', popularised by Karel Capek's play R.U.R. in the early 1920s.",
+    "image": "./flags/cz.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0100",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Serbia",
+      "Croatia",
+      "Slovenia",
+      "Slovakia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Croatia is associated with the origins of the necktie, which developed from neckwear worn by Croatian soldiers.",
+    "image": "./flags/hr.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0101",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which hemisphere contains most of Earth's land area?",
+    "answers": [
+      "Southern Hemisphere",
+      "Neither",
+      "Both equally",
+      "Northern Hemisphere"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Most of Eurasia and North America lie north of the equator."
+  },
+  {
+    "id": "geo_0102",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which two oceans does the Panama Canal connect?",
+    "answers": [
+      "Indian and Southern",
+      "Atlantic and Indian",
+      "Pacific and Arctic",
+      "Atlantic and Pacific"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Ships cross Central America rather than travelling around South America."
+  },
+  {
+    "id": "geo_0103",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country borders Norway to the east along most of its length?",
+    "answers": [
+      "Sweden",
+      "Iceland",
+      "Denmark",
+      "Estonia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Norway–Sweden border runs through the Scandinavian mountains."
+  },
+  {
+    "id": "geo_0104",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/ua.svg",
+    "imageType": "flag",
+    "answers": [
+      "Estonia",
+      "Ukraine",
+      "Romania",
+      "Sweden"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ukraine is the birthplace of the melody known in English as 'Carol of the Bells', originally a Ukrainian song called 'Shchedryk'."
+  },
+  {
+    "id": "geo_0105",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What happens to atmospheric pressure as you climb higher?",
+    "answers": [
+      "It stays constant",
+      "It changes only at night",
+      "It increases",
+      "It decreases"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "There is less air above you at higher elevations."
+  },
+  {
+    "id": "geo_0106",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Bulgaria",
+      "Romania",
+      "Hungary",
+      "Italy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hungary is the birthplace of the Rubik's Cube, invented by Hungarian architect Erno Rubik in 1974.",
+    "image": "./flags/hu.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0107",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of Belgium?",
+    "answers": [
+      "Bruges",
+      "Brussels",
+      "Ghent",
+      "Antwerp"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Brussels is also a major centre of European Union institutions."
+  },
+  {
+    "id": "geo_0108",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is shown in this outline?",
+    "image": "./outlines/chile.svg",
+    "imageType": "outline",
+    "answers": [
+      "Uruguay",
+      "Paraguay",
+      "Brazil",
+      "Chile"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Chile extends thousands of kilometres from the Atacama to Patagonia."
+  },
+  {
+    "id": "geo_0109",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Moldova",
+      "Serbia",
+      "Bulgaria",
+      "Romania"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Romania's Transylvania region is famous as the setting of Bram Stoker's novel Dracula.",
+    "image": "./flags/ro.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0110",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which island is shown in this outline?",
+    "image": "./outlines/iceland.svg",
+    "imageType": "outline",
+    "answers": [
+      "Iceland",
+      "Bali",
+      "Cyprus",
+      "Sicily"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Iceland reaches the Arctic Circle on the small island of Grímsey."
+  },
+  {
+    "id": "geo_0111",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which US state is made up entirely of islands?",
+    "answers": [
+      "Hawaii",
+      "Alaska",
+      "California",
+      "Florida"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hawaii is a chain of volcanic islands in the Pacific."
+  },
+  {
+    "id": "geo_0112",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which river is famously associated with ancient Egypt?",
+    "answers": [
+      "Ganges",
+      "Euphrates",
+      "Amazon",
+      "Nile"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Nile provided water and fertile soil for ancient Egyptian settlements."
+  },
+  {
+    "id": "geo_0113",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Estonia",
+      "Lithuania",
+      "Latvia",
+      "Finland"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Estonia introduced internet voting in nationwide local elections in 2005, allowing voters to cast ballots online.",
+    "image": "./flags/ee.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0114",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is famous for its historic region of Transylvania?",
+    "answers": [
+      "Hungary",
+      "Slovakia",
+      "Romania",
+      "Bulgaria"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The region lies within the arc of the Carpathian Mountains."
+  },
+  {
+    "id": "geo_0115",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Austria",
+      "Latvia",
+      "Poland",
+      "Monaco"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Latvia has a strong tradition of mass singing festivals, where thousands of singers perform together.",
+    "image": "./flags/lv.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0116",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which continent would you reach by crossing the Strait of Gibraltar from Spain?",
+    "answers": [
+      "South America",
+      "North America",
+      "Asia",
+      "Africa"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The narrow strait separates southern Spain from northern Morocco."
+  },
+  {
+    "id": "geo_0117",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is famous for the Hollywood sign?",
+    "answers": [
+      "New York City",
+      "Los Angeles",
+      "San Francisco",
+      "Las Vegas"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The sign originally advertised a housing development."
+  },
+  {
+    "id": "geo_0118",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is molten rock called after it reaches Earth's surface?",
+    "answers": [
+      "Granite",
+      "Ash",
+      "Magma",
+      "Lava"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Molten rock underground is magma; at the surface it is lava."
+  },
+  {
+    "id": "geo_0119",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country occupies most of the Arabian Peninsula?",
+    "answers": [
+      "Oman",
+      "Saudi Arabia",
+      "Yemen",
+      "United Arab Emirates"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Saudi Arabia stretches from the Red Sea to the Persian Gulf."
+  },
+  {
+    "id": "geo_0120",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "On a map, what do closely spaced contour lines usually show?",
+    "answers": [
+      "A wide road",
+      "A flat plain",
+      "A steep slope",
+      "A deep ocean current"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A large change in height over a short distance means the slope is steep."
+  },
+  {
+    "id": "geo_0121",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/fi.svg",
+    "imageType": "flag",
+    "answers": [
+      "Finland",
+      "Norway",
+      "Iceland",
+      "Sweden"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Finland has more than three million saunas, roughly one for every two people."
+  },
+  {
+    "id": "geo_0122",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Bulgaria",
+      "Hungary",
+      "Lithuania",
+      "Romania"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lithuania is passionate about basketball, and its men's national team won bronze at three consecutive Olympics from 1992 to 2000.",
+    "image": "./flags/lt.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0123",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is a glacier made mostly of?",
+    "answers": [
+      "Rock",
+      "Sand",
+      "Ice",
+      "Salt"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Glaciers form when accumulated snow compresses into ice and begins to flow."
+  },
+  {
+    "id": "geo_0124",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is known for geothermal hot springs and the Blue Lagoon?",
+    "answers": [
+      "Finland",
+      "Iceland",
+      "Denmark",
+      "Ireland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Iceland's volcanic geology provides abundant geothermal energy."
+  },
+  {
+    "id": "geo_0125",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Why can a city near the sea have milder winters than an inland city at the same latitude?",
+    "answers": [
+      "The sea is closer to the Sun",
+      "Coastal land never freezes",
+      "Seawater stops all winds",
+      "Water stores and releases heat slowly"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Oceans moderate nearby temperatures because water changes temperature slowly."
+  },
+  {
+    "id": "geo_0126",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "Kyrgyzstan",
+      "Mongolia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kazakhstan is the world's largest landlocked country, even though it borders the enormous Caspian Sea.",
+    "image": "./flags/kz.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0127",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Kazakhstan",
+      "Tajikistan",
+      "Turkmenistan",
+      "Uzbekistan"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Uzbekistan is one of only two doubly landlocked countries: every country it borders is also landlocked.",
+    "image": "./flags/uz.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0128",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which river runs through the Amazon rainforest?",
+    "answers": [
+      "Mississippi",
+      "Nile",
+      "Amazon",
+      "Congo"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Amazon carries more water than any other river."
+  },
+  {
+    "id": "geo_0129",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which island is shown in this outline?",
+    "image": "./outlines/greenland.svg",
+    "imageType": "outline",
+    "answers": [
+      "Greenland",
+      "New Guinea",
+      "Madagascar",
+      "Borneo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Most of Greenland is covered by a vast ice sheet."
+  },
+  {
+    "id": "geo_0130",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which European city is home to the famous Trevi Fountain?",
+    "answers": [
+      "Vienna",
+      "Rome",
+      "Madrid",
+      "Paris"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The large Baroque fountain is fed by an ancient aqueduct system."
+  },
+  {
+    "id": "geo_0131",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is nicknamed the Land of the Rising Sun?",
+    "answers": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The name reflects Japan's position east of continental Asia."
+  },
+  {
+    "id": "geo_0132",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these landforms is created by waves cutting into coastal rock?",
+    "answers": [
+      "Sea cliff",
+      "Sand dune",
+      "Mountain pass",
+      "River valley"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Waves can cut into coastal rock to create steep cliffs."
+  },
+  {
+    "id": "geo_0133",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries has both Atlantic and Mediterranean coastlines?",
+    "answers": [
+      "Austria",
+      "Poland",
+      "Spain",
+      "Germany"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Spain's Atlantic coast includes Galicia, while its eastern coast faces the Mediterranean."
+  },
+  {
+    "id": "geo_0134",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the famous palace of Versailles?",
+    "answers": [
+      "Spain",
+      "Austria",
+      "Italy",
+      "France"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The palace is southwest of Paris and was a royal residence."
+  },
+  {
+    "id": "geo_0135",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which island is shown in this outline?",
+    "image": "./outlines/cuba.svg",
+    "imageType": "outline",
+    "answers": [
+      "Jamaica",
+      "Hispaniola",
+      "Puerto Rico",
+      "Cuba"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cuba stretches along the northern edge of the Caribbean Sea."
+  },
+  {
+    "id": "geo_0136",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country shares this waterfall with the United States?",
+    "answers": [
+      "Brazil",
+      "United Kingdom",
+      "Mexico",
+      "Canada"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The falls lie on the Niagara River at the international border.",
+    "image": "./landmarks/niagara-falls.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0137",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries has a larger land area than the United Kingdom?",
+    "answers": [
+      "Belgium",
+      "France",
+      "Portugal",
+      "Switzerland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Metropolitan France is more than twice as large as the UK."
+  },
+  {
+    "id": "geo_0138",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries borders the Arctic Ocean?",
+    "answers": [
+      "Australia",
+      "Canada",
+      "Brazil",
+      "Mexico"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Canada's Arctic islands extend far into the polar region."
+  },
+  {
+    "id": "geo_0139",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these cities is in the Southern Hemisphere?",
+    "answers": [
+      "Miami",
+      "Cairo",
+      "Rome",
+      "Cape Town"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cape Town lies about 34 degrees south of the equator."
+  },
+  {
+    "id": "geo_0140",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which type of forest is most common in the cold northern parts of Finland and Canada?",
+    "answers": [
+      "Boreal forest",
+      "Mangrove forest",
+      "Mediterranean woodland",
+      "Tropical rainforest"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Boreal forests are dominated by cold-tolerant trees such as spruce and pine."
+  },
+  {
+    "id": "geo_0141",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country has the most land area in the world?",
+    "answers": [
+      "Russia",
+      "China",
+      "United States",
+      "Canada"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Russia spans much of northern Eurasia across eleven time zones."
+  },
+  {
+    "id": "geo_0142",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is famous for its tulip fields and traditional windmills?",
+    "answers": [
+      "Denmark",
+      "Germany",
+      "Netherlands",
+      "Belgium"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Dutch countryside is famous for its spring flower fields and historic windmills."
+  },
+  {
+    "id": "geo_0143",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Uzbekistan",
+      "Mongolia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kyrgyzstan has a strong nomadic heritage, and the centre of its flag depicts the roof opening of a traditional yurt.",
+    "image": "./flags/kg.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0144",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the region of Tuscany?",
+    "answers": [
+      "Greece",
+      "France",
+      "Italy",
+      "Spain"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tuscany is known for its rolling hills, vineyards and historic towns."
+  },
+  {
+    "id": "geo_0145",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which mountain is the highest above sea level?",
+    "answers": [
+      "Kilimanjaro",
+      "Mont Blanc",
+      "Mount Everest",
+      "K2"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Everest rises to about 8,849 metres above sea level."
+  },
+  {
+    "id": "geo_0146",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is Sicily part of?",
+    "answers": [
+      "Spain",
+      "Greece",
+      "Malta",
+      "Italy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The island is separated from mainland Italy by the Strait of Messina."
+  },
+  {
+    "id": "geo_0147",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is Crete part of?",
+    "answers": [
+      "Italy",
+      "Cyprus",
+      "Turkey",
+      "Greece"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Crete is the largest Greek island and lies south of the Aegean Sea."
+  },
+  {
+    "id": "geo_0148",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is famous for the Great Barrier Reef?",
+    "answers": [
+      "Mexico",
+      "Australia",
+      "South Africa",
+      "Indonesia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The reef stretches along Australia's northeastern coast."
+  },
+  {
+    "id": "geo_0149",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to Mount Rushmore, with four presidents carved into rock?",
+    "answers": [
+      "United States",
+      "Mexico",
+      "Australia",
+      "Canada"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The carved faces are in the Black Hills of South Dakota."
+  },
+  {
+    "id": "geo_0150",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is the historic site of Pompeii in?",
+    "answers": [
+      "Italy",
+      "Egypt",
+      "Greece",
+      "Turkey"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Pompeii was buried by an eruption of Mount Vesuvius."
+  },
+  {
+    "id": "geo_0151",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is a landlocked country?",
+    "answers": [
+      "A country below sea level",
+      "A country with no sea coast",
+      "A country entirely on islands",
+      "A country with no neighbours"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Landlocked countries rely on overland routes or neighbouring ports for sea trade."
+  },
+  {
+    "id": "geo_0152",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which natural hazard is especially associated with moving tectonic plates?",
+    "answers": [
+      "Fog",
+      "Blizzards",
+      "Heatwaves",
+      "Earthquakes"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Most earthquakes occur where rocks shift along faults."
+  },
+  {
+    "id": "geo_0153",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries lies entirely in the Southern Hemisphere?",
+    "answers": [
+      "Egypt",
+      "New Zealand",
+      "Japan",
+      "Canada"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Both main islands of New Zealand lie well south of the equator."
+  },
+  {
+    "id": "geo_0154",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these cities is closest to the North Pole?",
+    "answers": [
+      "Athens",
+      "Cairo",
+      "Lisbon",
+      "Oslo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Oslo lies near 60 degrees north, farther north than the other cities."
+  },
+  {
+    "id": "geo_0155",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is often called the Emerald Isle?",
+    "answers": [
+      "New Zealand",
+      "Scotland",
+      "Iceland",
+      "Ireland"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Ireland's green landscapes inspired the nickname."
+  },
+  {
+    "id": "geo_0156",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which continent is the largest by land area?",
+    "answers": [
+      "North America",
+      "Europe",
+      "Africa",
+      "Asia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Asia occupies almost a third of Earth's land area."
+  },
+  {
+    "id": "geo_0157",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Turkmenistan",
+      "Uzbekistan",
+      "Kazakhstan",
+      "Tajikistan"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tajikistan is home to the Pamir Mountains, often called the Roof of the World.",
+    "image": "./flags/tj.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0158",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries has a Mediterranean coastline?",
+    "answers": [
+      "Tunisia",
+      "Belgium",
+      "Romania",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tunisia lies on the North African shore opposite Sicily."
+  },
+  {
+    "id": "geo_0159",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Turkmenistan",
+      "Tajikistan",
+      "Uzbekistan",
+      "Azerbaijan"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Turkmenistan is home to the Darvaza gas crater in the Karakum Desert, nicknamed the Door to Hell because of its decades-long fire.",
+    "image": "./flags/tm.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0160",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "In which city is this landmark located?",
+    "answers": [
+      "Edinburgh",
+      "Dublin",
+      "Cardiff",
+      "London"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Elizabeth Tower, which houses the famous Big Ben bell, stands beside the Palace of Westminster in London.",
+    "image": "./landmarks/big-ben.webp",
+    "imageType": "landmark"
+  },
+  {
+    "id": "geo_0161",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "Mongolia",
+      "Bhutan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mongolia is one of the least densely populated countries in the world, with vast grasslands and a strong nomadic heritage.",
+    "image": "./flags/mn.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0162",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Zimbabwe",
+      "Angola",
+      "Kenya",
+      "Mozambique"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mozambique has a particularly unusual national flag featuring a rifle, a hoe and an open book.",
+    "image": "./flags/mz.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0163",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of Australia?",
+    "answers": [
+      "Melbourne",
+      "Brisbane",
+      "Sydney",
+      "Canberra"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Canberra was selected as a compromise between Sydney and Melbourne."
+  },
+  {
+    "id": "geo_0164",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is especially famous for giant pandas in the wild?",
+    "answers": [
+      "India",
+      "Japan",
+      "China",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wild giant pandas live in mountain forests in central China."
+  },
+  {
+    "id": "geo_0165",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What causes most ocean tides?",
+    "answers": [
+      "Changes in rainfall",
+      "The gravitational pull of the Moon and Sun",
+      "Ocean currents alone",
+      "Earthquakes on the seabed"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Moon has the largest effect on Earth's tides, with the Sun also contributing."
+  },
+  {
+    "id": "geo_0166",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which mountain range is home to Mount Everest?",
+    "answers": [
+      "Alps",
+      "Andes",
+      "Rockies",
+      "Himalayas"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Everest stands on the border between Nepal and China."
+  },
+  {
+    "id": "geo_0167",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/ca.svg",
+    "imageType": "flag",
+    "answers": [
+      "United States",
+      "Denmark",
+      "Austria",
+      "Canada"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Canada has the world's longest coastline, stretching along the Atlantic, Pacific and Arctic oceans."
+  },
+  {
+    "id": "geo_0168",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "In which country are these cliffs located?",
+    "answers": [
+      "Denmark",
+      "France",
+      "United Kingdom",
+      "Ireland"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The White Cliffs of Dover are on England's southeast coast, facing the English Channel.",
+    "image": "./landmarks/white-cliffs-of-dover.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0169",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which river runs through the Grand Canyon?",
+    "answers": [
+      "Colorado River",
+      "Missouri River",
+      "Mississippi River",
+      "Rio Grande"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The river has cut through the Colorado Plateau over millions of years."
+  },
+  {
+    "id": "geo_0170",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is a volcano's opening at the top often called?",
+    "answers": [
+      "Crater",
+      "Cave",
+      "Valley",
+      "Delta"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A crater may form around the vent where volcanic material escapes."
+  },
+  {
+    "id": "geo_0171",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is the main reason mountains are generally colder than nearby lowlands?",
+    "answers": [
+      "Mountains block all sunlight",
+      "Rock creates cold air",
+      "Air temperature usually falls with altitude",
+      "Mountains are always closer to the poles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Air expands and cools as pressure decreases with altitude."
+  },
+  {
+    "id": "geo_0172",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What kind of landscape is a fjord?",
+    "answers": [
+      "A coral island",
+      "A deep narrow sea inlet",
+      "A river island",
+      "A flat desert basin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fjords were carved by glaciers and later flooded by the sea."
+  },
+  {
+    "id": "geo_0173",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is famous for the landmark known as the Space Needle?",
+    "answers": [
+      "Chicago",
+      "Toronto",
+      "Seattle",
+      "Boston"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The tower was built for the 1962 World's Fair."
+  },
+  {
+    "id": "geo_0174",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is the island of Bali part of?",
+    "answers": [
+      "Indonesia",
+      "Malaysia",
+      "Thailand",
+      "Philippines"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bali lies between the Indonesian islands of Java and Lombok."
+  },
+  {
+    "id": "geo_0175",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which US state is separated from the contiguous United States by Canada?",
+    "answers": [
+      "Alaska",
+      "Washington",
+      "Hawaii",
+      "Maine"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Alaska borders Canada's Yukon and British Columbia."
+  },
+  {
+    "id": "geo_0176",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the city of Barcelona?",
+    "answers": [
+      "France",
+      "Spain",
+      "Portugal",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Barcelona sits on Spain's Mediterranean coast in Catalonia."
+  },
+  {
+    "id": "geo_0177",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the city of Miami?",
+    "answers": [
+      "Cuba",
+      "Mexico",
+      "Brazil",
+      "United States"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Miami is in Florida, near the southern tip of the state."
+  },
+  {
+    "id": "geo_0178",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which is the smallest of these countries by area?",
+    "answers": [
+      "Monaco",
+      "France",
+      "Italy",
+      "Spain"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Monaco is a tiny coastal city-state surrounded by France on land."
+  },
+  {
+    "id": "geo_0179",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is commonly called the Land of a Thousand Lakes?",
+    "answers": [
+      "Sweden",
+      "Iceland",
+      "Finland",
+      "Norway"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Finland actually contains far more than a thousand lakes."
+  },
+  {
+    "id": "geo_0180",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries has a Baltic Sea coastline?",
+    "answers": [
+      "Austria",
+      "Estonia",
+      "Czechia",
+      "Switzerland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Estonia's coast includes thousands of islands in the Baltic region."
+  },
+  {
+    "id": "geo_0181",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which river flows through Rome?",
+    "answers": [
+      "Tiber",
+      "Po",
+      "Seine",
+      "Danube"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Tiber reaches the Mediterranean west of Rome."
+  },
+  {
+    "id": "geo_0182",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which part of Russia is famous for its vast cold forests and tundra?",
+    "answers": [
+      "Andalusia",
+      "Tuscany",
+      "Bavaria",
+      "Siberia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Siberia extends eastward across much of northern Asia."
+  },
+  {
+    "id": "geo_0183",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which natural feature is created by a river depositing sediment near its mouth?",
+    "answers": [
+      "Fjord",
+      "Crater",
+      "Glacier",
+      "Delta"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Deposited sand and mud can build new land in a branching pattern."
+  },
+  {
+    "id": "geo_0184",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the city of Venice?",
+    "answers": [
+      "Greece",
+      "France",
+      "Italy",
+      "Spain"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Venice was built across islands in a lagoon connected by canals."
+  },
+  {
+    "id": "geo_0185",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country lies across the English Channel from southern England?",
+    "answers": [
+      "Norway",
+      "Germany",
+      "Spain",
+      "France"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The shortest crossing is between Dover and Calais."
+  },
+  {
+    "id": "geo_0186",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is known as the Big Apple?",
+    "answers": [
+      "Boston",
+      "Los Angeles",
+      "New York City",
+      "Chicago"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The nickname became widely associated with the city in the twentieth century."
+  },
+  {
+    "id": "geo_0187",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is home to Central Park?",
+    "answers": [
+      "Chicago",
+      "Washington, D.C.",
+      "Boston",
+      "New York City"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Central Park covers a large rectangular area of Manhattan."
+  },
+  {
+    "id": "geo_0188",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is the capital of Spain?",
+    "answers": [
+      "Barcelona",
+      "Valencia",
+      "Madrid",
+      "Seville"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Madrid sits on a high plateau near the centre of Spain."
+  },
+  {
+    "id": "geo_0189",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the famous prehistoric stone circle Stonehenge?",
+    "answers": [
+      "France",
+      "United Kingdom",
+      "Norway",
+      "Ireland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Stonehenge stands on Salisbury Plain in southern England."
+  },
+  {
+    "id": "geo_0190",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which strait separates Alaska from Russia?",
+    "answers": [
+      "Bering Strait",
+      "English Channel",
+      "Strait of Gibraltar",
+      "Bosporus"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The two continents are separated by a narrow stretch of water."
+  },
+  {
+    "id": "geo_0191",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is the name of this bridge?",
+    "answers": [
+      "Tower Bridge",
+      "London Bridge",
+      "Brooklyn Bridge",
+      "Westminster Bridge"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tower Bridge crosses the River Thames in London and is famous for its two Gothic-style towers and opening central sections.",
+    "image": "./landmarks/tower-bridge.webp",
+    "imageType": "landmark"
+  },
+  {
+    "id": "geo_0192",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which mountain range stretches across Switzerland and Austria?",
+    "answers": [
+      "Pyrenees",
+      "Andes",
+      "Alps",
+      "Carpathians"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Alps cross several countries in central Europe."
+  },
+  {
+    "id": "geo_0193",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What is the name for the tropical grasslands with scattered trees often seen in Africa?",
+    "answers": [
+      "Tundra",
+      "Taiga",
+      "Savanna",
+      "Steppe"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Savannas have distinct wet and dry seasons and support large grazing animals."
+  },
+  {
+    "id": "geo_0194",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which city is famous for the Leaning Tower?",
+    "answers": [
+      "Florence",
+      "Rome",
+      "Venice",
+      "Pisa"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The tower began leaning because of unstable ground beneath it."
+  },
+  {
+    "id": "geo_0195",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which US city is on the Pacific coast rather than the Atlantic coast?",
+    "answers": [
+      "Miami",
+      "Boston",
+      "San Francisco",
+      "New York City"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "San Francisco lies at the entrance to a large bay on California's coast."
+  },
+  {
+    "id": "geo_0196",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/jp.svg",
+    "imageType": "flag",
+    "answers": [
+      "Japan",
+      "Bangladesh",
+      "South Korea",
+      "China"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Japan is the birthplace of karaoke, which takes its name from Japanese words meaning 'empty orchestra'."
+  },
+  {
+    "id": "geo_0197",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which region is famous for its vast tropical rainforest?",
+    "answers": [
+      "Scandinavia",
+      "Sahara",
+      "Amazon Basin",
+      "Siberia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Amazon Basin stretches across several South American countries."
+  },
+  {
+    "id": "geo_0198",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Where are the northern lights most often seen?",
+    "answers": [
+      "In tropical deserts",
+      "Near the Arctic",
+      "In the middle of the Pacific",
+      "Near the equator"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Auroras are most common around Earth's magnetic poles."
+  },
+  {
+    "id": "geo_0199",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country shares the Iberian Peninsula with Spain?",
+    "answers": [
+      "France",
+      "Portugal",
+      "Greece",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Portugal occupies the peninsula's western side."
+  },
+  {
+    "id": "geo_0200",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which of these countries is not in South America?",
+    "answers": [
+      "Chile",
+      "Peru",
+      "Argentina",
+      "Mexico"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mexico is part of North America."
+  },
+  {
+    "id": "geo_0201",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Alexandria founded by Alexander the Great?",
+    "answers": [
+      "Egypt",
+      "Greece",
+      "Italy",
+      "Turkey"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Alexandria sits on Egypt's Mediterranean coast."
+  },
+  {
+    "id": "geo_0202",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which landscape is characterised by treeless plains and permanently frozen subsoil in many places?",
+    "answers": [
+      "Rainforest",
+      "Savanna",
+      "Tundra",
+      "Mediterranean scrub"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Cold temperatures and a short growing season limit tree growth."
+  },
+  {
+    "id": "geo_0203",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country shares a long mountain border with Nepal?",
+    "answers": [
+      "Bangladesh",
+      "China",
+      "Sri Lanka",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Himalayas separate Nepal from the Tibetan Plateau in China."
+  },
+  {
+    "id": "geo_0204",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Why are many large cities built near the mouths of rivers?",
+    "answers": [
+      "More reliable snowfall",
+      "Protection from all floods",
+      "Access to trade by sea and inland waterways",
+      "Fewer tides"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "River mouths often offer access to both inland transport and international shipping."
+  },
+  {
+    "id": "geo_0205",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country contains the famous terraced rice fields of Banaue?",
+    "answers": [
+      "Philippines",
+      "Thailand",
+      "Indonesia",
+      "Vietnam"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The terraces were carved into steep mountain slopes in northern Luzon."
+  },
+  {
+    "id": "geo_0206",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Switzerland?",
+    "answers": [
+      "Basel",
+      "Zurich",
+      "Bern",
+      "Geneva"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bern is Switzerland's federal city and seat of government."
+  },
+  {
+    "id": "geo_0207",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is Tasmania part of?",
+    "answers": [
+      "Australia",
+      "United Kingdom",
+      "New Zealand",
+      "Canada"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tasmania lies south of mainland Australia across Bass Strait."
+  },
+  {
+    "id": "geo_0208",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is the main reason sea levels rise when mountain glaciers melt?",
+    "answers": [
+      "Extra water enters the oceans",
+      "The seabed moves upward",
+      "Salt makes the water expand",
+      "Ocean currents speed up"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Unlike floating sea ice, glaciers on land add water to the ocean when they melt."
+  },
+  {
+    "id": "geo_0209",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/lk.svg",
+    "imageType": "flag",
+    "answers": [
+      "India",
+      "Nepal",
+      "Sri Lanka",
+      "Bhutan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sri Lanka was formerly known as Ceylon, a name still used for its famous tea."
+  },
+  {
+    "id": "geo_0210",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which landscape is most closely associated with the Great Barrier Reef?",
+    "answers": [
+      "A tropical coral ecosystem",
+      "A rocky desert plateau",
+      "A volcanic mountain chain",
+      "A flooded river valley"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The reef extends along Australia's northeastern coast and supports rich marine life."
+  },
+  {
+    "id": "geo_0211",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country administers the island of Greenland as an autonomous territory?",
+    "answers": [
+      "Norway",
+      "Denmark",
+      "Iceland",
+      "Canada"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Greenland has extensive self-government within the Kingdom of Denmark."
+  },
+  {
+    "id": "geo_0212",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which European capital is built across 14 islands?",
+    "answers": [
+      "Helsinki",
+      "Copenhagen",
+      "Stockholm",
+      "Oslo"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Stockholm's islands lie where Lake Mälaren meets the Baltic Sea."
+  },
+  {
+    "id": "geo_0213",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which mountain is shown in this photo?",
+    "answers": [
+      "Kilimanjaro",
+      "Mount Kenya",
+      "Atlas Mountain",
+      "Mount Elgon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kilimanjaro reaches 5,895 metres in Tanzania.",
+    "image": "./landmarks/kilimanjaro.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0214",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Why do many major deserts form near 30 degrees north and south of the equator?",
+    "answers": [
+      "Dry air descends there",
+      "The ground is always above sea level",
+      "Ocean tides are weaker there",
+      "Earth's rotation stops winds there"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Global atmospheric circulation causes air to sink and warm in these zones, reducing rainfall."
+  },
+  {
+    "id": "geo_0215",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Croatia?",
+    "answers": [
+      "Split",
+      "Zagreb",
+      "Rijeka",
+      "Dubrovnik"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Zagreb lies inland, unlike Croatia's well-known coastal resorts."
+  },
+  {
+    "id": "geo_0216",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which mountain range is often used as part of the boundary between Europe and Asia?",
+    "answers": [
+      "Pyrenees",
+      "Ural Mountains",
+      "Alps",
+      "Andes"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Urals run roughly north–south through western Russia."
+  },
+  {
+    "id": "geo_0217",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "If you travel from Europe to eastern Asia, do local clocks generally move forward or backward?",
+    "answers": [
+      "Forward",
+      "Stay the same",
+      "Change only in summer",
+      "Backward"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "As you travel east, you generally enter time zones where the day is further ahead."
+  },
+  {
+    "id": "geo_0218",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What kind of coastline is most likely to have a high risk of storm surges?",
+    "answers": [
+      "A low, flat coast",
+      "A high rocky cliff",
+      "A steep mountain coast",
+      "An elevated plateau"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Storm winds can push seawater inland over low coastal land."
+  },
+  {
+    "id": "geo_0219",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is the name for the place where a river flows into the sea?",
+    "answers": [
+      "Basin",
+      "Source",
+      "Summit",
+      "Mouth"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Some river mouths form deltas as sediment builds up."
+  },
+  {
+    "id": "geo_0220",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which famous natural feature separates the continents of Asia and North America?",
+    "answers": [
+      "Bering Strait",
+      "Suez Canal",
+      "Strait of Gibraltar",
+      "English Channel"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The strait lies between Alaska and eastern Russia."
+  },
+  {
+    "id": "geo_0221",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the region of Flanders?",
+    "answers": [
+      "Belgium",
+      "France",
+      "Netherlands",
+      "Germany"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Flanders is the northern region of Belgium, where Dutch is the main official language."
+  },
+  {
+    "id": "geo_0222",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which river flows through London?",
+    "answers": [
+      "Danube",
+      "Thames",
+      "Seine",
+      "Rhine"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Thames flows east through London toward the North Sea."
+  },
+  {
+    "id": "geo_0223",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Why are there so many hot springs in volcanic regions?",
+    "answers": [
+      "Underground heat warms the water",
+      "Rain absorbs heat from sunlight",
+      "Saltwater rises from the ocean",
+      "Deep wells trap warm air"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Heat from below Earth's surface can warm groundwater before it rises."
+  },
+  {
+    "id": "geo_0224",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which river flows into the Gulf of Mexico near New Orleans?",
+    "answers": [
+      "Mississippi",
+      "Hudson",
+      "Missouri",
+      "Colorado"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Mississippi drains a vast area of the central United States."
+  },
+  {
+    "id": "geo_0225",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the city of Kyiv?",
+    "answers": [
+      "Belarus",
+      "Poland",
+      "Ukraine",
+      "Romania"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Kyiv stands on the Dnipro River."
+  },
+  {
+    "id": "geo_0226",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the active volcano Mount Etna?",
+    "answers": [
+      "Greece",
+      "Spain",
+      "Iceland",
+      "Italy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Etna rises above eastern Sicily and erupts frequently."
+  },
+  {
+    "id": "geo_0227",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which type of farming is especially useful on steep hillsides?",
+    "answers": [
+      "Terrace farming",
+      "Open-field farming",
+      "Floodplain farming",
+      "Prairie farming"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Flat steps cut into slopes help retain water and reduce soil loss."
+  },
+  {
+    "id": "geo_0228",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which part of a river is most likely to contain large deposits of fine sediment?",
+    "answers": [
+      "Its delta",
+      "A narrow mountain gorge",
+      "Its steep upper course",
+      "A waterfall"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "As river water slows near its mouth, it can deposit sediment and build new land."
+  },
+  {
+    "id": "geo_0229",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which river forms much of the border between the US state of Texas and Mexico?",
+    "answers": [
+      "Mississippi River",
+      "Colorado River",
+      "Arkansas River",
+      "Rio Grande"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "In Mexico the river is often called the Río Bravo."
+  },
+  {
+    "id": "geo_0230",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which wind system brings seasonal heavy rains to much of South Asia?",
+    "answers": [
+      "Jet stream",
+      "Monsoon",
+      "Trade winds",
+      "Polar easterlies"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Seasonal changes in land and sea temperatures help drive monsoon winds."
+  },
+  {
+    "id": "geo_0231",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which desert covers much of the Arabian Peninsula?",
+    "answers": [
+      "Arabian Desert",
+      "Kalahari",
+      "Gobi",
+      "Mojave"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It includes the Rub' al Khali, a vast region of sand dunes."
+  },
+  {
+    "id": "geo_0232",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Namibia",
+      "Botswana",
+      "Kenya",
+      "South Africa"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "South Africa has three capitals: Pretoria, Cape Town and Bloemfontein, traditionally associated with different branches of government.",
+    "image": "./flags/za.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0233",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the ancient city of Petra?",
+    "answers": [
+      "Turkey",
+      "Jordan",
+      "Egypt",
+      "Greece"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Many of Petra's buildings were carved into rose-coloured sandstone."
+  },
+  {
+    "id": "geo_0234",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Why does a compass needle normally point roughly north?",
+    "answers": [
+      "Earth has a magnetic field",
+      "It senses ocean currents",
+      "It responds to gravity alone",
+      "It follows the Sun"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A magnetic needle aligns with Earth's local magnetic field, not always exactly with geographic north."
+  },
+  {
+    "id": "geo_0235",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Egypt",
+      "Iraq",
+      "Syria",
+      "Yemen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Egypt's Great Pyramid of Giza is the only one of the Seven Wonders of the Ancient World still standing.",
+    "image": "./flags/eg.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0236",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which mountain range runs through western Canada and the United States?",
+    "answers": [
+      "Rocky Mountains",
+      "Andes",
+      "Appalachians",
+      "Alps"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Rockies stretch from Canada into the southwestern United States."
+  },
+  {
+    "id": "geo_0237",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is a narrow strip of water between two larger bodies of water called?",
+    "answers": [
+      "Lake",
+      "Bay",
+      "Glacier",
+      "Strait"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Straits can be important routes for international shipping."
+  },
+  {
+    "id": "geo_0238",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is the main purpose of a time zone boundary?",
+    "answers": [
+      "To show equal elevations",
+      "To divide drainage basins",
+      "To group places that use the same local time",
+      "To mark equal temperatures"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Time zone boundaries often follow political borders rather than exact lines of longitude."
+  },
+  {
+    "id": "geo_0239",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Tunisia",
+      "Morocco",
+      "Turkey",
+      "Algeria"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Morocco is known for its argan trees, which goats sometimes climb to eat their fruit.",
+    "image": "./flags/ma.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0240",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which natural process creates most large sand dunes?",
+    "answers": [
+      "Wind transporting sand",
+      "Earthquakes lifting rock",
+      "Ocean salt crystallising",
+      "Glaciers melting"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wind deposits sand where its speed drops, gradually building dunes."
+  },
+  {
+    "id": "geo_0241",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What causes most tsunamis in the ocean?",
+    "answers": [
+      "Strong seasonal winds",
+      "A rise in sea temperature",
+      "Sudden movement of the seabed",
+      "Regular changes in the tides"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Underwater earthquakes can displace a large volume of water and create long waves."
+  },
+  {
+    "id": "geo_0242",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is Corsica part of?",
+    "answers": [
+      "Spain",
+      "Greece",
+      "France",
+      "Italy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Corsica lies north of the Italian island of Sardinia."
+  },
+  {
+    "id": "geo_0243",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is a large group of islands called?",
+    "answers": [
+      "Peninsula",
+      "Archipelago",
+      "Continent",
+      "Lagoon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Indonesia and the Philippines are examples of archipelagos."
+  },
+  {
+    "id": "geo_0244",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country has the Azores islands?",
+    "answers": [
+      "Portugal",
+      "United Kingdom",
+      "Spain",
+      "France"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Azores form a volcanic archipelago in the North Atlantic."
+  },
+  {
+    "id": "geo_0245",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Turkey?",
+    "answers": [
+      "Istanbul",
+      "Ankara",
+      "Antalya",
+      "Izmir"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ankara replaced Istanbul as capital when the modern republic was founded."
+  },
+  {
+    "id": "geo_0246",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/al.svg",
+    "imageType": "flag",
+    "answers": [
+      "Greece",
+      "Serbia",
+      "Albania",
+      "Montenegro"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Albania built tens of thousands of concrete bunkers during its communist era, and many remain scattered across the country."
+  },
+  {
+    "id": "geo_0247",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What makes an island volcanic rather than continental in origin?",
+    "answers": [
+      "It forms through eruptions",
+      "It lies close to the equator",
+      "It breaks away from a continent",
+      "It is made entirely of sand"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Volcanic islands build up as erupted material accumulates above sea level."
+  },
+  {
+    "id": "geo_0248",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which two countries surround Andorra?",
+    "answers": [
+      "Italy and Austria",
+      "France and Spain",
+      "France and Italy",
+      "Spain and Portugal"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Andorra is a small mountain country in the eastern Pyrenees."
+  },
+  {
+    "id": "geo_0249",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is the name for a river's starting point?",
+    "answers": [
+      "Mouth",
+      "Delta",
+      "Estuary",
+      "Source"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A river may begin at a spring, lake or melting glacier."
+  },
+  {
+    "id": "geo_0250",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which island is the largest in the Mediterranean?",
+    "answers": [
+      "Sicily",
+      "Corsica",
+      "Crete",
+      "Cyprus"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sicily lies just off the toe of mainland Italy."
+  },
+  {
+    "id": "geo_0251",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is a watershed divide?",
+    "answers": [
+      "A channel carrying seawater inland",
+      "A lake connected to the sea",
+      "High ground separating river drainage areas",
+      "The point where two rivers meet"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rain falling on opposite sides of a divide drains toward different river systems."
+  },
+  {
+    "id": "geo_0252",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Morocco?",
+    "answers": [
+      "Casablanca",
+      "Marrakech",
+      "Rabat",
+      "Fez"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rabat is on the Atlantic coast at the mouth of the Bou Regreg River."
+  },
+  {
+    "id": "geo_0253",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is a common effect of removing forests from steep slopes?",
+    "answers": [
+      "Greater risk of landslides",
+      "Less surface runoff",
+      "Lower flood risk",
+      "More stable soil"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tree roots help hold soil in place, and vegetation slows the movement of water."
+  },
+  {
+    "id": "geo_0254",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which region is most closely associated with the aurora australis?",
+    "answers": [
+      "Antarctica and nearby southern latitudes",
+      "The Sahara",
+      "The Caribbean",
+      "Central Asia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The southern lights are produced by charged particles interacting with Earth's upper atmosphere."
+  },
+  {
+    "id": "geo_0255",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which river flows through the German city of Cologne?",
+    "answers": [
+      "Main",
+      "Elbe",
+      "Rhine",
+      "Danube"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Rhine is a major shipping route connecting inland Europe to the North Sea."
+  },
+  {
+    "id": "geo_0256",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of New Zealand?",
+    "answers": [
+      "Auckland",
+      "Christchurch",
+      "Queenstown",
+      "Wellington"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Wellington sits at the southern end of the North Island."
+  },
+  {
+    "id": "geo_0257",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which mountain is the highest in North America?",
+    "answers": [
+      "Mount Rainier",
+      "Denali",
+      "Mount Whitney",
+      "Mount Logan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The peak rises above Alaska's mountain ranges to 6,190 metres."
+  },
+  {
+    "id": "geo_0258",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which ocean is the Maldives in?",
+    "answers": [
+      "Arctic Ocean",
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Maldives consists of low coral islands southwest of India."
+  },
+  {
+    "id": "geo_0259",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Brazil?",
+    "answers": [
+      "Salvador",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The planned inland capital replaced Rio in 1960."
+  },
+  {
+    "id": "geo_0260",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "South Africa",
+      "Nigeria",
+      "Kenya",
+      "Ghana"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Kenya is famous for its long-distance runners, who have won numerous Olympic medals in endurance events.",
+    "image": "./flags/ke.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0261",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/vn.svg",
+    "imageType": "flag",
+    "answers": [
+      "Vietnam",
+      "Thailand",
+      "Malaysia",
+      "Cambodia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Vietnam is famous for iced coffee made with sweetened condensed milk, a popular way to enjoy its strong coffee."
+  },
+  {
+    "id": "geo_0262",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which river flows through Vienna and Budapest?",
+    "answers": [
+      "Danube",
+      "Seine",
+      "Rhine",
+      "Elbe"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Danube flows eastward through central and southeastern Europe."
+  },
+  {
+    "id": "geo_0263",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What makes a fjord different from a typical river valley?",
+    "answers": [
+      "It is always filled with fresh water",
+      "It was carved by ice and flooded by the sea",
+      "It is created by a river delta",
+      "It forms only in tropical climates"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Glaciers excavate deep valleys that seawater can enter after the ice retreats."
+  },
+  {
+    "id": "geo_0264",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which area would normally have the smallest annual change in daylight hours?",
+    "answers": [
+      "Northern Europe",
+      "Southern Patagonia",
+      "The equator",
+      "The Arctic Circle"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Near the equator, days and nights remain close to twelve hours long throughout the year."
+  },
+  {
+    "id": "geo_0265",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Why do many coral reefs grow in shallow water?",
+    "answers": [
+      "Shallow water is always fresh",
+      "Deep water contains no salt",
+      "Their symbiotic algae need sunlight",
+      "Ocean currents stop near the surface"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Many reef-building corals rely on algae that use sunlight to make food."
+  },
+  {
+    "id": "geo_0266",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is famous for the Galápagos Islands?",
+    "answers": [
+      "Ecuador",
+      "Peru",
+      "Mexico",
+      "Chile"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The islands lie in the Pacific and helped inspire Darwin's work on evolution."
+  },
+  {
+    "id": "geo_0267",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is a common reason for building reservoirs upstream of cities?",
+    "answers": [
+      "To increase coastal tides",
+      "To store water for later use",
+      "To move the river mouth inland",
+      "To prevent all evaporation"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Reservoirs can supply water during dry periods and support other uses such as hydropower."
+  },
+  {
+    "id": "geo_0268",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/lb.svg",
+    "imageType": "flag",
+    "answers": [
+      "Cyprus",
+      "Jordan",
+      "Lebanon",
+      "Syria"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lebanon features a cedar tree on its flag, a tree prized for its timber by ancient civilisations."
+  },
+  {
+    "id": "geo_0269",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is a major difference between a bay and a cape?",
+    "answers": [
+      "A bay curves into land, while a cape sticks out into water",
+      "A bay is always deeper than a cape",
+      "A bay is a mountain, while a cape is a valley",
+      "A bay is always freshwater, while a cape is saltwater"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The two terms describe opposite shapes of a coastline."
+  },
+  {
+    "id": "geo_0270",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country is home to the city of Seoul?",
+    "answers": [
+      "North Korea",
+      "China",
+      "Japan",
+      "South Korea"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Seoul lies on the Han River in the northwest of South Korea."
+  },
+  {
+    "id": "geo_0271",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is Mallorca part of?",
+    "answers": [
+      "Italy",
+      "Spain",
+      "Portugal",
+      "Greece"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mallorca is the largest of Spain's Balearic Islands."
+  },
+  {
+    "id": "geo_0272",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Costa Rica",
+      "North Korea",
+      "Laos",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Thailand celebrates its traditional New Year with Songkran, a festival famous for huge water fights.",
+    "image": "./flags/th.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0273",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/bd.svg",
+    "imageType": "flag",
+    "answers": [
+      "Maldives",
+      "Pakistan",
+      "Japan",
+      "Bangladesh"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bangladesh shares the vast Sundarbans mangrove forest with India, where Bengal tigers live among tidal waterways."
+  },
+  {
+    "id": "geo_0274",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which natural feature is most likely to mark the edge of two tectonic plates?",
+    "answers": [
+      "A long chain of earthquakes and volcanoes",
+      "A straight line of sand dunes",
+      "A belt of tropical forests",
+      "A network of river deltas"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Plate boundaries are often zones of earthquakes and volcanic activity."
+  },
+  {
+    "id": "geo_0275",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which sea lies between Greece and western Turkey?",
+    "answers": [
+      "Aegean Sea",
+      "North Sea",
+      "Caspian Sea",
+      "Adriatic Sea"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Many Greek islands are scattered across the Aegean."
+  },
+  {
+    "id": "geo_0276",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Why can snow remain on high mountains even in warm countries?",
+    "answers": [
+      "Air temperatures generally decrease with altitude",
+      "High mountains receive no sunlight",
+      "Snow contains more salt at altitude",
+      "The equator blocks warm winds"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Temperature usually falls with height, allowing permanent snow at sufficiently high elevations."
+  },
+  {
+    "id": "geo_0277",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Kenya?",
+    "answers": [
+      "Dar es Salaam",
+      "Mombasa",
+      "Nairobi",
+      "Kampala"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nairobi grew from a railway settlement in the late nineteenth century."
+  },
+  {
+    "id": "geo_0278",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is famous for the Serengeti National Park?",
+    "answers": [
+      "South Africa",
+      "Morocco",
+      "Egypt",
+      "Tanzania"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The park is known for the annual migration of wildebeest and other animals."
+  },
+  {
+    "id": "geo_0279",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is the main difference between weather and climate?",
+    "answers": [
+      "Weather measures only rainfall",
+      "Climate describes long-term patterns",
+      "Climate changes every hour",
+      "Weather applies only to cities"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Climate describes typical conditions over many years, while weather describes shorter-term conditions."
+  },
+  {
+    "id": "geo_0280",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/np.svg",
+    "imageType": "flag",
+    "answers": [
+      "India",
+      "Sri Lanka",
+      "Nepal",
+      "Bhutan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nepal is the only sovereign country with a national flag made from two joined pennants instead of a four-sided shape."
+  },
+  {
+    "id": "geo_0281",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which two parts of the United Kingdom share the island of Great Britain with England?",
+    "answers": [
+      "Scotland and Ireland",
+      "Ireland and Wales",
+      "France and Wales",
+      "Scotland and Wales"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Great Britain contains England, Scotland and Wales."
+  },
+  {
+    "id": "geo_0282",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which US state is New Orleans in?",
+    "answers": [
+      "Louisiana",
+      "Florida",
+      "Georgia",
+      "Texas"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "New Orleans lies near the mouth of the Mississippi River."
+  },
+  {
+    "id": "geo_0283",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which continent contains the Atacama Desert?",
+    "answers": [
+      "Australia",
+      "Asia",
+      "Africa",
+      "South America"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Atacama lies along the Pacific coast, mainly in Chile."
+  },
+  {
+    "id": "geo_0284",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which ocean is Iceland in?",
+    "answers": [
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Southern Ocean",
+      "Atlantic Ocean"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Iceland lies in the North Atlantic near the Arctic Circle."
+  },
+  {
+    "id": "geo_0285",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Philippines",
+      "Indonesia",
+      "Malaysia",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Philippines has a flag that is flown with the red stripe on top in times of war instead of the usual blue stripe.",
+    "image": "./flags/ph.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0286",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/bt.svg",
+    "imageType": "flag",
+    "answers": [
+      "Bhutan",
+      "Nepal",
+      "Sri Lanka",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bhutan is known as the Land of the Thunder Dragon, a name reflected by the dragon on its national flag."
+  },
+  {
+    "id": "geo_0287",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Indonesia",
+      "Malaysia",
+      "Brunei",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Malaysia shares the island of Borneo with Indonesia and Brunei, making Borneo an island divided among three countries.",
+    "image": "./flags/my.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0288",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the island of Easter Island, also called Rapa Nui?",
+    "answers": [
+      "Ecuador",
+      "Chile",
+      "New Zealand",
+      "Peru"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The remote Pacific island is known for its enormous stone statues."
+  },
+  {
+    "id": "geo_0289",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Comoros",
+      "Seychelles",
+      "Mauritius",
+      "South Africa"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Seychelles is home to the world's largest population of giant tortoises, living on Aldabra Atoll.",
+    "image": "./flags/sc.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0290",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is the name for the point on Earth's surface directly above the start of an earthquake?",
+    "answers": [
+      "Seismic focus",
+      "Tectonic plate",
+      "Epicentre",
+      "Fault line"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The seismic focus lies underground, while the epicentre is directly above it."
+  },
+  {
+    "id": "geo_0291",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which continent contains the Gobi Desert?",
+    "answers": [
+      "Africa",
+      "Australia",
+      "South America",
+      "Asia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Gobi stretches across Mongolia and northern China."
+  },
+  {
+    "id": "geo_0292",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Where would you usually find mangrove forests?",
+    "answers": [
+      "Dry inland plains",
+      "High mountain slopes",
+      "Cold inland lakes",
+      "Warm tidal coastlines"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mangrove trees tolerate salty water and protect tropical and subtropical shores."
+  },
+  {
+    "id": "geo_0293",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is the name for the effect that makes a built-up city warmer than nearby rural areas?",
+    "answers": [
+      "Urban heat island",
+      "Rain shadow",
+      "Sea breeze",
+      "Temperature inversion"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Buildings and paved surfaces absorb and store heat, while cities often have less vegetation."
+  },
+  {
+    "id": "geo_0294",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Brunei",
+      "Bhutan",
+      "Malaysia",
+      "Cambodia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Brunei has a village built on stilts above a river, where the Kampong Ayer community has existed for more than a thousand years.",
+    "image": "./flags/bn.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0295",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Guatemala",
+      "Honduras",
+      "El Salvador",
+      "Belize"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Belize is the only country in Central America whose official language is English.",
+    "image": "./flags/bz.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0296",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which mountain range runs along western South America?",
+    "answers": [
+      "Alps",
+      "Rockies",
+      "Andes",
+      "Himalayas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Andes extend along the Pacific side of the continent."
+  },
+  {
+    "id": "geo_0297",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which mountain is shown in this photo?",
+    "answers": [
+      "Mont Blanc",
+      "Mount Elbrus",
+      "Matterhorn",
+      "Mount Olympus"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Matterhorn is a distinctive pyramidal mountain on the border between Switzerland and Italy.",
+    "image": "./landmarks/matterhorn.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0298",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Solomon Islands",
+      "Papua New Guinea",
+      "Vanuatu",
+      "Kiribati"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Vanuatu has a traditional land-diving ceremony that helped inspire modern bungee jumping.",
+    "image": "./flags/vu.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0299",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country has the island of Madeira?",
+    "answers": [
+      "Greece",
+      "Italy",
+      "Portugal",
+      "Spain"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Madeira lies in the Atlantic southwest of mainland Portugal."
+  },
+  {
+    "id": "geo_0300",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/ch.svg",
+    "imageType": "flag",
+    "answers": [
+      "Norway",
+      "Denmark",
+      "Sweden",
+      "Switzerland"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Switzerland and Vatican City are the only sovereign states with square national flags in their standard forms."
+  },
+  {
+    "id": "geo_0301",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Marshall Islands",
+      "Micronesia",
+      "Solomon Islands",
+      "Kiribati"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kiribati stretches across both the Equator and the 180-degree meridian, placing its islands in all four hemispheres.",
+    "image": "./flags/ki.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0302",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Djibouti",
+      "Comoros",
+      "Eritrea",
+      "Seychelles"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Comoros is an island country in the Indian Ocean known for ylang-ylang flowers, whose fragrant oil is used in perfumes.",
+    "image": "./flags/km.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0303",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Belgrade?",
+    "answers": [
+      "Bulgaria",
+      "Serbia",
+      "Slovenia",
+      "Croatia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Belgrade stands where the Sava joins the Danube."
+  },
+  {
+    "id": "geo_0304",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is located on both sides of the Bosphorus?",
+    "answers": [
+      "Athens",
+      "Lisbon",
+      "Istanbul",
+      "Rome"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The strait divides the European and Asian sides of Istanbul."
+  },
+  {
+    "id": "geo_0305",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which European capital is divided by the River Danube into historic Buda and Pest?",
+    "answers": [
+      "Prague",
+      "Budapest",
+      "Vienna",
+      "Bratislava"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Buda and Pest officially united with Óbuda in 1873."
+  },
+  {
+    "id": "geo_0306",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Busan?",
+    "answers": [
+      "South Korea",
+      "China",
+      "Vietnam",
+      "Japan"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Busan is a major port on the southeastern Korean coast."
+  },
+  {
+    "id": "geo_0307",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Vietnam?",
+    "answers": [
+      "Ho Chi Minh City",
+      "Hanoi",
+      "Hue",
+      "Da Nang"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hanoi lies in the north of the country."
+  },
+  {
+    "id": "geo_0308",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "What is land surrounded by water on three sides called?",
+    "answers": [
+      "Island",
+      "Delta",
+      "Peninsula",
+      "Canyon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Italy and the Iberian Peninsula are familiar examples."
+  },
+  {
+    "id": "geo_0309",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "In which US state is this canyon mainly located?",
+    "answers": [
+      "Colorado",
+      "Nevada",
+      "Utah",
+      "Arizona"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Colorado River carved the canyon through layers of rock.",
+    "image": "./landmarks/grand-canyon.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0310",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the island of Hokkaido?",
+    "answers": [
+      "China",
+      "Japan",
+      "South Korea",
+      "Russia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hokkaido is the northernmost of Japan's four main islands."
+  },
+  {
+    "id": "geo_0311",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Djibouti",
+      "Comoros",
+      "Eritrea",
+      "Somalia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Djibouti is home to Lake Assal, which lies below sea level at Africa's lowest point.",
+    "image": "./flags/dj.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0312",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which sea lies to the north of Turkey?",
+    "answers": [
+      "Red Sea",
+      "Adriatic Sea",
+      "Black Sea",
+      "Baltic Sea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Bosphorus connects the Black Sea to the Sea of Marmara."
+  },
+  {
+    "id": "geo_0313",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which mountain range separates much of Spain from France?",
+    "answers": [
+      "Pyrenees",
+      "Alps",
+      "Apennines",
+      "Carpathians"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The small country of Andorra lies within this mountain range."
+  },
+  {
+    "id": "geo_0314",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Sofia?",
+    "answers": [
+      "Romania",
+      "Serbia",
+      "Greece",
+      "Bulgaria"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Sofia is located near the Vitosha mountain range."
+  },
+  {
+    "id": "geo_0315",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "What kind of weather is most likely in a tropical rainforest?",
+    "answers": [
+      "Cool and snowy",
+      "Hot and dry",
+      "Warm and rainy",
+      "Cold and dry"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Frequent rainfall and year-round warmth support dense vegetation."
+  },
+  {
+    "id": "geo_0316",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which US state is Chicago in?",
+    "answers": [
+      "Ohio",
+      "Michigan",
+      "Wisconsin",
+      "Illinois"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Chicago sits on the southwestern shore of Lake Michigan."
+  },
+  {
+    "id": "geo_0317",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which continent is crossed by every line of longitude?",
+    "answers": [
+      "South America",
+      "Antarctica",
+      "Africa",
+      "Asia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "All lines of longitude meet at the South Pole, which lies in Antarctica."
+  },
+  {
+    "id": "geo_0318",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Santiago near the Andes?",
+    "answers": [
+      "Colombia",
+      "Peru",
+      "Chile",
+      "Argentina"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Santiago lies in a valley between mountains in central Chile."
+  },
+  {
+    "id": "geo_0319",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "In which city is this landmark located?",
+    "answers": [
+      "Vienna",
+      "Munich",
+      "Prague",
+      "Berlin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Brandenburg Gate is a historic monument in Berlin and a symbol of German reunification.",
+    "image": "./landmarks/brandenburg-gate.webp",
+    "imageType": "landmark"
+  },
+  {
+    "id": "geo_0320",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "In which city is this monument located?",
+    "answers": [
+      "Philadelphia",
+      "Baltimore",
+      "Boston",
+      "Washington, D.C."
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Washington Monument is an obelisk built in honor of George Washington on the National Mall.",
+    "image": "./landmarks/washington-monument.webp",
+    "imageType": "landmark"
+  },
+  {
+    "id": "geo_0321",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which warm ocean current helps keep western Europe's climate milder?",
+    "answers": [
+      "Labrador Current",
+      "California Current",
+      "Humboldt Current",
+      "Gulf Stream"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Gulf Stream and its continuation transport warm water across the North Atlantic."
+  },
+  {
+    "id": "geo_0322",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Krakow?",
+    "answers": [
+      "Hungary",
+      "Poland",
+      "Germany",
+      "Czechia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Krakow sits on the Vistula River in southern Poland."
+  },
+  {
+    "id": "geo_0323",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Riyadh?",
+    "answers": [
+      "Jordan",
+      "Oman",
+      "Saudi Arabia",
+      "Qatar"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Riyadh lies inland on the Arabian Peninsula."
+  },
+  {
+    "id": "geo_0324",
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "Which direction is opposite to southwest?",
+    "answers": [
+      "South",
+      "Northeast",
+      "Southeast",
+      "Northwest"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The two directions are 180 degrees apart on a compass."
+  },
+  {
+    "id": "geo_0325",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Auckland?",
+    "answers": [
+      "Australia",
+      "New Zealand",
+      "Canada",
+      "South Africa"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Auckland is on New Zealand's North Island between two harbours."
+  },
+  {
+    "id": "geo_0326",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country contains the largest part of the Atacama Desert?",
+    "answers": [
+      "Chile",
+      "Bolivia",
+      "Peru",
+      "Argentina"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The cold Humboldt Current and surrounding mountains contribute to its extreme dryness."
+  },
+  {
+    "id": "geo_0327",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which sea lies between the Arabian Peninsula and India?",
+    "answers": [
+      "Coral Sea",
+      "South China Sea",
+      "Red Sea",
+      "Arabian Sea"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Arabian Sea forms the northwestern part of the Indian Ocean."
+  },
+  {
+    "id": "geo_0328",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which sea lies between Finland and Sweden?",
+    "answers": [
+      "Baltic Sea",
+      "Adriatic Sea",
+      "North Sea",
+      "Black Sea"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Its northern arm is called the Gulf of Bothnia."
+  },
+  {
+    "id": "geo_0329",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which island is shown in this outline?",
+    "image": "./outlines/madagascar.svg",
+    "imageType": "outline",
+    "answers": [
+      "Mauritius",
+      "Sri Lanka",
+      "Sumatra",
+      "Madagascar"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Madagascar separated from other landmasses millions of years ago, leading to unique wildlife."
+  },
+  {
+    "id": "geo_0330",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which waterfall is shown in this photo?",
+    "answers": [
+      "Iguazu Falls",
+      "Victoria Falls",
+      "Niagara Falls",
+      "Angel Falls"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Victoria Falls is located on the Zambezi River between Zambia and Zimbabwe.",
+    "image": "./landmarks/victoria-falls.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0331",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is Sardinia part of?",
+    "answers": [
+      "Spain",
+      "Portugal",
+      "France",
+      "Italy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Sardinia is the second-largest island in the Mediterranean."
+  },
+  {
+    "id": "geo_0332",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Tallinn?",
+    "answers": [
+      "Finland",
+      "Lithuania",
+      "Estonia",
+      "Latvia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tallinn lies on the Gulf of Finland across from Helsinki."
+  },
+  {
+    "id": "geo_0333",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which city is the capital of Poland?",
+    "answers": [
+      "Wrocław",
+      "Krakow",
+      "Warsaw",
+      "Gdańsk"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Warsaw became Poland's principal royal seat in the late sixteenth century."
+  },
+  {
+    "id": "geo_0334",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country does this flag belong to?",
+    "image": "./flags/il.svg",
+    "imageType": "flag",
+    "answers": [
+      "Argentina",
+      "Israel",
+      "Greece",
+      "Finland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Israel has a coastline on the Dead Sea, where extremely salty water makes floating unusually easy."
+  },
+  {
+    "id": "geo_0335",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Djibouti",
+      "Ethiopia",
+      "South Sudan",
+      "Eritrea"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Eritrea borders the Red Sea, and its name comes from an ancient Greek name for that sea.",
+    "image": "./flags/er.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0336",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which continent contains the Kalahari Desert?",
+    "answers": [
+      "South America",
+      "Asia",
+      "Africa",
+      "Australia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Kalahari spans parts of Botswana, Namibia and South Africa."
+  },
+  {
+    "id": "geo_0337",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Osaka?",
+    "answers": [
+      "Japan",
+      "South Korea",
+      "China",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Osaka is a major port city on Japan's main island, Honshu."
+  },
+  {
+    "id": "geo_0338",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which US state is Seattle in?",
+    "answers": [
+      "Washington",
+      "Colorado",
+      "California",
+      "Oregon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Seattle lies between Puget Sound and Lake Washington."
+  },
+  {
+    "id": "geo_0339",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which river flows through Paris?",
+    "answers": [
+      "Seine",
+      "Thames",
+      "Rhine",
+      "Loire"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Many of Paris's best-known landmarks stand beside the Seine."
+  },
+  {
+    "id": "geo_0340",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country is home to the city of Lima?",
+    "answers": [
+      "Colombia",
+      "Ecuador",
+      "Chile",
+      "Peru"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lima lies on a dry coastal plain beside the Pacific."
+  },
+  {
+    "id": "geo_0341",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is completely surrounded by South Africa?",
+    "answers": [
+      "Botswana",
+      "Namibia",
+      "Lesotho",
+      "Eswatini"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lesotho is a mountainous country with all its land above 1,000 metres."
+  },
+  {
+    "id": "geo_0342",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which strait links the Persian Gulf to the Gulf of Oman?",
+    "answers": [
+      "Bering Strait",
+      "Strait of Dover",
+      "Strait of Malacca",
+      "Strait of Hormuz"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It is a major shipping route for oil and gas."
+  },
+  {
+    "id": "geo_0343",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which mountain range runs through northern Morocco?",
+    "answers": [
+      "Caucasus",
+      "Alps",
+      "Himalayas",
+      "Atlas Mountains"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Atlas also extends into Algeria and Tunisia."
+  },
+  {
+    "id": "geo_0344",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the volcano Krakatoa?",
+    "answers": [
+      "Philippines",
+      "Indonesia",
+      "Japan",
+      "New Zealand"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Krakatoa lies in the Sunda Strait between Java and Sumatra."
+  },
+  {
+    "id": "geo_0345",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which strait separates New Zealand's North and South Islands?",
+    "answers": [
+      "Cook Strait",
+      "Strait of Dover",
+      "Bass Strait",
+      "Torres Strait"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ferries cross the strait between Wellington and Picton."
+  },
+  {
+    "id": "geo_0346",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is a continental shelf?",
+    "answers": [
+      "A deep ocean trench",
+      "The shallow underwater edge of a continent",
+      "The highest mountain ridge",
+      "A plateau above the clouds"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The shelf extends from the shoreline to the steep continental slope."
+  },
+  {
+    "id": "geo_0347",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which strait separates mainland Australia from Tasmania?",
+    "answers": [
+      "Bass Strait",
+      "Cook Strait",
+      "Bering Strait",
+      "Torres Strait"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The waters between Victoria and Tasmania can be rough because of strong winds."
+  },
+  {
+    "id": "geo_0348",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which mountain is the second-highest above sea level?",
+    "answers": [
+      "Denali",
+      "K2",
+      "Mont Blanc",
+      "Kilimanjaro"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "K2 stands in the Karakoram range on the Pakistan–China border."
+  },
+  {
+    "id": "geo_0349",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which lake is the largest of Africa's Great Lakes by surface area?",
+    "answers": [
+      "Lake Chad",
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Victoria"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kenya, Uganda and Tanzania share Lake Victoria."
+  },
+  {
+    "id": "geo_0350",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which mountain range includes Mount Elbrus?",
+    "answers": [
+      "Caucasus",
+      "Urals",
+      "Carpathians",
+      "Alps"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Elbrus is a dormant volcano in the Greater Caucasus."
+  },
+  {
+    "id": "geo_0351",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country shares the island of Hispaniola with Haiti?",
+    "answers": [
+      "Puerto Rico",
+      "Cuba",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The two countries divide the second-largest island in the Caribbean."
+  },
+  {
+    "id": "geo_0352",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the rock-hewn churches of Lalibela?",
+    "answers": [
+      "Egypt",
+      "Norway",
+      "Morocco",
+      "Ethiopia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The medieval churches were carved directly into volcanic rock."
+  },
+  {
+    "id": "geo_0353",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which coastal desert in Namibia is famous for its towering red sand dunes?",
+    "answers": [
+      "Sahara",
+      "Atacama",
+      "Gobi",
+      "Namib"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Namib stretches along the Atlantic coast of southwestern Africa."
+  },
+  {
+    "id": "geo_0354",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the island of Socotra?",
+    "answers": [
+      "Yemen",
+      "Canada",
+      "Oman",
+      "Somalia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Socotra is famous for its unusual dragon's blood trees."
+  },
+  {
+    "id": "geo_0355",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Lesotho",
+      "Botswana",
+      "Eswatini",
+      "South Africa"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Eswatini was formerly known as Swaziland and officially changed its name in 2018.",
+    "image": "./flags/sz.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0356",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which river is the longest in Asia?",
+    "answers": [
+      "Yangtze",
+      "Ganges",
+      "Mekong",
+      "Yellow River"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Yangtze runs across China from the Tibetan Plateau to the East China Sea."
+  },
+  {
+    "id": "geo_0357",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which two countries share the island of New Guinea?",
+    "answers": [
+      "Malaysia and Brunei",
+      "Australia and Indonesia",
+      "Philippines and Indonesia",
+      "Indonesia and Papua New Guinea"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A land border divides the island between Indonesia and Papua New Guinea."
+  },
+  {
+    "id": "geo_0358",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is the Tropic of Capricorn?",
+    "answers": [
+      "An ocean current",
+      "A line of latitude south of the equator",
+      "A line of longitude",
+      "A mountain chain"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It marks the southernmost latitude where the Sun can be directly overhead."
+  },
+  {
+    "id": "geo_0359",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the ruins of Mesa Verde's cliff dwellings?",
+    "answers": [
+      "Peru",
+      "United States",
+      "Mexico",
+      "Canada"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ancestral Pueblo people built homes in cliff alcoves in Colorado."
+  },
+  {
+    "id": "geo_0360",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which two countries share the island of Timor?",
+    "answers": [
+      "Australia and New Zealand",
+      "Malaysia and Indonesia",
+      "Japan and South Korea",
+      "Indonesia and Timor-Leste"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Timor-Leste occupies the eastern part of the island and an enclave in the west."
+  },
+  {
+    "id": "geo_0361",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is an atoll?",
+    "answers": [
+      "A ring-shaped coral reef or island",
+      "A volcanic ash cloud",
+      "A deep glacial valley",
+      "A flat river plain"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Atolls often develop around sinking volcanic islands and enclose a lagoon."
+  },
+  {
+    "id": "geo_0362",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the volcano Eyjafjallajökull?",
+    "answers": [
+      "Japan",
+      "Iceland",
+      "Norway",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Its 2010 eruption disrupted air travel across Europe."
+  },
+  {
+    "id": "geo_0363",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which region is a vast grassland covering parts of Argentina and Uruguay?",
+    "answers": [
+      "Savanna",
+      "Taiga",
+      "Pampas",
+      "Tundra"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The fertile plains support farming and cattle ranching."
+  },
+  {
+    "id": "geo_0364",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country has the island of Guam as a territory?",
+    "answers": [
+      "Australia",
+      "United States",
+      "Philippines",
+      "Japan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Guam lies in the western Pacific in the Mariana Islands."
+  },
+  {
+    "id": "geo_0365",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Lesotho",
+      "Eswatini",
+      "Botswana",
+      "South Africa"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lesotho is completely surrounded by South Africa, and its entire territory lies more than 1,000 metres above sea level.",
+    "image": "./flags/ls.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0366",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "In which country is this cathedral located?",
+    "answers": [
+      "Sweden",
+      "Norway",
+      "Finland",
+      "Estonia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Helsinki Cathedral is a neoclassical cathedral overlooking Senate Square in Helsinki, the capital of Finland.",
+    "image": "./landmarks/helsinki-cathedral.webp",
+    "imageType": "landmark"
+  },
+  {
+    "id": "geo_0367",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Vanuatu",
+      "Micronesia",
+      "Marshall Islands",
+      "Solomon Islands"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Solomon Islands are home to Rennell, the world's largest raised coral atoll, with a former ocean lagoon now forming a lake.",
+    "image": "./flags/sb.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0368",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which kingdom includes Curaçao as one of its constituent countries?",
+    "answers": [
+      "Kingdom of Denmark",
+      "Kingdom of the Netherlands",
+      "Kingdom of Spain",
+      "United Kingdom"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Curaçao is a self-governing country within the Kingdom of the Netherlands, in the southern Caribbean."
+  },
+  {
+    "id": "geo_0369",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which island is shown in this outline?",
+    "image": "./outlines/borneo.svg",
+    "imageType": "outline",
+    "answers": [
+      "Borneo",
+      "Java",
+      "Sumatra",
+      "Sulawesi"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Borneo is the third-largest island in the world."
+  },
+  {
+    "id": "geo_0370",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which lake is shared by Peru and Bolivia?",
+    "answers": [
+      "Lake Victoria",
+      "Lake Titicaca",
+      "Lake Tahoe",
+      "Lake Baikal"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The lake sits high in the Andes at about 3,800 metres above sea level."
+  },
+  {
+    "id": "geo_0371",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the ancient city of Great Zimbabwe?",
+    "answers": [
+      "South Africa",
+      "Botswana",
+      "Zimbabwe",
+      "Zambia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The stone ruins gave the modern country its name."
+  },
+  {
+    "id": "geo_0372",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country has the island of Réunion as an overseas department?",
+    "answers": [
+      "United Kingdom",
+      "France",
+      "Portugal",
+      "Nepal"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Réunion is a volcanic island east of Madagascar."
+  },
+  {
+    "id": "geo_0373",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which river flows through the city of Varanasi in India?",
+    "answers": [
+      "Ganges",
+      "Mekong",
+      "Indus",
+      "Brahmaputra"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Varanasi is a major pilgrimage city on the banks of the Ganges."
+  },
+  {
+    "id": "geo_0374",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which river flows through Baghdad?",
+    "answers": [
+      "Nile",
+      "Indus",
+      "Jordan",
+      "Tigris"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Tigris and Euphrates helped support the ancient civilisations of Mesopotamia."
+  },
+  {
+    "id": "geo_0375",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Marshall Islands",
+      "Federated States of Micronesia",
+      "Nauru",
+      "Solomon Islands"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The four stars on the flag of the Federated States of Micronesia represent its four states: Yap, Chuuk, Pohnpei and Kosrae.",
+    "image": "./flags/fm.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0376",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which river is the longest in Europe?",
+    "answers": [
+      "Seine",
+      "Volga",
+      "Danube",
+      "Rhine"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Volga flows through western Russia into the Caspian Sea."
+  },
+  {
+    "id": "geo_0377",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which small independent state near the Adriatic coast is entirely surrounded by Italy?",
+    "answers": [
+      "Monaco",
+      "Malta",
+      "San Marino",
+      "Andorra"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "San Marino lies on the slopes of Mount Titano."
+  },
+  {
+    "id": "geo_0378",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which river flows through Lisbon?",
+    "answers": [
+      "Ebro",
+      "Seine",
+      "Tagus",
+      "Douro"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Tagus reaches the Atlantic through a broad estuary near Lisbon."
+  },
+  {
+    "id": "geo_0379",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which country lies between Austria and Switzerland?",
+    "answers": [
+      "Liechtenstein",
+      "Monaco",
+      "Luxembourg",
+      "San Marino"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Liechtenstein is a small Alpine country along the Rhine."
+  },
+  {
+    "id": "geo_0380",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What does the term antipodes describe?",
+    "answers": [
+      "Places on opposite sides of Earth",
+      "Countries sharing a border",
+      "Places on the same latitude",
+      "Two islands in a lake"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A line joining antipodal points passes through Earth's centre."
+  },
+  {
+    "id": "geo_0381",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which strait separates the Malay Peninsula from Sumatra?",
+    "answers": [
+      "Bass Strait",
+      "English Channel",
+      "Strait of Malacca",
+      "Strait of Gibraltar"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The narrow passage is one of the busiest shipping routes in the world."
+  },
+  {
+    "id": "geo_0382",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is an oxbow lake formed from?",
+    "answers": [
+      "A volcanic crater",
+      "A melted iceberg",
+      "A cut-off river bend",
+      "A collapsed coral reef"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A meandering river can cut through a bend and leave a curved lake behind."
+  },
+  {
+    "id": "geo_0383",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the island of Zanzibar?",
+    "answers": [
+      "Madagascar",
+      "Mozambique",
+      "Kenya",
+      "Tanzania"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Zanzibar lies just off the East African coast and is known for its spice trade."
+  },
+  {
+    "id": "geo_0384",
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "Which lake is the deepest in the world?",
+    "answers": [
+      "Lake Superior",
+      "Lake Baikal",
+      "Lake Victoria",
+      "Lake Tahoe"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Baikal in Siberia reaches more than 1,600 metres deep."
+  },
+  {
+    "id": "geo_0385",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country controls the Faroe Islands as a self-governing territory?",
+    "answers": [
+      "Iceland",
+      "Norway",
+      "United Kingdom",
+      "Denmark"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Faroe Islands lie in the North Atlantic between Scotland and Iceland."
+  },
+  {
+    "id": "geo_0386",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is a rain shadow?",
+    "answers": [
+      "A permanent snowfield",
+      "A dry region on the sheltered side of mountains",
+      "A tropical storm over land",
+      "A dark cloud over a river"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mountains force moist air upward, leaving less rain on the far side."
+  },
+  {
+    "id": "geo_0387",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which mountain range runs down much of Italy?",
+    "answers": [
+      "Carpathians",
+      "Atlas Mountains",
+      "Pyrenees",
+      "Apennines"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Apennines form the mountainous backbone of the Italian peninsula."
+  },
+  {
+    "id": "geo_0388",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which cold ocean current flows along western South America?",
+    "answers": [
+      "Humboldt Current",
+      "Gulf Stream",
+      "Agulhas Current",
+      "Kuroshio Current"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "It brings cool, nutrient-rich water along the coasts of Chile and Peru."
+  },
+  {
+    "id": "geo_0389",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is a karst landscape typically formed by?",
+    "answers": [
+      "Wind piling snow",
+      "Dissolving limestone",
+      "Cooling lava",
+      "Melting sea ice"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Water dissolves soluble rock, creating caves, sinkholes and underground streams."
+  },
+  {
+    "id": "geo_0390",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which island is famous for the active volcano Mauna Loa?",
+    "answers": [
+      "Sicily",
+      "Iceland",
+      "Bali",
+      "Hawaii Island"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mauna Loa is one of the largest active volcanoes on Earth by volume."
+  },
+  {
+    "id": "geo_0391",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country does this flag belong to?",
+    "answers": [
+      "Micronesia",
+      "Nauru",
+      "Kiribati",
+      "Marshall Islands"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The bikini swimsuit was named after Bikini Atoll in the Marshall Islands in 1946.",
+    "image": "./flags/mh.svg",
+    "imageType": "flag"
+  },
+  {
+    "id": "geo_0392",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which body of water is the world's largest inland lake by surface area?",
+    "answers": [
+      "Lake Victoria",
+      "Lake Superior",
+      "Lake Baikal",
+      "Caspian Sea"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Despite its name, the Caspian Sea is enclosed by land."
+  },
+  {
+    "id": "geo_0393",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which US–Canadian lake is the largest of the Great Lakes by surface area?",
+    "answers": [
+      "Lake Michigan",
+      "Lake Superior",
+      "Lake Erie",
+      "Lake Ontario"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Lake Superior is also the largest freshwater lake by surface area in the usual individual-lake classification."
+  },
+  {
+    "id": "geo_0394",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is a mesa?",
+    "answers": [
+      "A narrow coastal inlet",
+      "A deep circular lake",
+      "A flat-topped hill with steep sides",
+      "A long river bend"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Erosion leaves a resistant rock cap protecting the flat top."
+  },
+  {
+    "id": "geo_0395",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the ancient city of Sigiriya?",
+    "answers": [
+      "Nepal",
+      "Thailand",
+      "India",
+      "Sri Lanka"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The fortress was constructed atop a massive rock rising from the surrounding forest."
+  },
+  {
+    "id": "geo_0396",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which mountain is the highest in South America?",
+    "answers": [
+      "Mount Roraima",
+      "Aconcagua",
+      "Chimborazo",
+      "Cotopaxi"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Aconcagua in Argentina is the highest mountain outside Asia."
+  },
+  {
+    "id": "geo_0397",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "What is a caldera?",
+    "answers": [
+      "A river delta",
+      "A narrow sea passage",
+      "A large volcanic depression",
+      "A desert oasis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A caldera can form when the ground collapses after a large volcanic eruption."
+  },
+  {
+    "id": "geo_0398",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which Great Lake lies entirely within the United States?",
+    "answers": [
+      "Lake Ontario",
+      "Lake Superior",
+      "Lake Michigan",
+      "Lake Erie"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The other four Great Lakes are shared with Canada."
+  },
+  {
+    "id": "geo_0399",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "In which country are these cliffs located?",
+    "answers": [
+      "Norway",
+      "Iceland",
+      "Ireland",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Cliffs of Moher rise above the Atlantic Ocean on Ireland's western coast in County Clare.",
+    "image": "./landmarks/cliffs-of-moher.webp",
+    "imageType": "natural_landmark"
+  },
+  {
+    "id": "geo_0400",
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "Which country is home to the temple complex of Borobudur?",
+    "answers": [
+      "Thailand",
+      "Indonesia",
+      "Cambodia",
+      "India"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The large Buddhist monument stands on the island of Java."
+  }
+]

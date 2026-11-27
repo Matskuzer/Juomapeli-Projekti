@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "science_0001",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which planet is closest to the Sun?",
+    "answers": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Earth"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mercury completes an orbit in about 88 Earth days."
+  },
+  {
+    "id": "science_0002",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What gas do humans need for aerobic respiration?",
+    "answers": [
+      "Argon",
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Cells use oxygen to help release energy from nutrients."
+  },
+  {
+    "id": "science_0003",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the chemical formula for water?",
+    "answers": [
+      "H2O",
+      "CO2",
+      "NaCl",
+      "O2"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Each water molecule contains two hydrogen atoms and one oxygen atom."
+  },
+  {
+    "id": "science_0004",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which organ pumps blood around the human body?",
+    "answers": [
+      "Stomach",
+      "Liver",
+      "Lung",
+      "Heart"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The heart contracts to circulate blood through vessels."
+  },
+  {
+    "id": "science_0005",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What force pulls objects towards Earth's surface?",
+    "answers": [
+      "Buoyancy",
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Gravity attracts objects with mass towards one another."
+  },
+  {
+    "id": "science_0006",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which planet is known as the Red Planet?",
+    "answers": [
+      "Saturn",
+      "Neptune",
+      "Mars",
+      "Jupiter"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Iron oxides on its surface give Mars its reddish colour."
+  },
+  {
+    "id": "science_0007",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the largest organ of the human body?",
+    "answers": [
+      "Heart",
+      "Liver",
+      "Brain",
+      "Skin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Skin protects the body and helps regulate temperature."
+  },
+  {
+    "id": "science_0008",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which gas do plants absorb for photosynthesis?",
+    "answers": [
+      "Neon",
+      "Helium",
+      "Hydrogen",
+      "Carbon dioxide"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Plants use carbon dioxide and water to make sugars using light energy."
+  },
+  {
+    "id": "science_0009",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the centre of an atom called?",
+    "answers": [
+      "Ion",
+      "Molecule",
+      "Electron",
+      "Nucleus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The nucleus contains protons and, in most atoms, neutrons."
+  },
+  {
+    "id": "science_0010",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which star is closest to Earth?",
+    "answers": [
+      "The Sun",
+      "Vega",
+      "Polaris",
+      "Sirius"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Sun is the star at the centre of our solar system."
+  },
+  {
+    "id": "science_0011",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the hardest naturally occurring mineral on the Mohs scale?",
+    "answers": [
+      "Topaz",
+      "Quartz",
+      "Diamond",
+      "Calcite"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Diamond has a Mohs hardness of 10."
+  },
+  {
+    "id": "science_0012",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which organs filter waste products from the blood to produce urine?",
+    "answers": [
+      "Pancreas",
+      "Kidneys",
+      "Intestines",
+      "Lungs"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The kidneys also help regulate water and salt levels."
+  },
+  {
+    "id": "science_0013",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the freezing point of pure water at standard atmospheric pressure?",
+    "answers": [
+      "10°C",
+      "100°C",
+      "0°C",
+      "32°C"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Zero degrees Celsius corresponds to 32 degrees Fahrenheit."
+  },
+  {
+    "id": "science_0014",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which part of a plant typically absorbs water from soil?",
+    "answers": [
+      "Fruit",
+      "Flowers",
+      "Roots",
+      "Petals"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Root hairs increase the surface area available for absorption."
+  },
+  {
+    "id": "science_0015",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which planet is famous for its prominent rings?",
+    "answers": [
+      "Mars",
+      "Saturn",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Saturn's rings consist largely of ice particles."
+  },
+  {
+    "id": "science_0016",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What type of animal is a frog?",
+    "answers": [
+      "Amphibian",
+      "Mammal",
+      "Fish",
+      "Reptile"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Most frogs begin life as aquatic larvae called tadpoles."
+  },
+  {
+    "id": "science_0017",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which metal is liquid at ordinary room temperature of 20°C?",
+    "answers": [
+      "Aluminium",
+      "Iron",
+      "Mercury",
+      "Copper"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mercury melts at approximately −39°C."
+  },
+  {
+    "id": "science_0018",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the main gas in Earth's atmosphere?",
+    "answers": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen",
+      "Carbon dioxide"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Nitrogen accounts for about 78% of dry air by volume."
+  },
+  {
+    "id": "science_0019",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which human organ is primarily responsible for thinking?",
+    "answers": [
+      "Liver",
+      "Heart",
+      "Brain",
+      "Kidney"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Networks of neurons process information in the brain."
+  },
+  {
+    "id": "science_0020",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the process of a liquid becoming a gas at its surface called?",
+    "answers": [
+      "Evaporation",
+      "Condensation",
+      "Melting",
+      "Freezing"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Evaporation can occur below a liquid's boiling point."
+  },
+  {
+    "id": "science_0021",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which blood cells primarily carry oxygen?",
+    "answers": [
+      "Platelets",
+      "Stem cells",
+      "White blood cells",
+      "Red blood cells"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Haemoglobin in red blood cells binds oxygen."
+  },
+  {
+    "id": "science_0022",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "How many legs does a typical adult insect have?",
+    "answers": [
+      "Six",
+      "Four",
+      "Ten",
+      "Eight"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Insects have three pairs of legs attached to the thorax."
+  },
+  {
+    "id": "science_0023",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which planet is the largest in the solar system?",
+    "answers": [
+      "Earth",
+      "Saturn",
+      "Jupiter",
+      "Neptune"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Jupiter is a gas giant with more mass than all the other planets combined."
+  },
+  {
+    "id": "science_0024",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for gold?",
+    "answers": [
+      "Pb",
+      "Fe",
+      "Au",
+      "Ag"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Au comes from the Latin word aurum."
+  },
+  {
+    "id": "science_0025",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which sense organ detects sound?",
+    "answers": [
+      "Ear",
+      "Tongue",
+      "Eye",
+      "Nose"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The inner ear converts vibrations into nerve signals."
+  },
+  {
+    "id": "science_0026",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is molten rock beneath Earth's surface called?",
+    "answers": [
+      "Magma",
+      "Granite",
+      "Lava",
+      "Sandstone"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Magma is called lava once it reaches the surface."
+  },
+  {
+    "id": "science_0027",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which vitamin can the skin produce when exposed to UVB radiation?",
+    "answers": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin K",
+      "Vitamin B12"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "UVB light initiates vitamin D synthesis in the skin."
+  },
+  {
+    "id": "science_0028",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the natural satellite of Earth called?",
+    "answers": [
+      "The Moon",
+      "Europa",
+      "Titan",
+      "Phobos"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Moon orbits Earth and contributes to ocean tides."
+  },
+  {
+    "id": "science_0029",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which instrument measures temperature?",
+    "answers": [
+      "Barometer",
+      "Voltmeter",
+      "Thermometer",
+      "Compass"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Thermometers use temperature-dependent physical properties."
+  },
+  {
+    "id": "science_0030",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the basic structural unit of living organisms?",
+    "answers": [
+      "Tissue",
+      "Organ",
+      "Cell",
+      "Atom"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "All cellular organisms consist of one or more cells."
+  },
+  {
+    "id": "science_0031",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which state of matter has a fixed volume but takes the shape of its container?",
+    "answers": [
+      "Solid",
+      "Gas",
+      "Liquid",
+      "Plasma"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A liquid flows while remaining nearly incompressible under ordinary conditions."
+  },
+  {
+    "id": "science_0032",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for oxygen?",
+    "answers": [
+      "Og",
+      "O",
+      "Ox",
+      "Os"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Oxygen has atomic number 8."
+  },
+  {
+    "id": "science_0033",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which animals feed their young with milk?",
+    "answers": [
+      "Reptiles",
+      "Birds",
+      "Amphibians",
+      "Mammals"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mammary glands produce milk in mammals."
+  },
+  {
+    "id": "science_0034",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What causes the regular cycle of day and night on Earth?",
+    "answers": [
+      "Earth's orbit around the Sun",
+      "The Moon's orbit",
+      "Solar flares",
+      "Earth's rotation"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Earth rotates approximately once every 24 hours relative to the Sun."
+  },
+  {
+    "id": "science_0035",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which organ produces bile?",
+    "answers": [
+      "Heart",
+      "Liver",
+      "Stomach",
+      "Spleen"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bile helps with the digestion and absorption of fats."
+  },
+  {
+    "id": "science_0036",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the process of a solid turning into a liquid called?",
+    "answers": [
+      "Sublimation",
+      "Freezing",
+      "Condensation",
+      "Melting"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Melting occurs when a solid changes to its liquid phase."
+  },
+  {
+    "id": "science_0037",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which instrument is used to view very small objects?",
+    "answers": [
+      "Seismometer",
+      "Periscope",
+      "Microscope",
+      "Telescope"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Microscopes magnify structures that are difficult to see unaided."
+  },
+  {
+    "id": "science_0038",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which planet is farthest from the Sun among the eight planets?",
+    "answers": [
+      "Uranus",
+      "Neptune",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Neptune takes about 165 Earth years to orbit the Sun."
+  },
+  {
+    "id": "science_0039",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the main mineral component of natural chalk?",
+    "answers": [
+      "Silicon carbide",
+      "Sodium chloride",
+      "Calcium carbonate",
+      "Iron oxide"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Natural chalk is a soft form of limestone rich in calcium carbonate."
+  },
+  {
+    "id": "science_0040",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which human body system includes the brain and spinal cord?",
+    "answers": [
+      "Nervous system",
+      "Respiratory system",
+      "Endocrine system",
+      "Digestive system"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Together the brain and spinal cord form the central nervous system."
+  },
+  {
+    "id": "science_0041",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which of these animals is a reptile?",
+    "answers": [
+      "Salamander",
+      "Crocodile",
+      "Penguin",
+      "Dolphin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Crocodiles are reptiles that breathe air and lay eggs."
+  },
+  {
+    "id": "science_0042",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for iron?",
+    "answers": [
+      "I",
+      "Ir",
+      "Fe",
+      "In"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Fe comes from the Latin word ferrum."
+  },
+  {
+    "id": "science_0043",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which energy source uses sunlight directly to generate electricity in photovoltaic cells?",
+    "answers": [
+      "Geothermal energy",
+      "Solar energy",
+      "Hydroelectric energy",
+      "Wind energy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Photovoltaic cells convert light into electrical energy."
+  },
+  {
+    "id": "science_0044",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the outermost solid layer of Earth called?",
+    "answers": [
+      "Lower mantle",
+      "Crust",
+      "Outer core",
+      "Inner core"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The crust is much thinner than the mantle beneath it."
+  },
+  {
+    "id": "science_0045",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which substance gives green plants their characteristic colour?",
+    "answers": [
+      "Keratin",
+      "Haemoglobin",
+      "Chlorophyll",
+      "Melanin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Chlorophyll absorbs light used in photosynthesis."
+  },
+  {
+    "id": "science_0046",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which organ stores urine before it leaves the body?",
+    "answers": [
+      "Bladder",
+      "Liver",
+      "Gallbladder",
+      "Kidney"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The urinary bladder expands as it fills."
+  },
+  {
+    "id": "science_0047",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the unit of electric current?",
+    "answers": [
+      "Watt",
+      "Ohm",
+      "Volt",
+      "Ampere"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "One ampere equals one coulomb of charge passing per second."
+  },
+  {
+    "id": "science_0048",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which of these is a renewable energy source?",
+    "answers": [
+      "Crude oil",
+      "Coal",
+      "Wind",
+      "Natural gas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wind is continually replenished by atmospheric processes."
+  },
+  {
+    "id": "science_0049",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What type of celestial object is the Sun?",
+    "answers": [
+      "Asteroid",
+      "Comet",
+      "Planet",
+      "Star"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Nuclear fusion in the Sun's core supplies its energy."
+  },
+  {
+    "id": "science_0050",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which structure connects muscles to bones?",
+    "answers": [
+      "Cartilage",
+      "Ligament",
+      "Artery",
+      "Tendon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tendons transmit the force generated by muscles to bones."
+  },
+  {
+    "id": "science_0051",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which gas is released by plants during oxygenic photosynthesis?",
+    "answers": [
+      "Helium",
+      "Oxygen",
+      "Methane",
+      "Nitrogen"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The released oxygen originates from water molecules."
+  },
+  {
+    "id": "science_0052",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which scale is commonly used to express how acidic or alkaline a solution is?",
+    "answers": [
+      "Beaufort scale",
+      "pH scale",
+      "Mohs scale",
+      "Kelvin scale"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "At 25°C, pure water has a pH of approximately 7."
+  },
+  {
+    "id": "science_0053",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which type of rock forms when magma or lava cools and solidifies?",
+    "answers": [
+      "Organic sediment",
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Basalt and granite are examples of igneous rocks."
+  },
+  {
+    "id": "science_0054",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for sodium?",
+    "answers": [
+      "N",
+      "Sn",
+      "S",
+      "Na"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Na derives from the name natrium."
+  },
+  {
+    "id": "science_0055",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which part of the eye controls the size of the pupil?",
+    "answers": [
+      "Optic nerve",
+      "Iris",
+      "Cornea",
+      "Retina"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Muscles in the iris adjust the amount of light entering the eye."
+  },
+  {
+    "id": "science_0056",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "What is the process by which water vapour becomes liquid water?",
+    "answers": [
+      "Melting",
+      "Sublimation",
+      "Evaporation",
+      "Condensation"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Condensation helps form clouds and dew."
+  },
+  {
+    "id": "science_0057",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which of these is a conductor of electricity?",
+    "answers": [
+      "Copper",
+      "Rubber",
+      "Dry wood",
+      "Glass"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Copper is widely used in electrical wiring."
+  },
+  {
+    "id": "science_0058",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which organ is the main site of nutrient absorption in humans?",
+    "answers": [
+      "Large intestine",
+      "Oesophagus",
+      "Small intestine",
+      "Stomach"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Villi and microvilli increase its absorptive surface area."
+  },
+  {
+    "id": "science_0059",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which planet has the Great Red Spot?",
+    "answers": [
+      "Venus",
+      "Uranus",
+      "Mars",
+      "Jupiter"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Great Red Spot is a long-lived atmospheric storm."
+  },
+  {
+    "id": "science_0060",
+    "category": "science",
+    "difficulty": "easy",
+    "question": "Which type of wave can travel through a vacuum?",
+    "answers": [
+      "Seismic S-wave",
+      "Light wave",
+      "Water wave",
+      "Sound wave in air"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Light is electromagnetic radiation and needs no material medium."
+  },
+  {
+    "id": "science_0061",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which particle has a negative electric charge?",
+    "answers": [
+      "Photon",
+      "Electron",
+      "Proton",
+      "Neutron"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Electrons carry a charge opposite to that of protons."
+  },
+  {
+    "id": "science_0062",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which structures are the main sites of photosynthesis in plant cells?",
+    "answers": [
+      "Centrioles",
+      "Ribosomes",
+      "Chloroplasts",
+      "Lysosomes"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Chloroplasts contain the pigments and machinery needed for photosynthesis."
+  },
+  {
+    "id": "science_0063",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What is the SI unit of force?",
+    "answers": [
+      "Watt",
+      "Pascal",
+      "Newton",
+      "Joule"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "One newton accelerates one kilogram at one metre per second squared."
+  },
+  {
+    "id": "science_0064",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which layer of the atmosphere contains most of Earth's ozone?",
+    "answers": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Exosphere"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Stratospheric ozone absorbs much of the Sun's harmful ultraviolet radiation."
+  },
+  {
+    "id": "science_0065",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What determines the atomic number of an element?",
+    "answers": [
+      "Number of protons",
+      "Number of electron shells",
+      "Number of neutrons",
+      "Total number of nucleons"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Atoms of the same element always have the same proton number."
+  },
+  {
+    "id": "science_0066",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which moon of Saturn has a dense nitrogen-rich atmosphere?",
+    "answers": [
+      "Titan",
+      "Iapetus",
+      "Mimas",
+      "Enceladus"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Titan also has lakes and seas of liquid hydrocarbons."
+  },
+  {
+    "id": "science_0067",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which type of cell division produces gametes in humans?",
+    "answers": [
+      "Mitosis",
+      "Meiosis",
+      "Binary fission",
+      "Budding"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Meiosis reduces the chromosome number by half."
+  },
+  {
+    "id": "science_0068",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which physical quantity is measured in pascals?",
+    "answers": [
+      "Energy",
+      "Pressure",
+      "Electric charge",
+      "Power"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "One pascal equals one newton per square metre."
+  },
+  {
+    "id": "science_0069",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What is the most abundant element in the universe by mass?",
+    "answers": [
+      "Hydrogen",
+      "Carbon",
+      "Helium",
+      "Oxygen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hydrogen is the principal fuel of ordinary main-sequence stars."
+  },
+  {
+    "id": "science_0070",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "answers": [
+      "Capillaries",
+      "Veins",
+      "Arteries",
+      "Lymphatic vessels"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Arteries are defined by the direction of blood flow, not oxygen content."
+  },
+  {
+    "id": "science_0071",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which process powers the Sun?",
+    "answers": [
+      "Radioactive beta decay",
+      "Nuclear fission",
+      "Combustion",
+      "Nuclear fusion"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hydrogen nuclei ultimately combine to form helium in the solar core."
+  },
+  {
+    "id": "science_0072",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which mineral is the main constituent of sandstone in many common varieties?",
+    "answers": [
+      "Quartz",
+      "Halite",
+      "Graphite",
+      "Diamond"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Quartz is resistant to weathering and often accumulates as sand."
+  },
+  {
+    "id": "science_0073",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which part of a neuron typically receives signals from other neurons?",
+    "answers": [
+      "Dendrites",
+      "Myelin sheath",
+      "Axon terminal",
+      "Node of Ranvier"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Dendrites commonly receive synaptic input."
+  },
+  {
+    "id": "science_0074",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What is the SI unit of energy?",
+    "answers": [
+      "Watt",
+      "Joule",
+      "Tesla",
+      "Newton"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "One joule equals one newton metre of work."
+  },
+  {
+    "id": "science_0075",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which gas is most abundant in the atmosphere of Venus?",
+    "answers": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The dense carbon dioxide atmosphere produces a strong greenhouse effect."
+  },
+  {
+    "id": "science_0076",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What kind of bond involves sharing electron pairs between atoms?",
+    "answers": [
+      "Hydrogen bond",
+      "Metallic bond",
+      "Covalent bond",
+      "Ionic bond"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Shared electron pairs hold atoms together in covalent bonds."
+  },
+  {
+    "id": "science_0077",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which organ produces insulin in humans?",
+    "answers": [
+      "Thyroid",
+      "Liver",
+      "Pancreas",
+      "Spleen"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Beta cells in pancreatic islets secrete insulin."
+  },
+  {
+    "id": "science_0078",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which phenomenon explains why a straw appears bent in water?",
+    "answers": [
+      "Polarisation",
+      "Convection",
+      "Refraction",
+      "Diffusion"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Light changes direction when crossing between water and air at an angle."
+  },
+  {
+    "id": "science_0079",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which geological boundary is associated with plates moving apart?",
+    "answers": [
+      "Subduction zone",
+      "Transform boundary",
+      "Divergent boundary",
+      "Convergent boundary"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "New oceanic crust can form at divergent plate boundaries."
+  },
+  {
+    "id": "science_0080",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which molecule carries hereditary information in cellular organisms?",
+    "answers": [
+      "Glucose",
+      "DNA",
+      "Cholesterol",
+      "ATP"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "DNA stores information in sequences of nucleotide bases."
+  },
+  {
+    "id": "science_0081",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which scientist formulated the three classical laws of motion?",
+    "answers": [
+      "Michael Faraday",
+      "Isaac Newton",
+      "Gregor Mendel",
+      "Niels Bohr"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Newton published his laws in the Principia in 1687."
+  },
+  {
+    "id": "science_0082",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What is the chemical name of NaCl?",
+    "answers": [
+      "Sodium carbonate",
+      "Calcium chloride",
+      "Potassium chloride",
+      "Sodium chloride"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Sodium chloride consists of sodium and chloride ions."
+  },
+  {
+    "id": "science_0083",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which structures produce proteins by translating messenger RNA?",
+    "answers": [
+      "Peroxisomes",
+      "Ribosomes",
+      "Centrioles",
+      "Chloroplast envelopes"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ribosomes assemble amino acids according to the mRNA sequence."
+  },
+  {
+    "id": "science_0084",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which planet has an axial tilt of about 98 degrees?",
+    "answers": [
+      "Mercury",
+      "Neptune",
+      "Uranus",
+      "Mars"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Uranus rotates almost on its side relative to its orbital plane."
+  },
+  {
+    "id": "science_0085",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What is the term for heat transfer by bulk movement of a fluid?",
+    "answers": [
+      "Conduction",
+      "Reflection",
+      "Convection",
+      "Radiation"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Convection transports thermal energy through moving liquids or gases."
+  },
+  {
+    "id": "science_0086",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which element is represented by the symbol K?",
+    "answers": [
+      "Krypton",
+      "Calcium",
+      "Potassium",
+      "Cobalt"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "K comes from kalium, a name for potassium."
+  },
+  {
+    "id": "science_0087",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which part of the human ear contains the cochlea?",
+    "answers": [
+      "Inner ear",
+      "Outer ear",
+      "Middle ear",
+      "Ear canal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The cochlea contains sensory hair cells involved in hearing."
+  },
+  {
+    "id": "science_0088",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which type of seismic wave travels fastest through Earth's interior?",
+    "answers": [
+      "Rayleigh wave",
+      "Love wave",
+      "S-wave",
+      "P-wave"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Primary waves are compressional waves that arrive before other seismic waves."
+  },
+  {
+    "id": "science_0089",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What is the term for an organism that makes organic compounds from inorganic carbon sources?",
+    "answers": [
+      "Parasite",
+      "Heterotroph",
+      "Autotroph",
+      "Detritivore"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Autotrophs use light or chemical energy to fix carbon."
+  },
+  {
+    "id": "science_0090",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which unit measures electrical resistance?",
+    "answers": [
+      "Ampere",
+      "Farad",
+      "Volt",
+      "Ohm"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Resistance relates voltage to current in an ohmic conductor."
+  },
+  {
+    "id": "science_0091",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which acid is found in the human stomach's gastric juice?",
+    "answers": [
+      "Acetic acid",
+      "Nitric acid",
+      "Hydrochloric acid",
+      "Sulfuric acid"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hydrochloric acid helps create the acidic environment for digestion."
+  },
+  {
+    "id": "science_0092",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which organelle generates most ATP during aerobic respiration in typical human cells?",
+    "answers": [
+      "Golgi apparatus",
+      "Mitochondrion",
+      "Nucleus",
+      "Lysosome"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Oxidative phosphorylation occurs at the inner mitochondrial membrane."
+  },
+  {
+    "id": "science_0093",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which astronomical distance unit is defined using Earth's orbital scale?",
+    "answers": [
+      "Light-year",
+      "Kiloparsec",
+      "Astronomical unit",
+      "Parsec"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "One astronomical unit is defined as exactly 149,597,870,700 metres."
+  },
+  {
+    "id": "science_0094",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which property of a wave is the number of cycles per second?",
+    "answers": [
+      "Phase",
+      "Wavelength",
+      "Amplitude",
+      "Frequency"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Frequency is measured in hertz."
+  },
+  {
+    "id": "science_0095",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which mineral has a Mohs hardness of 1?",
+    "answers": [
+      "Talc",
+      "Gypsum",
+      "Fluorite",
+      "Calcite"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Talc is the softest reference mineral on the Mohs scale."
+  },
+  {
+    "id": "science_0096",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which vitamin is essential for the normal activation of several blood-clotting proteins?",
+    "answers": [
+      "Vitamin K",
+      "Vitamin E",
+      "Vitamin C",
+      "Vitamin B1"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Vitamin K is needed for modification of several coagulation factors."
+  },
+  {
+    "id": "science_0097",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which law relates gas pressure inversely to volume at constant temperature for a fixed amount of ideal gas?",
+    "answers": [
+      "Charles's law",
+      "Boyle's law",
+      "Hooke's law",
+      "Ohm's law"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The product of pressure and volume remains constant under these conditions."
+  },
+  {
+    "id": "science_0098",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which element forms the basis of diamond and graphite?",
+    "answers": [
+      "Silicon",
+      "Boron",
+      "Sulfur",
+      "Carbon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Diamond and graphite are allotropes with different atomic arrangements."
+  },
+  {
+    "id": "science_0099",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which structure separates the left and right sides of the heart?",
+    "answers": [
+      "Septum",
+      "Mitral valve",
+      "Pericardium",
+      "Aorta"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The cardiac septa help keep oxygenated and deoxygenated blood separate."
+  },
+  {
+    "id": "science_0100",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which galaxy contains the solar system?",
+    "answers": [
+      "Sombrero",
+      "Triangulum",
+      "Milky Way",
+      "Andromeda"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The solar system lies in the Milky Way's Orion Spur."
+  },
+  {
+    "id": "science_0101",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which phenomenon causes the apparent change in frequency of a wave due to relative motion?",
+    "answers": [
+      "Doppler effect",
+      "Zeeman effect",
+      "Tyndall effect",
+      "Photoelectric effect"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "An approaching sound source can be heard at a higher frequency."
+  },
+  {
+    "id": "science_0102",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which type of chemical reaction transfers electrons between species?",
+    "answers": [
+      "Redox reaction",
+      "Precipitation without redox",
+      "Acid-base neutralisation without redox",
+      "Isomerisation"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Oxidation involves electron loss and reduction involves electron gain."
+  },
+  {
+    "id": "science_0103",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which type of RNA carries amino acids to the ribosome?",
+    "answers": [
+      "Small nuclear RNA",
+      "Transfer RNA",
+      "Ribosomal RNA",
+      "Messenger RNA"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Transfer RNA pairs its anticodon with a complementary mRNA codon."
+  },
+  {
+    "id": "science_0104",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which layer of Earth is primarily liquid iron alloy?",
+    "answers": [
+      "Outer core",
+      "Upper mantle",
+      "Crust",
+      "Inner core"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Motion in the conducting outer core helps generate Earth's magnetic field."
+  },
+  {
+    "id": "science_0105",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which scientist is associated with the laws of inheritance derived from pea plant experiments?",
+    "answers": [
+      "Gregor Mendel",
+      "Robert Hooke",
+      "Louis Pasteur",
+      "Charles Darwin"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Mendel studied how traits passed between generations."
+  },
+  {
+    "id": "science_0106",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which instrument records ground motion caused by earthquakes?",
+    "answers": [
+      "Hygrometer",
+      "Spectrometer",
+      "Anemometer",
+      "Seismometer"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Seismometers detect vibrations travelling through Earth."
+  },
+  {
+    "id": "science_0107",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which element has atomic number 6?",
+    "answers": [
+      "Boron",
+      "Oxygen",
+      "Nitrogen",
+      "Carbon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A carbon nucleus contains six protons."
+  },
+  {
+    "id": "science_0108",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which type of immunity develops following vaccination?",
+    "answers": [
+      "Mechanical immunity",
+      "Active immunity",
+      "Innate immunity only",
+      "Passive immunity"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Vaccination stimulates an adaptive immune response and can produce immune memory."
+  },
+  {
+    "id": "science_0109",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which planet has the highest average surface temperature?",
+    "answers": [
+      "Mercury",
+      "Earth",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Venus's thick atmosphere traps heat through the greenhouse effect."
+  },
+  {
+    "id": "science_0110",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which physical quantity equals mass multiplied by velocity in classical mechanics?",
+    "answers": [
+      "Force",
+      "Momentum",
+      "Acceleration",
+      "Power"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Momentum is a vector with SI units of kilogram metres per second."
+  },
+  {
+    "id": "science_0111",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which enzyme begins starch digestion in human saliva?",
+    "answers": [
+      "Amylase",
+      "Trypsin",
+      "Pepsin",
+      "Lipase"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Salivary amylase breaks starch into smaller carbohydrates."
+  },
+  {
+    "id": "science_0112",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which process converts atmospheric nitrogen into ammonia or related usable compounds?",
+    "answers": [
+      "Transpiration",
+      "Nitrogen fixation",
+      "Fermentation",
+      "Denitrification"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Certain microorganisms can fix atmospheric nitrogen."
+  },
+  {
+    "id": "science_0113",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which part of the electromagnetic spectrum has wavelengths shorter than visible violet light but longer than X-rays?",
+    "answers": [
+      "Radio",
+      "Ultraviolet",
+      "Infrared",
+      "Microwave"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ultraviolet radiation has higher photon energies than visible light."
+  },
+  {
+    "id": "science_0114",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which term describes the number of protons plus neutrons in an atomic nucleus?",
+    "answers": [
+      "Oxidation number",
+      "Valence number",
+      "Atomic number",
+      "Mass number"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Isotopes of an element have the same atomic number but different mass numbers."
+  },
+  {
+    "id": "science_0115",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which type of plate boundary is the San Andreas Fault?",
+    "answers": [
+      "Transform",
+      "Divergent",
+      "Oceanic subduction",
+      "Continental collision"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Pacific and North American plates slide past one another along the fault system."
+  },
+  {
+    "id": "science_0116",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which principle states that an object immersed in a fluid experiences an upward force equal to the weight of displaced fluid?",
+    "answers": [
+      "Bernoulli's principle",
+      "Archimedes' principle",
+      "Huygens' principle",
+      "Pascal's principle"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Buoyancy results from pressure differences within a fluid."
+  },
+  {
+    "id": "science_0117",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which human brain region is especially important for coordinating movement and balance?",
+    "answers": [
+      "Hippocampus",
+      "Cerebellum",
+      "Hypothalamus",
+      "Medulla oblongata"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The cerebellum helps refine motor control and coordination."
+  },
+  {
+    "id": "science_0118",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "What compact stellar remnant consists predominantly of extremely dense neutron-rich matter?",
+    "answers": [
+      "Brown dwarf",
+      "Red giant",
+      "Main-sequence star",
+      "Neutron star"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Neutron stars can contain more mass than the Sun within a diameter of only a few tens of kilometres."
+  },
+  {
+    "id": "science_0119",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which process separates substances based on differences in their affinity for stationary and mobile phases?",
+    "answers": [
+      "Chromatography",
+      "Crystallisation",
+      "Filtration",
+      "Decantation"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Different affinities cause components to move through a chromatographic system at different rates."
+  },
+  {
+    "id": "science_0120",
+    "category": "science",
+    "difficulty": "medium",
+    "question": "Which structure in flowering plants develops into a seed after fertilisation?",
+    "answers": [
+      "Petal",
+      "Anther",
+      "Stigma",
+      "Ovule"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The ovary typically develops into the fruit, while ovules become seeds."
+  },
+  {
+    "id": "science_0121",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which principle forbids two identical fermions from occupying the same quantum state?",
+    "answers": [
+      "Correspondence principle",
+      "Equivalence principle",
+      "Heisenberg uncertainty principle",
+      "Pauli exclusion principle"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "This principle helps explain electron arrangements in atoms."
+  },
+  {
+    "id": "science_0122",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which enzyme synthesises DNA using an RNA template?",
+    "answers": [
+      "RNA polymerase",
+      "DNA ligase",
+      "Helicase",
+      "Reverse transcriptase"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Reverse transcriptase is used by retroviruses to produce DNA from RNA."
+  },
+  {
+    "id": "science_0123",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which SI derived unit measures magnetic flux density?",
+    "answers": [
+      "Tesla",
+      "Henry",
+      "Farad",
+      "Weber"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "One tesla equals one weber per square metre."
+  },
+  {
+    "id": "science_0124",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which isotope is commonly used to date once-living material thousands of years old?",
+    "answers": [
+      "Carbon-14",
+      "Uranium-238",
+      "Hydrogen-1",
+      "Carbon-12"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Carbon-14 decays with a half-life of about 5,730 years."
+  },
+  {
+    "id": "science_0125",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "What is the boundary beyond which signals cannot escape a black hole to distant observers called?",
+    "answers": [
+      "Event horizon",
+      "Accretion disc",
+      "Photon sphere",
+      "Ergosphere"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The event horizon is a causal boundary rather than a solid surface."
+  },
+  {
+    "id": "science_0126",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which amino acid is encoded by the AUG codon in the standard genetic code?",
+    "answers": [
+      "Methionine",
+      "Leucine",
+      "Tryptophan",
+      "Glycine"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "AUG also commonly functions as a translation start codon."
+  },
+  {
+    "id": "science_0127",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which thermodynamic quantity is represented by H = U + pV?",
+    "answers": [
+      "Enthalpy",
+      "Helmholtz free energy",
+      "Entropy",
+      "Internal energy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Enthalpy is useful for describing heat transfer at constant pressure under appropriate conditions."
+  },
+  {
+    "id": "science_0128",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which discontinuity separates Earth's crust from its mantle?",
+    "answers": [
+      "Lehmann discontinuity",
+      "Tropopause",
+      "Gutenberg discontinuity",
+      "Mohorovičić discontinuity"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Moho is identified by a change in seismic wave velocities."
+  },
+  {
+    "id": "science_0129",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which particle mediates the electromagnetic interaction in quantum field theory?",
+    "answers": [
+      "Gluon",
+      "W boson",
+      "Higgs boson",
+      "Photon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The photon is the gauge boson of electromagnetism."
+  },
+  {
+    "id": "science_0130",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which organelle modifies and sorts many proteins received from the endoplasmic reticulum?",
+    "answers": [
+      "Peroxisome",
+      "Golgi apparatus",
+      "Centrosome",
+      "Nucleolus"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Golgi apparatus processes and directs proteins towards their destinations."
+  },
+  {
+    "id": "science_0131",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which equation gives the de Broglie wavelength of a particle with momentum p?",
+    "answers": [
+      "λ = hc/p",
+      "λ = h/p",
+      "λ = hp",
+      "λ = p/h"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The wavelength is inversely proportional to momentum."
+  },
+  {
+    "id": "science_0132",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which type of radioactive decay emits a helium-4 nucleus?",
+    "answers": [
+      "Beta-minus decay",
+      "Gamma decay",
+      "Electron capture",
+      "Alpha decay"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "An alpha particle contains two protons and two neutrons."
+  },
+  {
+    "id": "science_0133",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which enzyme joins DNA fragments by forming phosphodiester bonds?",
+    "answers": [
+      "DNA helicase",
+      "Topoisomerase",
+      "Primase",
+      "DNA ligase"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "DNA ligase seals breaks in the sugar-phosphate backbone."
+  },
+  {
+    "id": "science_0134",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which law states that the total pressure of an ideal gas mixture is the sum of its partial pressures?",
+    "answers": [
+      "Raoult's law",
+      "Dalton's law",
+      "Graham's law",
+      "Henry's law"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Each ideal gas contributes pressure according to its amount in the mixture."
+  },
+  {
+    "id": "science_0135",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which moon of Jupiter is the most volcanically active body in the solar system?",
+    "answers": [
+      "Callisto",
+      "Ganymede",
+      "Io",
+      "Europa"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tidal deformation supplies much of the heat driving Io's volcanism."
+  },
+  {
+    "id": "science_0136",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which mineral group contains the most abundant minerals in Earth's crust?",
+    "answers": [
+      "Feldspars",
+      "Halides",
+      "Sulfides",
+      "Carbonates"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Feldspars are aluminosilicate minerals found in many common rocks."
+  },
+  {
+    "id": "science_0137",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which cellular pathway converts glucose into pyruvate?",
+    "answers": [
+      "Glycolysis",
+      "Beta oxidation",
+      "Citric acid cycle",
+      "Calvin cycle"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Glycolysis occurs in the cytosol and yields ATP and NADH."
+  },
+  {
+    "id": "science_0138",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which quantity is conserved in an isolated system as a consequence of rotational symmetry?",
+    "answers": [
+      "Temperature",
+      "Speed",
+      "Electric potential",
+      "Angular momentum"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Noether's theorem connects continuous symmetries with conservation laws."
+  },
+  {
+    "id": "science_0139",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which quantum number determines an atomic orbital's subshell type, such as s or p?",
+    "answers": [
+      "Principal quantum number",
+      "Magnetic quantum number",
+      "Spin quantum number",
+      "Orbital angular momentum quantum number"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The orbital angular momentum quantum number is conventionally denoted by l."
+  },
+  {
+    "id": "science_0140",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which immune cells differentiate into antibody-secreting plasma cells?",
+    "answers": [
+      "B lymphocytes",
+      "Neutrophils",
+      "Natural killer cells",
+      "Eosinophils"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Activated B cells can develop into plasma cells that secrete antibodies."
+  },
+  {
+    "id": "science_0141",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which effect splits spectral lines in a magnetic field?",
+    "answers": [
+      "Stark effect",
+      "Compton effect",
+      "Raman effect",
+      "Zeeman effect"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Magnetic fields can shift energy levels associated with magnetic moments."
+  },
+  {
+    "id": "science_0142",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which chemical equilibrium principle predicts a system's response to a change in conditions?",
+    "answers": [
+      "Le Chatelier's principle",
+      "Hess's law",
+      "Faraday's law",
+      "Avogadro's law"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "An equilibrium may shift in response to changes in concentration, pressure or temperature."
+  },
+  {
+    "id": "science_0143",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which type of RNA is a major structural and catalytic component of ribosomes?",
+    "answers": [
+      "MicroRNA",
+      "Ribosomal RNA",
+      "Transfer RNA",
+      "Messenger RNA"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ribosomal RNA helps catalyse peptide bond formation."
+  },
+  {
+    "id": "science_0144",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "What is the name of the limit on the mass of a cold, non-rotating white dwarf supported by electron degeneracy pressure?",
+    "answers": [
+      "Eddington limit",
+      "Chandrasekhar limit",
+      "Roche limit",
+      "Jeans length"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The idealised limit is approximately 1.4 solar masses, depending on composition."
+  },
+  {
+    "id": "science_0145",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which process produces new oceanic lithosphere at mid-ocean ridges?",
+    "answers": [
+      "Continental erosion",
+      "Subduction",
+      "Seafloor spreading",
+      "Glacial deposition"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Upwelling mantle partially melts and supplies magma at spreading ridges."
+  },
+  {
+    "id": "science_0146",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which quantity does the area under a force-versus-displacement graph represent for force along the displacement?",
+    "answers": [
+      "Impulse",
+      "Work",
+      "Power",
+      "Momentum"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Work is the integral of force along the displacement."
+  },
+  {
+    "id": "science_0147",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which molecule is the primary carbon dioxide acceptor in the Calvin cycle?",
+    "answers": [
+      "Acetyl-CoA",
+      "Glucose-6-phosphate",
+      "Ribulose-1,5-bisphosphate",
+      "Pyruvate"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rubisco catalyses the carboxylation of ribulose-1,5-bisphosphate."
+  },
+  {
+    "id": "science_0148",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which law relates the peak wavelength of a blackbody spectrum per unit wavelength to its temperature?",
+    "answers": [
+      "Coulomb's law",
+      "Stefan–Boltzmann law",
+      "Planck's radiation law only",
+      "Wien's displacement law"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The peak wavelength is inversely proportional to absolute temperature."
+  },
+  {
+    "id": "science_0149",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which type of metamorphism is primarily caused by heating near a magma intrusion?",
+    "answers": [
+      "Regional metamorphism",
+      "Shock metamorphism",
+      "Contact metamorphism",
+      "Burial metamorphism"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Contact metamorphism commonly affects rock around an igneous intrusion."
+  },
+  {
+    "id": "science_0150",
+    "category": "science",
+    "difficulty": "hard",
+    "question": "Which type of interaction binds quarks together inside protons and neutrons?",
+    "answers": [
+      "Weak interaction",
+      "Gravitational interaction",
+      "Electromagnetic interaction",
+      "Strong interaction"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Gluons mediate the strong interaction between quarks."
+  }
+]

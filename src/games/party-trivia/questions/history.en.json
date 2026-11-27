@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "history_0001",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was invaded by Germany in September 1939, prompting Britain and France to declare war?",
+    "answers": [
+      "Belgium",
+      "Denmark",
+      "Norway",
+      "Poland"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Britain and France had pledged to support Polish independence."
+  },
+  {
+    "id": "history_0002",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who was the first president of the United States?",
+    "answers": [
+      "John Adams",
+      "George Washington",
+      "Thomas Jefferson",
+      "James Madison"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Washington was inaugurated in New York City in 1789."
+  },
+  {
+    "id": "history_0003",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous structure was built to defend northern China over many centuries?",
+    "answers": [
+      "Great Wall",
+      "Forbidden City",
+      "Summer Palace",
+      "Terracotta Army"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Great Wall consists of multiple sections constructed by different dynasties."
+  },
+  {
+    "id": "history_0004",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which material was commonly used for Roman wax writing tablets?",
+    "answers": [
+      "Marble",
+      "Glass",
+      "Wood",
+      "Silk"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Roman writers could smooth the wax surface of wooden tablets and reuse them."
+  },
+  {
+    "id": "history_0005",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which medieval religious campaigns sought control of the Holy Land?",
+    "answers": [
+      "Reformation",
+      "Reconquista",
+      "Crusades",
+      "Inquisition"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The First Crusade was launched after a call by Pope Urban II in 1095."
+  },
+  {
+    "id": "history_0006",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient civilisation along the Nile used a civil calendar of twelve 30-day months and five extra days?",
+    "answers": [
+      "Ancient Egyptians",
+      "Vikings",
+      "Incas",
+      "Phoenicians"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Egyptian civil calendar had twelve months of thirty days plus five additional days."
+  },
+  {
+    "id": "history_0007",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient civilisation developed large urban centres at Harappa and Mohenjo-daro?",
+    "answers": [
+      "Minoan civilisation",
+      "Roman civilisation",
+      "Maya civilisation",
+      "Indus Valley civilisation"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Indus cities featured planned streets and sophisticated drainage systems."
+  },
+  {
+    "id": "history_0008",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "In which present-day country was the Aztec capital Tenochtitlan located?",
+    "answers": [
+      "Peru",
+      "Mexico",
+      "Brazil",
+      "Guatemala"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Tenochtitlan was built on an island in Lake Texcoco."
+  },
+  {
+    "id": "history_0009",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous document begins with the words We the People in the United States?",
+    "answers": [
+      "Gettysburg Address",
+      "Declaration of Independence",
+      "US Constitution",
+      "Emancipation Proclamation"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The US Constitution was drafted in Philadelphia in 1787."
+  },
+  {
+    "id": "history_0010",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which civilisation used hieroglyphs on the walls of temples along the Nile?",
+    "answers": [
+      "Vikings",
+      "Ancient Egyptians",
+      "Aztecs",
+      "Ancient Greeks"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Egyptian hieroglyphs could represent sounds as well as ideas."
+  },
+  {
+    "id": "history_0011",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which famous queen ruled Egypt before Cleopatra VII and commissioned a temple at Deir el-Bahri?",
+    "answers": [
+      "Olympias",
+      "Hatshepsut",
+      "Zenobia",
+      "Nefertari"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hatshepsut portrayed herself in traditional pharaonic regalia."
+  },
+  {
+    "id": "history_0012",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which French military leader became emperor in 1804?",
+    "answers": [
+      "Louis Philippe",
+      "Napoleon Bonaparte",
+      "Maximilien Robespierre",
+      "Charles de Gaulle"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Napoleon was not exceptionally short by the standards of French men of his era."
+  },
+  {
+    "id": "history_0013",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which American president purchased the Louisiana Territory in 1803?",
+    "answers": [
+      "John Adams",
+      "George Washington",
+      "James Madison",
+      "Thomas Jefferson"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The purchase extended American territory west of the Mississippi River."
+  },
+  {
+    "id": "history_0014",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which conflict was fought between England and France intermittently from 1337 to 1453?",
+    "answers": [
+      "Seven Years' War",
+      "Wars of the Roses",
+      "Hundred Years' War",
+      "Thirty Years' War"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Hundred Years’ War spanned 116 years, including intervals without fighting."
+  },
+  {
+    "id": "history_0015",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What did medieval European scribes commonly make parchment from?",
+    "answers": [
+      "Tree bark",
+      "Animal skins",
+      "Cotton cloth",
+      "Pressed flowers"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Parchment was durable enough for manuscripts that survive centuries later."
+  },
+  {
+    "id": "history_0016",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which animal pulled many ancient Roman racing chariots?",
+    "answers": [
+      "Ox",
+      "Horse",
+      "Camel",
+      "Donkey"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Roman chariot racing teams were associated with distinctive colours."
+  },
+  {
+    "id": "history_0017",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous ancient object helped scholars decipher Egyptian hieroglyphs?",
+    "answers": [
+      "Antikythera Mechanism",
+      "Dead Sea Scrolls",
+      "Rosetta Stone",
+      "Terracotta Army"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Rosetta Stone records a decree in hieroglyphic, Demotic and Greek scripts."
+  },
+  {
+    "id": "history_0018",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What did citizens of ancient Athens write names on when voting to ostracise someone?",
+    "answers": [
+      "Silver spoons",
+      "Wooden dice",
+      "Pottery shards",
+      "Leather belts"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Greek word ostrakon refers to a pottery fragment used as a voting surface."
+  },
+  {
+    "id": "history_0019",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which French royal residence contains the famous Hall of Mirrors?",
+    "answers": [
+      "Fontainebleau",
+      "Louvre Palace",
+      "Chambord",
+      "Versailles"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Hall of Mirrors was also the setting for the signing of the Treaty of Versailles in 1919."
+  },
+  {
+    "id": "history_0020",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which food did sailors traditionally eat in the form of hardtack?",
+    "answers": [
+      "Hard biscuits",
+      "Dried cheese",
+      "Pickled eggs",
+      "Smoked apples"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hardtack could survive long voyages because it contained very little moisture."
+  },
+  {
+    "id": "history_0021",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which island was settled by Norse explorers before the establishment of their North American settlement?",
+    "answers": [
+      "Jamaica",
+      "Greenland",
+      "Sicily",
+      "Madeira"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Norse settlers established communities in Greenland in the late tenth century."
+  },
+  {
+    "id": "history_0022",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which empire used gladiator contests as public entertainment?",
+    "answers": [
+      "Ottoman Empire",
+      "Roman Empire",
+      "Mongol Empire",
+      "Mughal Empire"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gladiators could include enslaved people, prisoners and volunteers."
+  },
+  {
+    "id": "history_0023",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which material was used to make the raised dots in early Braille books?",
+    "answers": [
+      "Glass",
+      "Metal",
+      "Silk",
+      "Paper"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Early Braille books used embossed paper so readers could distinguish letters by touch."
+  },
+  {
+    "id": "history_0024",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which modern writing material was invented in ancient China?",
+    "answers": [
+      "Paper",
+      "Parchment",
+      "Papyrus",
+      "Wax tablets"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Early Chinese papermakers used materials including plant fibres and old cloth."
+  },
+  {
+    "id": "history_0025",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the main language of the western Roman Empire?",
+    "answers": [
+      "Latin",
+      "Hebrew",
+      "German",
+      "Arabic"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Latin developed into the Romance languages, including French and Spanish."
+  },
+  {
+    "id": "history_0026",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who was the British prime minister for most of the Second World War?",
+    "answers": [
+      "Winston Churchill",
+      "Clement Attlee",
+      "Anthony Eden",
+      "Neville Chamberlain"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Churchill had previously served as First Lord of the Admiralty."
+  },
+  {
+    "id": "history_0027",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous ancient Macedonian ruler conquered the Persian Empire?",
+    "answers": [
+      "Leonidas",
+      "Pericles",
+      "Philip V",
+      "Alexander the Great"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Alexander founded or renamed numerous cities during his campaigns."
+  },
+  {
+    "id": "history_0028",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which city was the capital of the United States immediately before Washington DC?",
+    "answers": [
+      "Philadelphia",
+      "Boston",
+      "Richmond",
+      "Baltimore"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Philadelphia served as the national capital from 1790 to 1800."
+  },
+  {
+    "id": "history_0029",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which US president delivered the Gettysburg Address in 1863?",
+    "answers": [
+      "Ulysses S. Grant",
+      "Andrew Johnson",
+      "Abraham Lincoln",
+      "James Buchanan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Abraham Lincoln was the first US president born outside the original thirteen states."
+  },
+  {
+    "id": "history_0030",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which object was used to navigate at sea by finding magnetic north?",
+    "answers": [
+      "Hourglass",
+      "Compass",
+      "Telescope",
+      "Barometer"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Magnetic compasses were used for navigation in China before spreading widely elsewhere."
+  },
+  {
+    "id": "history_0031",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What title was given to Japan’s hereditary military rulers for much of its premodern history?",
+    "answers": [
+      "Shogun",
+      "Pharaoh",
+      "Consul",
+      "Sultan"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The shogun exercised military and political power while the emperor retained a distinct role."
+  },
+  {
+    "id": "history_0032",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country did the samurai serve in?",
+    "answers": [
+      "Korea",
+      "Japan",
+      "China",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Samurai traditionally served military lords and developed distinctive warrior traditions."
+  },
+  {
+    "id": "history_0033",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was the setting of the 1917 Bolshevik Revolution?",
+    "answers": [
+      "Hungary",
+      "Germany",
+      "Russia",
+      "Poland"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Bolsheviks established a new government in Petrograd."
+  },
+  {
+    "id": "history_0034",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which Italian city was home to the powerful Medici family?",
+    "answers": [
+      "Florence",
+      "Venice",
+      "Naples",
+      "Milan"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Medici patronage helped support the flourishing of Renaissance art."
+  },
+  {
+    "id": "history_0035",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What did ancient Roman fullers use as a cleaning agent for cloth?",
+    "answers": [
+      "Honey",
+      "Olive oil",
+      "Urine",
+      "Wine"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Roman laundry workshops used aged urine because its ammonia helped clean fabrics."
+  },
+  {
+    "id": "history_0036",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which household appliance was marketed by the Hoover company in the early twentieth century?",
+    "answers": [
+      "Vacuum cleaner",
+      "Electric kettle",
+      "Refrigerator",
+      "Washing machine"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hoover acquired the rights to James Murray Spangler’s electric suction sweeper in 1908."
+  },
+  {
+    "id": "history_0037",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient civilisation developed cuneiform writing?",
+    "answers": [
+      "Vikings",
+      "Aztecs",
+      "Celts",
+      "Sumerians"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Sumerian scribes pressed wedge-shaped signs into moist clay tablets."
+  },
+  {
+    "id": "history_0038",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which nineteenth-century invention allowed people to preserve images without painting them?",
+    "answers": [
+      "Telegraphy",
+      "Lithography",
+      "Photography",
+      "Phonography"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Early photographic exposures could take several minutes or longer."
+  },
+  {
+    "id": "history_0039",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which object helped sailors determine latitude by measuring the altitude of celestial bodies?",
+    "answers": [
+      "Sextant",
+      "Compass",
+      "Thermometer",
+      "Hourglass"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A sextant measures angles between objects such as the horizon and the Sun."
+  },
+  {
+    "id": "history_0040",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historic document declared the American colonies independent in 1776?",
+    "answers": [
+      "Bill of Rights",
+      "Magna Carta",
+      "Federalist Papers",
+      "Declaration of Independence"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The declaration was adopted in Philadelphia."
+  },
+  {
+    "id": "history_0041",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the conflict between the Union and Confederacy?",
+    "answers": [
+      "American Revolution",
+      "Mexican-American War",
+      "American Civil War",
+      "War of 1812"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The conflict led to the abolition of slavery in the United States."
+  },
+  {
+    "id": "history_0042",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country launched the surprise attack on Pearl Harbor in 1941?",
+    "answers": [
+      "Italy",
+      "Germany",
+      "Japan",
+      "Soviet Union"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The attack led the United States to enter World War II."
+  },
+  {
+    "id": "history_0043",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What did medieval European castles commonly raise to close a gateway?",
+    "answers": [
+      "Windmill",
+      "Drawbridge",
+      "Belfry",
+      "Aqueduct"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A raised drawbridge could create an extra barrier across a castle entrance."
+  },
+  {
+    "id": "history_0044",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical conflict is associated with Florence Nightingale's work in military hospitals?",
+    "answers": [
+      "First World War",
+      "American Civil War",
+      "Crimean War",
+      "Boer War"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nightingale worked at a military hospital in Scutari, now part of Istanbul."
+  },
+  {
+    "id": "history_0045",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What name was given to the period of tension between the United States and Soviet Union after World War II?",
+    "answers": [
+      "Cold War",
+      "Interwar Period",
+      "Great Game",
+      "Age of Discovery"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Cold War involved competition in technology, diplomacy and ideology."
+  },
+  {
+    "id": "history_0046",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the period of mass executions during the French Revolution?",
+    "answers": [
+      "July Monarchy",
+      "Reign of Terror",
+      "Glorious Revolution",
+      "Hundred Days"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The period ended in 1794 with the fall of Robespierre."
+  },
+  {
+    "id": "history_0047",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the Allied evacuation from northern France in 1940?",
+    "answers": [
+      "Normandy landings",
+      "Operation Market Garden",
+      "Berlin airlift",
+      "Dunkirk evacuation"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Civilian vessels assisted naval ships in evacuating troops."
+  },
+  {
+    "id": "history_0048",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which English king had six wives?",
+    "answers": [
+      "Henry VIII",
+      "James I",
+      "Edward VII",
+      "Henry V"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Henry VIII was succeeded by three of his children in turn."
+  },
+  {
+    "id": "history_0049",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the main material used in traditional Japanese samurai swords?",
+    "answers": [
+      "Bronze",
+      "Brass",
+      "Tin",
+      "Steel"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Japanese swordsmiths used specialised forging techniques to shape and harden steel blades."
+  },
+  {
+    "id": "history_0050",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous nurse became known as the Lady with the Lamp?",
+    "answers": [
+      "Florence Nightingale",
+      "Mary Seacole",
+      "Edith Cavell",
+      "Clara Barton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Florence Nightingale used innovative statistical diagrams to argue for better sanitation."
+  },
+  {
+    "id": "history_0051",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country did the former colony of Rhodesia become in 1980?",
+    "answers": [
+      "Botswana",
+      "Zambia",
+      "Namibia",
+      "Zimbabwe"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Zimbabwe takes its name from the ruins of Great Zimbabwe."
+  },
+  {
+    "id": "history_0052",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country became independent from France after a revolution led by formerly enslaved people in 1804?",
+    "answers": [
+      "Jamaica",
+      "Cuba",
+      "Dominican Republic",
+      "Haiti"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Haiti became the first independent Black republic."
+  },
+  {
+    "id": "history_0053",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical system involved people holding land in exchange for obligations to a lord?",
+    "answers": [
+      "Republicanism",
+      "Capitalism",
+      "Feudalism",
+      "Mercantilism"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Feudal relationships varied considerably across medieval Europe."
+  },
+  {
+    "id": "history_0054",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country did India gain independence from in 1947?",
+    "answers": [
+      "Netherlands",
+      "United Kingdom",
+      "Portugal",
+      "France"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "British India was partitioned into India and Pakistan at independence."
+  },
+  {
+    "id": "history_0055",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which settlement was the first permanent English settlement in what became the United States?",
+    "answers": [
+      "Boston",
+      "Jamestown",
+      "New York",
+      "Philadelphia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jamestown was established in Virginia in 1607, thirteen years before the Mayflower arrived."
+  },
+  {
+    "id": "history_0056",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which early form of transport was central to the expansion of nineteenth-century railways?",
+    "answers": [
+      "Motorcycle",
+      "Steam locomotive",
+      "Diesel bus",
+      "Electric tram"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Railways made mass travel and freight transport faster and cheaper."
+  },
+  {
+    "id": "history_0057",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient queen had relationships with Julius Caesar and Mark Antony?",
+    "answers": [
+      "Cleopatra VII",
+      "Hatshepsut",
+      "Boudica",
+      "Nefertiti"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cleopatra lived closer to the first Moon landing than to the construction of the Great Pyramid."
+  },
+  {
+    "id": "history_0058",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country did Simón Bolívar help liberate from Spanish rule?",
+    "answers": [
+      "Brazil",
+      "Venezuela",
+      "Australia",
+      "Canada"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bolívar was born in Caracas and became a major figure in South American independence."
+  },
+  {
+    "id": "history_0059",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was the birthplace of the historical revolutionary Che Guevara?",
+    "answers": [
+      "Bolivia",
+      "Cuba",
+      "Chile",
+      "Argentina"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Guevara trained as a physician before becoming a revolutionary."
+  },
+  {
+    "id": "history_0060",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who was the US president during the American Civil War?",
+    "answers": [
+      "Abraham Lincoln",
+      "Andrew Jackson",
+      "Ulysses S. Grant",
+      "Theodore Roosevelt"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lincoln had worked as a lawyer before becoming president."
+  },
+  {
+    "id": "history_0061",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was led by Fidel Castro after its 1959 revolution?",
+    "answers": [
+      "Cuba",
+      "Argentina",
+      "Mexico",
+      "Chile"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Castro's revolutionary movement overthrew Fulgencio Batista."
+  },
+  {
+    "id": "history_0062",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which American civil rights activist refused to give up her bus seat in Montgomery in 1955?",
+    "answers": [
+      "Coretta Scott King",
+      "Rosa Parks",
+      "Harriet Tubman",
+      "Angela Davis"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The resulting bus boycott lasted more than a year."
+  },
+  {
+    "id": "history_0063",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical figure is associated with a famous diary written while hiding in Amsterdam?",
+    "answers": [
+      "Anne Frank",
+      "Helen Keller",
+      "Amelia Earhart",
+      "Jane Austen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Anne Frank received her diary as a present on her thirteenth birthday."
+  },
+  {
+    "id": "history_0064",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which decorative material gave illuminated medieval manuscripts their characteristic shine?",
+    "answers": [
+      "Copper wire",
+      "Chalk",
+      "Coal dust",
+      "Gold leaf"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Thin sheets of gold were applied to manuscript pages to reflect light."
+  },
+  {
+    "id": "history_0065",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which everyday fastener was inspired by burrs sticking to clothing and a dog’s fur?",
+    "answers": [
+      "Safety pin",
+      "Hook-and-loop fastener",
+      "Zipper",
+      "Press stud"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Swiss engineer George de Mestral developed the hook-and-loop fastening system marketed as Velcro."
+  },
+  {
+    "id": "history_0066",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the Soviet Union's space station launched in 1986?",
+    "answers": [
+      "Tiangong",
+      "Skylab",
+      "Mir",
+      "Salyut 1"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mir was assembled in orbit from several modules."
+  },
+  {
+    "id": "history_0067",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the period of renewed art and learning in Europe beginning in Italy?",
+    "answers": [
+      "Industrial Revolution",
+      "Reformation",
+      "Enlightenment",
+      "Renaissance"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Renaissance scholars revived interest in classical Greek and Roman texts."
+  },
+  {
+    "id": "history_0068",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who was the first human to travel into space?",
+    "answers": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Alan Shepard",
+      "John Glenn"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Yuri Gagarin completed one orbit of Earth in Vostok 1 in 1961."
+  },
+  {
+    "id": "history_0069",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient people built the monumental statues called moai?",
+    "answers": [
+      "Maya",
+      "Inca",
+      "Rapa Nui people",
+      "Aztecs"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Most moai were carved from volcanic rock on Easter Island."
+  },
+  {
+    "id": "history_0070",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient Greek philosopher founded the Academy in Athens?",
+    "answers": [
+      "Aristotle",
+      "Socrates",
+      "Plato",
+      "Epicurus"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Plato founded his Academy in Athens in the fourth century BC."
+  },
+  {
+    "id": "history_0071",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was the site of the 1986 Chernobyl nuclear disaster, then part of the Soviet Union?",
+    "answers": [
+      "Belarus",
+      "Ukraine",
+      "Lithuania",
+      "Russia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The nearby city of Pripyat was evacuated following the accident."
+  },
+  {
+    "id": "history_0072",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient city was the subject of the epic poem the Iliad?",
+    "answers": [
+      "Corinth",
+      "Troy",
+      "Sparta",
+      "Athens"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Iliad focuses on a brief period in the legendary Trojan War."
+  },
+  {
+    "id": "history_0073",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which movement campaigned for women to gain the right to vote?",
+    "answers": [
+      "Abolitionism",
+      "Women’s suffrage movement",
+      "Chartism",
+      "Temperance"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The women’s suffrage movement secured voting rights at different times in different countries."
+  },
+  {
+    "id": "history_0074",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which peninsula was the main setting of the war of 1950–53 that ended with an armistice?",
+    "answers": [
+      "Iberian Peninsula",
+      "Arabian Peninsula",
+      "Balkan Peninsula",
+      "Korean Peninsula"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Korean Peninsula remains divided following the armistice of 1953."
+  },
+  {
+    "id": "history_0075",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient civilisation is famous for public baths called thermae?",
+    "answers": [
+      "Incas",
+      "Vikings",
+      "Romans",
+      "Mongols"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Roman bath complexes often included exercise areas and rooms of different temperatures."
+  },
+  {
+    "id": "history_0076",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous historical figure founded the Red Cross movement?",
+    "answers": [
+      "Henry Dunant",
+      "Louis Pasteur",
+      "Albert Schweitzer",
+      "Robert Baden-Powell"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Dunant shared the first Nobel Peace Prize in 1901."
+  },
+  {
+    "id": "history_0077",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What everyday product did the ancient Romans sell in shops called thermopolia?",
+    "answers": [
+      "Shoes",
+      "Books",
+      "Ready-to-eat food",
+      "Jewellery"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Roman thermopolia often had large storage jars set into masonry counters."
+  },
+  {
+    "id": "history_0078",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which metal gave its name to the historical period following the Bronze Age in many regions?",
+    "answers": [
+      "Silver",
+      "Tin",
+      "Iron",
+      "Gold"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ironworking spread at different times in different parts of the world."
+  },
+  {
+    "id": "history_0079",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which alphabet did many Viking Age Scandinavians use for inscriptions?",
+    "answers": [
+      "Runic alphabet",
+      "Cyrillic alphabet",
+      "Greek alphabet",
+      "Arabic alphabet"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Viking Age Scandinavians mainly used Younger Futhark, a runic alphabet with just 16 characters."
+  },
+  {
+    "id": "history_0080",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was the former colonial power in Brazil?",
+    "answers": [
+      "Netherlands",
+      "Spain",
+      "France",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Portuguese remains Brazil's official language following centuries of colonial rule."
+  },
+  {
+    "id": "history_0081",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ruler was nicknamed the Great and expanded Russia’s territory during the eighteenth century?",
+    "answers": [
+      "Anne of Great Britain",
+      "Catherine II",
+      "Maria Theresa",
+      "Elizabeth I"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Catherine supported Enlightenment ideas and amassed an extensive art collection."
+  },
+  {
+    "id": "history_0082",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient Roman building material helped make large domes and vaults possible?",
+    "answers": [
+      "Cast iron",
+      "Fibreglass",
+      "Concrete",
+      "Plywood"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Roman concrete helped create structures that have survived for nearly two millennia."
+  },
+  {
+    "id": "history_0083",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous explorer reached the Caribbean in 1492?",
+    "answers": [
+      "Marco Polo",
+      "Christopher Columbus",
+      "James Cook",
+      "Vasco da Gama"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Columbus crossed the Atlantic under the sponsorship of the Spanish monarchs."
+  },
+  {
+    "id": "history_0084",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical era is associated with flapper fashion, jazz clubs and the Charleston dance?",
+    "answers": [
+      "Edwardian era",
+      "Swinging Sixties",
+      "Victorian era",
+      "Roaring Twenties"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Flapper fashion challenged earlier conventions about women’s clothing."
+  },
+  {
+    "id": "history_0085",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who is associated with the nonviolent Salt March of 1930?",
+    "answers": [
+      "Mahatma Gandhi",
+      "Muhammad Ali Jinnah",
+      "Jawaharlal Nehru",
+      "Nelson Mandela"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Salt March challenged British control over salt production in India."
+  },
+  {
+    "id": "history_0086",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which economic system was central to the Soviet Union’s official ideology?",
+    "answers": [
+      "Absolute monarchy",
+      "Feudalism",
+      "Communism",
+      "Mercantilism"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Soviet government operated a centrally planned economy for most of its history."
+  },
+  {
+    "id": "history_0087",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "What was the name of the US constitutional amendment that prohibited the manufacture and sale of alcoholic beverages?",
+    "answers": [
+      "Nineteenth Amendment",
+      "First Amendment",
+      "Eighteenth Amendment",
+      "Thirteenth Amendment"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Prohibition ended in 1933 with the ratification of the Twenty-first Amendment."
+  },
+  {
+    "id": "history_0088",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which civilisation is famous for the Terracotta Army?",
+    "answers": [
+      "Ancient Rome",
+      "Ancient Egypt",
+      "Ancient Persia",
+      "Ancient China"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Thousands of clay soldiers were buried near the tomb of China's first emperor."
+  },
+  {
+    "id": "history_0089",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which object did people traditionally use to extinguish candles without blowing on them?",
+    "answers": [
+      "Tinderbox",
+      "Candle snuffer",
+      "Hourglass",
+      "Oil lamp"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A candle snuffer cuts off the flame’s oxygen supply with a small metal cover."
+  },
+  {
+    "id": "history_0090",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which material were early European playing cards usually made from?",
+    "answers": [
+      "Iron",
+      "Stone",
+      "Glass",
+      "Paper"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Printed playing cards became increasingly affordable as European printing developed."
+  },
+  {
+    "id": "history_0091",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which city was founded as New Amsterdam by Dutch colonists?",
+    "answers": [
+      "Boston",
+      "New York",
+      "Washington DC",
+      "Chicago"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "New Amsterdam was renamed New York after English control began in 1664."
+  },
+  {
+    "id": "history_0092",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which metal was widely used by ancient civilisations to make bronze when combined with copper?",
+    "answers": [
+      "Tin",
+      "Lead",
+      "Iron",
+      "Silver"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bronze tools and ornaments were traded across ancient societies."
+  },
+  {
+    "id": "history_0093",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which Roman entertainment venue was especially associated with chariot racing?",
+    "answers": [
+      "Circus Maximus",
+      "Pantheon",
+      "Colosseum",
+      "Baths of Caracalla"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Circus Maximus occupied a long valley between two of Rome's hills."
+  },
+  {
+    "id": "history_0094",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was formerly called Persia in much international usage?",
+    "answers": [
+      "Syria",
+      "Iraq",
+      "Iran",
+      "Jordan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Iran requested that foreign governments use the name Iran in 1935."
+  },
+  {
+    "id": "history_0095",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which explorer gave his name to the strait near the southern tip of South America?",
+    "answers": [
+      "Henry Hudson",
+      "Ferdinand Magellan",
+      "Christopher Columbus",
+      "James Cook"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Magellan’s expedition passed through the strait in 1520."
+  },
+  {
+    "id": "history_0096",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who delivered the famous I Have a Dream speech at the 1963 March on Washington?",
+    "answers": [
+      "Rosa Parks",
+      "Martin Luther King Jr.",
+      "Frederick Douglass",
+      "Malcolm X"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The 1963 speech was delivered at the Lincoln Memorial."
+  },
+  {
+    "id": "history_0097",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which Roman emperor is traditionally associated with the Great Fire of Rome?",
+    "answers": [
+      "Hadrian",
+      "Augustus",
+      "Trajan",
+      "Nero"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The story that Nero played a fiddle during the fire is anachronistic."
+  },
+  {
+    "id": "history_0098",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical movement of the eighteenth century emphasised reason and individual rights?",
+    "answers": [
+      "Romanticism",
+      "Feudalism",
+      "Reformation",
+      "Enlightenment"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Enlightenment thinkers debated the relationship between government and individual liberty."
+  },
+  {
+    "id": "history_0099",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which food was brought from the Americas to Europe and eventually became a staple in Ireland?",
+    "answers": [
+      "Wheat",
+      "Olive",
+      "Rice",
+      "Potato"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Potatoes originated in the Andes and were cultivated there long before reaching Europe."
+  },
+  {
+    "id": "history_0100",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical trade route was especially associated with the transport of enslaved Africans to the Americas?",
+    "answers": [
+      "Amber Road",
+      "Silk Road",
+      "Middle Passage",
+      "Royal Road"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Middle Passage formed part of the transatlantic slave trade."
+  },
+  {
+    "id": "history_0101",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who was the Soviet leader during the Cuban Missile Crisis?",
+    "answers": [
+      "Joseph Stalin",
+      "Mikhail Gorbachev",
+      "Leonid Brezhnev",
+      "Nikita Khrushchev"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Khrushchev and the American leadership negotiated an end to the 1962 crisis."
+  },
+  {
+    "id": "history_0102",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which animal was associated with the sacred Egyptian goddess Bastet?",
+    "answers": [
+      "Cat",
+      "Horse",
+      "Wolf",
+      "Bear"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bastet was often depicted as a cat or a woman with a cat’s head."
+  },
+  {
+    "id": "history_0103",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient Egyptian ruler's tomb was discovered in 1922?",
+    "answers": [
+      "Ramesses II",
+      "Akhenaten",
+      "Thutmose III",
+      "Tutankhamun"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tutankhamun became pharaoh as a child and died before reaching his twenties."
+  },
+  {
+    "id": "history_0104",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which medieval pandemic devastated Europe in the fourteenth century?",
+    "answers": [
+      "Great Plague of Marseille",
+      "Spanish flu",
+      "Smallpox epidemic of 1775",
+      "Black Death"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The pandemic caused major changes to European labour markets and society."
+  },
+  {
+    "id": "history_0105",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical movement challenged the authority of the Catholic Church in sixteenth-century Europe?",
+    "answers": [
+      "Industrial Revolution",
+      "Romanticism",
+      "Counter-Enlightenment",
+      "Protestant Reformation"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The spread of printed pamphlets helped religious debates reach larger audiences."
+  },
+  {
+    "id": "history_0106",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which Russian revolutionary led the Bolsheviks in 1917?",
+    "answers": [
+      "Nikita Khrushchev",
+      "Leon Trotsky",
+      "Joseph Stalin",
+      "Vladimir Lenin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lenin returned to Russia from exile in Switzerland during the revolutionary year."
+  },
+  {
+    "id": "history_0107",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous Italian artist painted the ceiling of the Sistine Chapel?",
+    "answers": [
+      "Michelangelo",
+      "Titian",
+      "Botticelli",
+      "Raphael"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Michelangelo was also a sculptor and architect."
+  },
+  {
+    "id": "history_0108",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country was reunified in October 1990?",
+    "answers": [
+      "Vietnam",
+      "Austria",
+      "Germany",
+      "Korea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "German reunification brought the former East German states into the Federal Republic."
+  },
+  {
+    "id": "history_0109",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which device was used to encrypt German military communications in World War II?",
+    "answers": [
+      "Slide rule",
+      "Enigma machine",
+      "Phonograph",
+      "Telegraph key"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Allied codebreakers worked to read encrypted communications at Bletchley Park."
+  },
+  {
+    "id": "history_0110",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which city was divided by a wall from 1961 to 1989?",
+    "answers": [
+      "Prague",
+      "Warsaw",
+      "Vienna",
+      "Berlin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Berlin Wall separated West Berlin from surrounding East German territory."
+  },
+  {
+    "id": "history_0111",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which US president resigned in 1974 following the Watergate scandal?",
+    "answers": [
+      "Jimmy Carter",
+      "Richard Nixon",
+      "Lyndon Johnson",
+      "Gerald Ford"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Richard Nixon was the first US president to resign from office."
+  },
+  {
+    "id": "history_0112",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which piece of clothing became associated with the French Revolution's liberty symbol?",
+    "answers": [
+      "Top hat",
+      "Bow tie",
+      "Phrygian cap",
+      "Bowler hat"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The red liberty cap became a symbol of revolutionary France."
+  },
+  {
+    "id": "history_0113",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which legendary Greek hero was the central character of Homer’s Odyssey?",
+    "answers": [
+      "Hercules",
+      "Achilles",
+      "Perseus",
+      "Odysseus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The epic describes a long and difficult voyage home after the Trojan War."
+  },
+  {
+    "id": "history_0114",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who was the first woman in space?",
+    "answers": [
+      "Mae Jemison",
+      "Valentina Tereshkova",
+      "Sally Ride",
+      "Svetlana Savitskaya"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Valentina Tereshkova spent almost three days in space on her first mission."
+  },
+  {
+    "id": "history_0115",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical figure is known for helping enslaved people escape through the Underground Railroad?",
+    "answers": [
+      "Sojourner Truth",
+      "Susan B. Anthony",
+      "Rosa Parks",
+      "Harriet Tubman"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tubman later served the Union during the American Civil War."
+  },
+  {
+    "id": "history_0116",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical movement sought to end slavery?",
+    "answers": [
+      "Feudalism",
+      "Imperialism",
+      "Abolitionism",
+      "Mercantilism"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Abolitionist campaigns used petitions, publications and political organising."
+  },
+  {
+    "id": "history_0117",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which island kingdom was overthrown in 1893, ending the reign of Queen Liliʻuokalani?",
+    "answers": [
+      "Hawaiian Kingdom",
+      "Kingdom of Fiji",
+      "Kingdom of Samoa",
+      "Kingdom of Tonga"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hawaii was annexed by the United States in 1898."
+  },
+  {
+    "id": "history_0118",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient people were famous for trading purple dye across the Mediterranean?",
+    "answers": [
+      "Sumerians",
+      "Huns",
+      "Vikings",
+      "Phoenicians"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Purple dye produced from sea snails was particularly valuable in antiquity."
+  },
+  {
+    "id": "history_0119",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient Mediterranean city was traditionally founded by settlers from Tyre and became Rome’s great rival?",
+    "answers": [
+      "Carthage",
+      "Athens",
+      "Sparta",
+      "Alexandria"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Carthage developed into a major maritime trading power in the western Mediterranean."
+  },
+  {
+    "id": "history_0120",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country experienced the Meiji Restoration?",
+    "answers": [
+      "India",
+      "China",
+      "Japan",
+      "Korea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Meiji era brought sweeping political and industrial changes."
+  },
+  {
+    "id": "history_0121",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+    "answers": [
+      "Bessie Coleman",
+      "Harriet Quimby",
+      "Amelia Earhart",
+      "Valentina Tereshkova"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Earhart made her solo Atlantic crossing in 1932."
+  },
+  {
+    "id": "history_0122",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which invention made Gutenberg famous?",
+    "answers": [
+      "Telephone",
+      "Steam locomotive",
+      "Movable-type printing press",
+      "Electric battery"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Movable-type printing had already existed in East Asia before Gutenberg's European innovations."
+  },
+  {
+    "id": "history_0123",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What fuel powered many of the first public street lamps in nineteenth-century London?",
+    "answers": [
+      "Petrol",
+      "Electricity",
+      "Coal gas",
+      "Diesel"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Coal gas was produced by heating coal in the absence of air."
+  },
+  {
+    "id": "history_0124",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which French king was the target of the revolution that began in 1789?",
+    "answers": [
+      "Louis XIV",
+      "Louis XVIII",
+      "Louis XVI",
+      "Charles X"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The revolution began amid a severe financial crisis and political disputes."
+  },
+  {
+    "id": "history_0125",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which British monarch reigned during most of the nineteenth century?",
+    "answers": [
+      "Anne",
+      "Victoria",
+      "Elizabeth I",
+      "Mary II"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Victoria's reign lasted from 1837 to 1901."
+  },
+  {
+    "id": "history_0126",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which everyday item did early industrial textile mills produce in large quantities?",
+    "answers": [
+      "Ceramic plates",
+      "Glass bottles",
+      "Paper money",
+      "Cloth"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mechanised spinning and weaving transformed textile production during the Industrial Revolution."
+  },
+  {
+    "id": "history_0127",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the US programme that sent astronauts to the Moon in the 1960s and 1970s?",
+    "answers": [
+      "Gemini",
+      "Mercury",
+      "Skylab",
+      "Apollo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Apollo programme included both crewed lunar landings and test flights."
+  },
+  {
+    "id": "history_0128",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which US president was associated with the New Deal?",
+    "answers": [
+      "Franklin D. Roosevelt",
+      "Harry Truman",
+      "Herbert Hoover",
+      "Dwight Eisenhower"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The New Deal created public works and social welfare programmes during the Great Depression."
+  },
+  {
+    "id": "history_0129",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which historical period saw the first widespread use of farming and settled villages?",
+    "answers": [
+      "Middle Ages",
+      "Iron Age",
+      "Industrial Revolution",
+      "Neolithic period"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The transition to farming occurred independently in several regions."
+  },
+  {
+    "id": "history_0130",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which bird was used to carry written messages across long distances?",
+    "answers": [
+      "Eagle",
+      "Crow",
+      "Pigeon",
+      "Swan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Homing pigeons can return to their home loft from unfamiliar locations."
+  },
+  {
+    "id": "history_0131",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the ship that carried the Pilgrims to North America in 1620?",
+    "answers": [
+      "Santa Maria",
+      "Mayflower",
+      "Endeavour",
+      "Beagle"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Mayflower passengers established Plymouth Colony in present-day Massachusetts."
+  },
+  {
+    "id": "history_0132",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which communication technology allowed messages to be sent using coded electrical signals along wires in the nineteenth century?",
+    "answers": [
+      "Gramophone",
+      "Photograph",
+      "Telegraph",
+      "Typewriter"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Telegraph networks revolutionised long-distance news reporting."
+  },
+  {
+    "id": "history_0133",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which passenger ship was converted into a floating hotel in Long Beach, California, after retiring in 1967?",
+    "answers": [
+      "Titanic",
+      "Lusitania",
+      "Britannic",
+      "Queen Mary"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Queen Mary served as a troopship during World War II before returning to passenger service."
+  },
+  {
+    "id": "history_0134",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient civilisation built stepped temple towers called ziggurats?",
+    "answers": [
+      "Vikings",
+      "Mesopotamian peoples",
+      "Spartans",
+      "Celts"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ziggurats were monumental religious structures in cities of ancient Mesopotamia."
+  },
+  {
+    "id": "history_0135",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which scientist is associated with the theory of evolution by natural selection?",
+    "answers": [
+      "Charles Darwin",
+      "Galileo Galilei",
+      "Louis Pasteur",
+      "Isaac Newton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Darwin spent nearly five years travelling aboard HMS Beagle."
+  },
+  {
+    "id": "history_0136",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the prolonged global economic downturn that began in 1929?",
+    "answers": [
+      "Panic of 1907",
+      "Great Depression",
+      "Great Recession",
+      "Oil Crisis"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Great Depression followed a major stock market crash and brought widespread unemployment."
+  },
+  {
+    "id": "history_0137",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which city was the setting of the historic 1969 Stonewall uprising?",
+    "answers": [
+      "Boston",
+      "Chicago",
+      "San Francisco",
+      "New York"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Stonewall uprising became a landmark in the modern LGBTQ rights movement."
+  },
+  {
+    "id": "history_0138",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which disaster led to the rebuilding of St Paul’s Cathedral in the seventeenth century?",
+    "answers": [
+      "Black Death",
+      "Great Flood of 1953",
+      "Great Fire of London",
+      "Lisbon earthquake"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Christopher Wren designed the cathedral that stands today."
+  },
+  {
+    "id": "history_0139",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient Greek king led Spartan forces at Thermopylae?",
+    "answers": [
+      "Leonidas",
+      "Pericles",
+      "Solon",
+      "Philip II"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Greek stand at Thermopylae became a famous symbol of resistance."
+  },
+  {
+    "id": "history_0140",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which country did the United States buy Alaska from in 1867?",
+    "answers": [
+      "Canada",
+      "France",
+      "Spain",
+      "Russia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Alaska purchase cost the United States 7.2 million dollars."
+  },
+  {
+    "id": "history_0141",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which famous historical figure was assassinated on the Ides of March in 44 BC?",
+    "answers": [
+      "Julius Caesar",
+      "Alexander the Great",
+      "Augustus",
+      "Socrates"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Caesar had introduced a calendar reform that gave rise to the Julian calendar."
+  },
+  {
+    "id": "history_0142",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What name is given to the period of legal racial segregation in South Africa from 1948 to the early 1990s?",
+    "answers": [
+      "Prohibition",
+      "Jim Crow",
+      "Glasnost",
+      "Apartheid"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Apartheid was enforced through laws restricting residence, movement and political rights."
+  },
+  {
+    "id": "history_0143",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What was the name of the trade network linking China with the Mediterranean?",
+    "answers": [
+      "Amber Road",
+      "Silk Road",
+      "Incense Route",
+      "Royal Road"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Silk Road was a network of routes rather than a single road."
+  },
+  {
+    "id": "history_0144",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which leader is associated with the Long March in Chinese history?",
+    "answers": [
+      "Mao Zedong",
+      "Sun Yat-sen",
+      "Deng Xiaoping",
+      "Chiang Kai-shek"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Long March helped consolidate Mao's leadership within the Communist Party."
+  },
+  {
+    "id": "history_0145",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which object was traditionally used to seal a handwritten letter before modern envelopes?",
+    "answers": [
+      "Paper clip",
+      "Rubber band",
+      "Safety pin",
+      "Wax seal"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Personal seals could carry a distinctive design identifying the sender."
+  },
+  {
+    "id": "history_0146",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which dynasty ruled Russia until the revolution of 1917?",
+    "answers": [
+      "Romanov",
+      "Tudor",
+      "Bourbon",
+      "Habsburg"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Romanov dynasty began its rule in 1613."
+  },
+  {
+    "id": "history_0147",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which medieval Norse explorers reached North America centuries before Columbus?",
+    "answers": [
+      "Norman knights",
+      "Crusaders",
+      "Phoenician merchants",
+      "Vikings"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Viking-era Norse settlers left archaeological evidence at L’Anse aux Meadows in Newfoundland."
+  },
+  {
+    "id": "history_0148",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient Greek city is closely associated with the birth of democracy?",
+    "answers": [
+      "Athens",
+      "Corinth",
+      "Sparta",
+      "Thebes"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ancient Athenian citizens voted directly on many public decisions."
+  },
+  {
+    "id": "history_0149",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "What commodity was destroyed by American protesters in Boston Harbor in 1773?",
+    "answers": [
+      "Tea",
+      "Coffee",
+      "Cotton",
+      "Sugar"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The protest challenged British taxation and the East India Company’s trading privileges."
+  },
+  {
+    "id": "history_0150",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ancient Greek god was honoured at the original Olympic Games?",
+    "answers": [
+      "Zeus",
+      "Poseidon",
+      "Apollo",
+      "Hermes"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The sanctuary at Olympia housed a giant statue of Zeus, one of the ancient Seven Wonders."
+  },
+  {
+    "id": "history_0151",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Greek physician is associated with an ancient medical oath?",
+    "answers": [
+      "Euclid",
+      "Archimedes",
+      "Hippocrates",
+      "Galen"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The traditional Hippocratic Oath has been adapted in many modern medical settings."
+  },
+  {
+    "id": "history_0152",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which animal was the focus of Australia's unusual 1932 campaign to protect crops in Western Australia?",
+    "answers": [
+      "Kangaroo",
+      "Wombat",
+      "Dingo",
+      "Emu"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The episode became popularly known as the Great Emu War."
+  },
+  {
+    "id": "history_0153",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ocean liner rescued survivors of the Titanic disaster?",
+    "answers": [
+      "Mauretania",
+      "Carpathia",
+      "Olympic",
+      "Lusitania"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Carpathia was travelling from New York towards the Mediterranean when it responded to Titanic’s distress calls."
+  },
+  {
+    "id": "history_0154",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "What did Cambridge University researchers use a networked camera to monitor in 1991?",
+    "answers": [
+      "Window",
+      "Coffee pot",
+      "Clock",
+      "Aquarium"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The camera monitored a coffee pot in 1991 and became accessible on the World Wide Web in 1993."
+  },
+  {
+    "id": "history_0155",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which scientist developed an early successful smallpox vaccination method?",
+    "answers": [
+      "Alexander Fleming",
+      "Robert Koch",
+      "Edward Jenner",
+      "Louis Pasteur"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Jenner used material associated with cowpox in his 1796 experiment."
+  },
+  {
+    "id": "history_0156",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which French scientist developed a heat treatment to prevent wine and beer from spoiling?",
+    "answers": [
+      "Gregor Mendel",
+      "Robert Koch",
+      "Louis Pasteur",
+      "Edward Jenner"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pasteur first applied controlled heating to help prevent spoilage of wine and beer."
+  },
+  {
+    "id": "history_0157",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which inventor developed the phonograph in 1877?",
+    "answers": [
+      "Alexander Graham Bell",
+      "George Eastman",
+      "Guglielmo Marconi",
+      "Thomas Edison"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Early phonographs recorded sound on cylinders covered with tinfoil."
+  },
+  {
+    "id": "history_0158",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Russian ruler founded Saint Petersburg in 1703?",
+    "answers": [
+      "Alexander II",
+      "Nicholas I",
+      "Peter the Great",
+      "Ivan the Terrible"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Saint Petersburg served as Russia's imperial capital for much of the eighteenth and nineteenth centuries."
+  },
+  {
+    "id": "history_0159",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which inventor developed dynamite in the nineteenth century?",
+    "answers": [
+      "Samuel Colt",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alfred Nobel"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Nobel left much of his fortune to establish the Nobel Prizes."
+  },
+  {
+    "id": "history_0160",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Russian tsar abolished serfdom in 1861?",
+    "answers": [
+      "Alexander II",
+      "Ivan IV",
+      "Nicholas II",
+      "Peter III"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The emancipation reform affected millions of peasants."
+  },
+  {
+    "id": "history_0161",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which ruler commissioned the Taj Mahal?",
+    "answers": [
+      "Babur",
+      "Shah Jahan",
+      "Aurangzeb",
+      "Akbar"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Taj Mahal was built as a mausoleum for Mumtaz Mahal."
+  },
+  {
+    "id": "history_0162",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which brothers held an early public commercial film screening in Paris in 1895?",
+    "answers": [
+      "Lumière brothers",
+      "Grimm brothers",
+      "Montgolfier brothers",
+      "Wright brothers"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Lumière brothers developed a device that could record and project moving images."
+  },
+  {
+    "id": "history_0163",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which historical trading company established a settlement at the Cape of Good Hope in 1652?",
+    "answers": [
+      "British East India Company",
+      "Hudson's Bay Company",
+      "South Sea Company",
+      "Dutch East India Company"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Cape settlement supplied ships travelling between Europe and Asia."
+  },
+  {
+    "id": "history_0164",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader declared Haiti independent in 1804?",
+    "answers": [
+      "Jean-Jacques Dessalines",
+      "Toussaint Louverture",
+      "Henri Christophe",
+      "Alexandre Pétion"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Dessalines became Haiti's first ruler after independence."
+  },
+  {
+    "id": "history_0165",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country experienced a major uprising against Soviet-backed rule in 1956?",
+    "answers": [
+      "Hungary",
+      "Bulgaria",
+      "Romania",
+      "Poland"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The uprising was suppressed by Soviet military intervention."
+  },
+  {
+    "id": "history_0166",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which French political figure became closely associated with the Committee of Public Safety during the Revolution?",
+    "answers": [
+      "Maximilien Robespierre",
+      "Georges Clemenceau",
+      "Napoleon Bonaparte",
+      "Marquis de Lafayette"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Robespierre was overthrown in July 1794 during the Thermidorian Reaction."
+  },
+  {
+    "id": "history_0167",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which invention did the ancient Greek engineer Hero describe that spun using steam?",
+    "answers": [
+      "Water clock",
+      "Astrolabe",
+      "Aeolipile",
+      "Archimedes screw"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hero's aeolipile used escaping steam to rotate a hollow sphere."
+  },
+  {
+    "id": "history_0168",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Roman general was defeated by Octavian at the Battle of Actium alongside Cleopatra?",
+    "answers": [
+      "Mark Antony",
+      "Brutus",
+      "Crassus",
+      "Pompey"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Actium marked a decisive stage in the transition from republic to empire."
+  },
+  {
+    "id": "history_0169",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country was the setting of the Velvet Revolution in 1989?",
+    "answers": [
+      "Czechoslovakia",
+      "Romania",
+      "Poland",
+      "Hungary"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The peaceful movement brought an end to Communist Party rule."
+  },
+  {
+    "id": "history_0170",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country was divided by the Geneva agreements of 1954 into northern and southern zones?",
+    "answers": [
+      "China",
+      "Cambodia",
+      "Vietnam",
+      "Korea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The division was intended to be temporary pending elections."
+  },
+  {
+    "id": "history_0171",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Japanese art form became famous for woodblock prints depicting actors and landscapes?",
+    "answers": [
+      "Origami",
+      "Ikebana",
+      "Kintsugi",
+      "Ukiyo-e"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Ukiyo-e prints became widely collected in Europe during the nineteenth century."
+  },
+  {
+    "id": "history_0172",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which inventor is associated with the cotton gin patented in 1794?",
+    "answers": [
+      "James Hargreaves",
+      "Eli Whitney",
+      "Samuel Slater",
+      "Richard Arkwright"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The cotton gin accelerated the separation of cotton fibres from seeds."
+  },
+  {
+    "id": "history_0173",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Roman emperor dedicated a new imperial capital on the site of Byzantium in AD 330?",
+    "answers": [
+      "Nero",
+      "Constantine I",
+      "Claudius",
+      "Trajan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Constantine dedicated the new capital in AD 330."
+  },
+  {
+    "id": "history_0174",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which English seafarer completed a circumnavigation between 1577 and 1580?",
+    "answers": [
+      "Walter Raleigh",
+      "Henry Hudson",
+      "John Cabot",
+      "Francis Drake"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Drake returned to England aboard the Golden Hind."
+  },
+  {
+    "id": "history_0175",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which English king was nicknamed the Lionheart?",
+    "answers": [
+      "Edward III",
+      "Henry II",
+      "Richard I",
+      "John"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Richard spent much of his reign outside England."
+  },
+  {
+    "id": "history_0176",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which medieval ruler was crowned emperor by Pope Leo III in AD 800?",
+    "answers": [
+      "William the Conqueror",
+      "Alfred the Great",
+      "Otto III",
+      "Charlemagne"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Charlemagne encouraged the copying and preservation of manuscripts."
+  },
+  {
+    "id": "history_0177",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which commodity was used as currency in parts of pre-Columbian Mesoamerica?",
+    "answers": [
+      "Cacao beans",
+      "Coffee beans",
+      "Tea leaves",
+      "Peppercorns"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cacao beans were valued for both exchange and the preparation of drinks."
+  },
+  {
+    "id": "history_0178",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which brothers pioneered public demonstrations of hot-air balloon flight in 1783?",
+    "answers": [
+      "Grimm brothers",
+      "Lumière brothers",
+      "Montgolfier brothers",
+      "Wright brothers"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The first passengers in a Montgolfier balloon included a sheep, a duck and a rooster."
+  },
+  {
+    "id": "history_0179",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient Greek thinker was sentenced to death in Athens in 399 BC?",
+    "answers": [
+      "Pythagoras",
+      "Socrates",
+      "Plato",
+      "Aristotle"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Socrates left no surviving writings of his own."
+  },
+  {
+    "id": "history_0180",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which device was used to reproduce written documents in offices before photocopiers became common?",
+    "answers": [
+      "Mimeograph",
+      "Sextant",
+      "Phonograph",
+      "Telegraph"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Mimeograph machines used stencils to produce multiple copies of a document."
+  },
+  {
+    "id": "history_0181",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient library was associated with the Ptolemaic dynasty?",
+    "answers": [
+      "Library of Celsus",
+      "Library of Pergamum",
+      "Library of Ashurbanipal",
+      "Library of Alexandria"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Alexandria's scholarly institutions attracted researchers from across the Mediterranean."
+  },
+  {
+    "id": "history_0182",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Roman emperor was in power when the empire reached its greatest territorial extent?",
+    "answers": [
+      "Diocletian",
+      "Trajan",
+      "Augustus",
+      "Hadrian"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Trajan's reign included major building projects in Rome."
+  },
+  {
+    "id": "history_0183",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient civilisation developed a sophisticated road network across the Andes?",
+    "answers": [
+      "Roman Empire",
+      "Minoans",
+      "Inca Empire",
+      "Phoenicians"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Inca roads crossed steep mountain terrain and were used by relay messengers."
+  },
+  {
+    "id": "history_0184",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Bronze Age civilisation on Crete is named after a legendary king associated with the Minotaur?",
+    "answers": [
+      "Phoenicians",
+      "Minoans",
+      "Spartans",
+      "Mycenaeans"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The name Minoan was adopted by archaeologists studying Bronze Age Crete."
+  },
+  {
+    "id": "history_0185",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which African country became independent in 1957 under Kwame Nkrumah?",
+    "answers": [
+      "Senegal",
+      "Ghana",
+      "Uganda",
+      "Kenya"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ghana was formerly known as the Gold Coast under British colonial rule."
+  },
+  {
+    "id": "history_0186",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which entrepreneur introduced the Kodak camera in 1888?",
+    "answers": [
+      "Edwin Land",
+      "Joseph Nicéphore Niépce",
+      "Louis Daguerre",
+      "George Eastman"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Eastman's camera helped make photography accessible to amateurs."
+  },
+  {
+    "id": "history_0187",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which island was Napoleon first exiled to in 1814?",
+    "answers": [
+      "Elba",
+      "Sicily",
+      "Corsica",
+      "Malta"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Napoleon returned from Elba and briefly regained power in France."
+  },
+  {
+    "id": "history_0188",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient Greek historian is often called the Father of History?",
+    "answers": [
+      "Xenophon",
+      "Herodotus",
+      "Plutarch",
+      "Thucydides"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Herodotus collected stories and accounts of the Greco-Persian Wars."
+  },
+  {
+    "id": "history_0189",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Mexican artist was known for self-portraits and her distinctive personal style?",
+    "answers": [
+      "Diego Rivera",
+      "José Clemente Orozco",
+      "Frida Kahlo",
+      "David Alfaro Siqueiros"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Frida Kahlo spent much of her life at the Blue House in Coyoacán."
+  },
+  {
+    "id": "history_0190",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which scientist discovered penicillin in 1928?",
+    "answers": [
+      "Robert Koch",
+      "Alexander Fleming",
+      "Joseph Lister",
+      "Louis Pasteur"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Penicillin was later developed into a widely usable medicine by other researchers."
+  },
+  {
+    "id": "history_0191",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country was the setting of the Carnation Revolution in 1974?",
+    "answers": [
+      "Spain",
+      "Greece",
+      "Portugal",
+      "Italy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The revolution's name recalls flowers placed in soldiers' rifle barrels."
+  },
+  {
+    "id": "history_0192",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Soviet leader introduced glasnost and perestroika?",
+    "answers": [
+      "Leonid Brezhnev",
+      "Yuri Andropov",
+      "Mikhail Gorbachev",
+      "Nikita Khrushchev"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Glasnost encouraged greater openness while perestroika sought economic and political restructuring."
+  },
+  {
+    "id": "history_0193",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Japanese city served as imperial capital for more than a thousand years before the Meiji era?",
+    "answers": [
+      "Hiroshima",
+      "Nagasaki",
+      "Kyoto",
+      "Osaka"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Kyoto's historic temples and gardens reflect its long courtly tradition."
+  },
+  {
+    "id": "history_0194",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Chinese dynasty, ruling from 1368 to 1644, became famous for its blue-and-white porcelain?",
+    "answers": [
+      "Qin",
+      "Han",
+      "Ming",
+      "Sui"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ming porcelain became prized by collectors around the world."
+  },
+  {
+    "id": "history_0195",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which material did ancient Egyptians commonly use to make writing sheets?",
+    "answers": [
+      "Silk",
+      "Slate",
+      "Bamboo",
+      "Papyrus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Papyrus sheets were made from strips of a plant's inner stem."
+  },
+  {
+    "id": "history_0196",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which French queen was born into the Austrian Habsburg family?",
+    "answers": [
+      "Anne of Brittany",
+      "Catherine de Medici",
+      "Marie Antoinette",
+      "Josephine"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Marie Antoinette was the daughter of Empress Maria Theresa."
+  },
+  {
+    "id": "history_0197",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which building technique helped Gothic cathedrals support tall walls with large windows?",
+    "answers": [
+      "Flying buttresses",
+      "Thatched roofs",
+      "Adobe bricks",
+      "Timber palisades"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Flying buttresses transfer outward forces from high walls to external supports."
+  },
+  {
+    "id": "history_0198",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which conflict between English royal houses ended with the rise of the Tudors?",
+    "answers": [
+      "Wars of the Roses",
+      "War of the Spanish Succession",
+      "English Civil War",
+      "Hundred Years' War"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The competing houses were Lancaster and York."
+  },
+  {
+    "id": "history_0199",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader was the first prime minister of independent India?",
+    "answers": [
+      "Vallabhbhai Patel",
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Rajendra Prasad"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nehru served as prime minister from 1947 until 1964."
+  },
+  {
+    "id": "history_0200",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country was the first to use postage stamps for a nationwide postal system in 1840?",
+    "answers": [
+      "United States",
+      "Germany",
+      "France",
+      "United Kingdom"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Penny Black featured a portrait of Queen Victoria."
+  },
+  {
+    "id": "history_0201",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which explorer's ship Endurance became trapped in Antarctic ice?",
+    "answers": [
+      "Roald Amundsen",
+      "Fridtjof Nansen",
+      "Ernest Shackleton",
+      "Robert Falcon Scott"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "All members of Shackleton's Endurance crew survived the expedition."
+  },
+  {
+    "id": "history_0202",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country fought Britain in the Opium Wars?",
+    "answers": [
+      "Thailand",
+      "China",
+      "India",
+      "Japan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The First Opium War resulted in the Treaty of Nanjing."
+  },
+  {
+    "id": "history_0203",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which English ruler was executed in 1649 after the civil wars?",
+    "answers": [
+      "Henry VI",
+      "Charles I",
+      "Edward II",
+      "James II"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "England became a republic for a period after the execution."
+  },
+  {
+    "id": "history_0204",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which nineteenth-century device used a needle to trace messages on paper tape?",
+    "answers": [
+      "Magic lantern",
+      "Sextant",
+      "Early telegraph register",
+      "Gramophone"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Some early telegraph receivers marked dots and dashes on moving paper tape."
+  },
+  {
+    "id": "history_0205",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which empire was conquered by Hernán Cortés and his Indigenous allies?",
+    "answers": [
+      "Mali Empire",
+      "Songhai Empire",
+      "Aztec Empire",
+      "Inca Empire"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Cortés's forces relied heavily on alliances with enemies of the Aztec capital."
+  },
+  {
+    "id": "history_0206",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which material was used for the first successful transatlantic telegraph cable's electrical insulation?",
+    "answers": [
+      "Gutta-percha",
+      "Cotton",
+      "Glass",
+      "Aluminium"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gutta-percha is a natural material obtained from tropical trees."
+  },
+  {
+    "id": "history_0207",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ruler founded the city of Alexandria in Egypt?",
+    "answers": [
+      "Ptolemy I",
+      "Julius Caesar",
+      "Alexander the Great",
+      "Ramesses II"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Alexandria became a major centre of scholarship in the Hellenistic world."
+  },
+  {
+    "id": "history_0208",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader founded the Republic of Turkey in 1923?",
+    "answers": [
+      "Enver Pasha",
+      "Mustafa Kemal Atatürk",
+      "İsmet İnönü",
+      "Mehmed VI"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Atatürk introduced sweeping legal and educational reforms."
+  },
+  {
+    "id": "history_0209",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient Indian emperor promoted Buddhism after the Kalinga War?",
+    "answers": [
+      "Ashoka",
+      "Kanishka",
+      "Harsha",
+      "Chandragupta II"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ashoka's inscriptions were carved on rocks and pillars across his empire."
+  },
+  {
+    "id": "history_0210",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Mughal ruler was known for his experiments in religious dialogue?",
+    "answers": [
+      "Aurangzeb",
+      "Babur",
+      "Akbar",
+      "Shah Jahan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Akbar invited scholars of different faiths to discussions at his court."
+  },
+  {
+    "id": "history_0211",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Scottish monarch inherited the English throne from Elizabeth I in 1603?",
+    "answers": [
+      "Charles II",
+      "David II",
+      "Robert the Bruce",
+      "James VI"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The two kingdoms shared a monarch long before their parliamentary union."
+  },
+  {
+    "id": "history_0212",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Norse explorer is traditionally associated with establishing settlements in Greenland?",
+    "answers": [
+      "Sweyn Forkbeard",
+      "Harald Hardrada",
+      "Ragnar Lodbrok",
+      "Erik the Red"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Erik the Red named Greenland to encourage settlement according to medieval sagas."
+  },
+  {
+    "id": "history_0213",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country became independent in 1960 under Patrice Lumumba as prime minister?",
+    "answers": [
+      "Ghana",
+      "Kenya",
+      "Nigeria",
+      "Democratic Republic of the Congo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lumumba was a major advocate of Congolese independence from Belgium."
+  },
+  {
+    "id": "history_0214",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which city was supplied by an airlift during a Soviet blockade in 1948–49?",
+    "answers": [
+      "Vienna",
+      "Berlin",
+      "Budapest",
+      "Prague"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The airlift supplied West Berlin with food, fuel and other necessities."
+  },
+  {
+    "id": "history_0215",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Japanese city was formerly known as Edo?",
+    "answers": [
+      "Nara",
+      "Kyoto",
+      "Osaka",
+      "Tokyo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Edo became Tokyo when the imperial capital moved there in the Meiji era."
+  },
+  {
+    "id": "history_0216",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient monument was built as a tomb for Pharaoh Khufu?",
+    "answers": [
+      "Great Sphinx",
+      "Great Pyramid of Giza",
+      "Step Pyramid of Djoser",
+      "Temple of Karnak"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Khufu's pyramid was originally covered in smooth limestone casing stones."
+  },
+  {
+    "id": "history_0217",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which US president visited China in 1972 as part of a diplomatic opening?",
+    "answers": [
+      "Jimmy Carter",
+      "Gerald Ford",
+      "Richard Nixon",
+      "Lyndon Johnson"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The visit led to the Shanghai Communiqué."
+  },
+  {
+    "id": "history_0218",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which historical invention allowed divers to remain underwater inside a chamber containing trapped air?",
+    "answers": [
+      "Hot-air balloon",
+      "Diving bell",
+      "Periscope",
+      "Telescope"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Diving bells trap a pocket of air beneath the surface of the water."
+  },
+  {
+    "id": "history_0219",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which royal family ruled Austria for centuries before 1918?",
+    "answers": [
+      "Habsburgs",
+      "Tudors",
+      "Bourbons",
+      "Romanovs"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Habsburgs built a vast network of dynastic alliances."
+  },
+  {
+    "id": "history_0220",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which island was Napoleon sent to after his final defeat?",
+    "answers": [
+      "Saint Helena",
+      "Cyprus",
+      "Elba",
+      "Madeira"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Napoleon spent his final years in exile on the remote South Atlantic island."
+  },
+  {
+    "id": "history_0221",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader proclaimed the People's Republic of China in 1949?",
+    "answers": [
+      "Sun Yat-sen",
+      "Zhou Enlai",
+      "Deng Xiaoping",
+      "Mao Zedong"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The proclamation took place in Beijing's Tiananmen Square."
+  },
+  {
+    "id": "history_0222",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader became the first governor-general of Pakistan?",
+    "answers": [
+      "Ayub Khan",
+      "Muhammad Ali Jinnah",
+      "Liaquat Ali Khan",
+      "Zulfikar Ali Bhutto"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jinnah trained as a barrister in London."
+  },
+  {
+    "id": "history_0223",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which engineer is associated with improvements to the steam engine in the eighteenth century?",
+    "answers": [
+      "James Watt",
+      "Isambard Kingdom Brunel",
+      "George Stephenson",
+      "Michael Faraday"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Watt's separate condenser reduced the fuel consumption of steam engines."
+  },
+  {
+    "id": "history_0224",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which medieval African kingdom built a monumental stone city near present-day Masvingo?",
+    "answers": [
+      "Kingdom of Zimbabwe",
+      "Kingdom of Benin",
+      "Kingdom of Kush",
+      "Kingdom of Aksum"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Great Zimbabwe's stone walls were constructed without mortar."
+  },
+  {
+    "id": "history_0225",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Ethiopian city is famous for medieval churches carved out of rock?",
+    "answers": [
+      "Aksum",
+      "Gondar",
+      "Lalibela",
+      "Harar"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lalibela's churches were carved directly into volcanic rock."
+  },
+  {
+    "id": "history_0226",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Mexican celebration combines Indigenous traditions and Catholic observances commemorating the dead?",
+    "answers": [
+      "Cinco de Mayo",
+      "Las Posadas",
+      "Guelaguetza",
+      "Day of the Dead"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Families often prepare decorated altars with offerings to remember deceased relatives."
+  },
+  {
+    "id": "history_0227",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which statesman is associated with the unification of Germany in 1871?",
+    "answers": [
+      "Friedrich Ebert",
+      "Otto von Bismarck",
+      "Klemens von Metternich",
+      "Gustav Stresemann"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bismarck became the first chancellor of the German Empire."
+  },
+  {
+    "id": "history_0228",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which naval commander is commemorated by the column in Trafalgar Square?",
+    "answers": [
+      "James Cook",
+      "Francis Drake",
+      "Walter Raleigh",
+      "Horatio Nelson"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Nelson died during the Battle of Trafalgar in 1805."
+  },
+  {
+    "id": "history_0229",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which civilisation is associated with giant stone heads in ancient Mexico?",
+    "answers": [
+      "Moche",
+      "Olmecs",
+      "Inca",
+      "Nazca"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Olmec colossal heads were carved from large basalt boulders."
+  },
+  {
+    "id": "history_0230",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which West African kingdom is renowned for bronze plaques made by court artisans?",
+    "answers": [
+      "Kingdom of Kush",
+      "Kingdom of Benin",
+      "Kingdom of Aksum",
+      "Kingdom of Kongo"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The historic Benin Kingdom was centred in what is now southern Nigeria."
+  },
+  {
+    "id": "history_0231",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which medieval Danish king inspired the name of a modern wireless communication technology?",
+    "answers": [
+      "Harald Bluetooth",
+      "Harald Hardrada",
+      "Canute the Great",
+      "Erik the Red"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Bluetooth logo combines runic letters corresponding to the initials of Harald Bluetooth."
+  },
+  {
+    "id": "history_0232",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "Which type of footwear did Dutch people traditionally carve from wood?",
+    "answers": [
+      "Sandals",
+      "Clogs",
+      "Moccasins",
+      "Espadrilles"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Wooden clogs were practical footwear for many workers in wet conditions."
+  },
+  {
+    "id": "history_0233",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader became the first president of independent Kenya?",
+    "answers": [
+      "Jomo Kenyatta",
+      "Kenneth Kaunda",
+      "Julius Nyerere",
+      "Kwame Nkrumah"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kenyatta became president when Kenya became a republic in 1964."
+  },
+  {
+    "id": "history_0234",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which African ruler famously travelled to Mecca with enormous quantities of gold?",
+    "answers": [
+      "Shaka Zulu",
+      "Mansa Musa",
+      "Haile Selassie",
+      "Menelik II"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mansa Musa ruled the Mali Empire during the fourteenth century."
+  },
+  {
+    "id": "history_0235",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which inventor patented the telephone in the United States in 1876?",
+    "answers": [
+      "Nikola Tesla",
+      "Samuel Morse",
+      "Alexander Graham Bell",
+      "Thomas Edison"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bell also worked on education for deaf people."
+  },
+  {
+    "id": "history_0236",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which scientist pioneered antiseptic surgery using carbolic acid?",
+    "answers": [
+      "Edward Jenner",
+      "Robert Koch",
+      "William Harvey",
+      "Joseph Lister"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lister's work helped reduce surgical infections."
+  },
+  {
+    "id": "history_0237",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which civilisation created the famous desert geoglyphs in southern Peru?",
+    "answers": [
+      "Maya",
+      "Aztecs",
+      "Nazca",
+      "Toltecs"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Many Nazca Lines were formed by removing dark surface stones."
+  },
+  {
+    "id": "history_0238",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Egyptian ruler is associated with the religious worship of the Aten?",
+    "answers": [
+      "Khufu",
+      "Akhenaten",
+      "Tutankhamun",
+      "Seti I"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Akhenaten founded a new royal capital at Amarna."
+  },
+  {
+    "id": "history_0239",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which canal opened in 1869 and linked the Mediterranean and Red seas?",
+    "answers": [
+      "Panama Canal",
+      "Kiel Canal",
+      "Corinth Canal",
+      "Suez Canal"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The canal shortened sea routes between Europe and Asia."
+  },
+  {
+    "id": "history_0240",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which family ruled England from 1485 to 1603?",
+    "answers": [
+      "Hanoverians",
+      "Stuarts",
+      "Tudors",
+      "Plantagenets"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Tudor dynasty ended when Elizabeth I died without an heir."
+  },
+  {
+    "id": "history_0241",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Roman emperor was a philosopher and wrote Meditations?",
+    "answers": [
+      "Marcus Aurelius",
+      "Tiberius",
+      "Vespasian",
+      "Caligula"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Marcus Aurelius wrote his philosophical reflections known as Meditations in Greek rather than Latin."
+  },
+  {
+    "id": "history_0242",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Spanish conquistador is associated with the conquest of the Inca Empire?",
+    "answers": [
+      "Juan Ponce de León",
+      "Hernán Cortés",
+      "Hernando de Soto",
+      "Francisco Pizarro"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The conquest took place amid an Inca civil war."
+  },
+  {
+    "id": "history_0243",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient civilisation built the city of Chichén Itzá?",
+    "answers": [
+      "Maya",
+      "Aztecs",
+      "Olmecs",
+      "Inca"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Chichén Itzá contains a large stepped pyramid known as El Castillo."
+  },
+  {
+    "id": "history_0244",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which English king was known for resisting Viking invasions in the ninth century?",
+    "answers": [
+      "Richard III",
+      "Henry II",
+      "Edward I",
+      "Alfred the Great"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Alfred supported education and translation of Latin works into English."
+  },
+  {
+    "id": "history_0245",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader held the title Lord Protector of England in the 1650s?",
+    "answers": [
+      "Robert Walpole",
+      "William Pitt",
+      "Thomas More",
+      "Oliver Cromwell"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Protectorate was followed by the restoration of the monarchy in 1660."
+  },
+  {
+    "id": "history_0246",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Russian ruler was the first to be crowned tsar of all Russia?",
+    "answers": [
+      "Ivan IV",
+      "Michael I",
+      "Boris Godunov",
+      "Peter I"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ivan IV expanded the Russian state eastward."
+  },
+  {
+    "id": "history_0247",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Mongol ruler founded China's Yuan dynasty?",
+    "answers": [
+      "Kublai Khan",
+      "Timur",
+      "Ögedei Khan",
+      "Batu Khan"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kublai Khan established his principal capital at present-day Beijing."
+  },
+  {
+    "id": "history_0248",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which inventor is associated with the spinning jenny?",
+    "answers": [
+      "Richard Trevithick",
+      "Edmund Cartwright",
+      "James Hargreaves",
+      "James Watt"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The spinning jenny enabled one worker to spin multiple threads at once."
+  },
+  {
+    "id": "history_0249",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which explorer reached the South Pole shortly after Roald Amundsen?",
+    "answers": [
+      "James Cook",
+      "Ernest Shackleton",
+      "Robert Peary",
+      "Robert Falcon Scott"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Scott's expedition conducted scientific research during its Antarctic journey."
+  },
+  {
+    "id": "history_0250",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which country was the setting of the 1868 Boshin War?",
+    "answers": [
+      "Vietnam",
+      "Japan",
+      "Korea",
+      "China"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The conflict helped end the Tokugawa shogunate."
+  },
+  {
+    "id": "history_0251",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which leader became the first president of independent Indonesia?",
+    "answers": [
+      "Sukarno",
+      "Lee Kuan Yew",
+      "Ho Chi Minh",
+      "Suharto"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sukarno and Mohammad Hatta proclaimed Indonesian independence in 1945."
+  },
+  {
+    "id": "history_0252",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which treaty established the European Union in 1993?",
+    "answers": [
+      "Treaty of Utrecht",
+      "Treaty of Lisbon",
+      "Maastricht Treaty",
+      "Treaty of Versailles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The treaty laid the groundwork for the introduction of the euro."
+  },
+  {
+    "id": "history_0253",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Roman emperor began construction of the Colosseum?",
+    "answers": [
+      "Vespasian",
+      "Nero",
+      "Titus",
+      "Domitian"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The amphitheatre was built on land previously occupied by Nero's palace complex."
+  },
+  {
+    "id": "history_0254",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which short-lived republic united much of northern South America after independence from Spain?",
+    "answers": [
+      "United Provinces of Central America",
+      "Gran Colombia",
+      "Republic of Texas",
+      "Peru-Bolivian Confederation"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gran Colombia included territories now belonging to Colombia, Venezuela, Ecuador and Panama."
+  },
+  {
+    "id": "history_0255",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which Chinese admiral led major maritime expeditions in the early fifteenth century?",
+    "answers": [
+      "Kublai Khan",
+      "Zheng He",
+      "Sun Yat-sen",
+      "Zhu Yuanzhang"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Zheng He's fleets visited ports around the Indian Ocean."
+  },
+  {
+    "id": "history_0256",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which university had teaching in some form by 1096, centuries before the Aztec Empire arose?",
+    "answers": [
+      "University of Edinburgh",
+      "Harvard University",
+      "University of Oxford",
+      "University of Helsinki"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Oxford University has no precisely established founding date, but records of teaching reach back to 1096."
+  },
+  {
+    "id": "history_0257",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient ruler's library at Nineveh preserved the Epic of Gilgamesh?",
+    "answers": [
+      "Ashurbanipal",
+      "Nebuchadnezzar II",
+      "Tiglath-Pileser III",
+      "Sargon of Akkad"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Thousands of clay tablets were recovered from Ashurbanipal's library."
+  },
+  {
+    "id": "history_0258",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which mathematician published notes describing an algorithm for Babbage's Analytical Engine?",
+    "answers": [
+      "Ada Lovelace",
+      "Mary Somerville",
+      "Grace Hopper",
+      "Emmy Noether"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lovelace recognised that a computing machine might manipulate symbols beyond numbers."
+  },
+  {
+    "id": "history_0259",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which explorer rounded the southern tip of Africa in 1488?",
+    "answers": [
+      "Bartolomeu Dias",
+      "Henry Hudson",
+      "Vasco da Gama",
+      "Pedro Álvares Cabral"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Dias's voyage demonstrated that the Atlantic and Indian oceans were connected by a sea route."
+  },
+  {
+    "id": "history_0260",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "What did Japan abolish in the 1870s that had previously been paid to many samurai?",
+    "answers": [
+      "Income tax",
+      "Hereditary stipends",
+      "Import duties",
+      "School fees"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Meiji government converted hereditary samurai stipends into government bonds in 1876."
+  },
+  {
+    "id": "history_0261",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Byzantine empress was the wife and political partner of Justinian I?",
+    "answers": [
+      "Anna Komnene",
+      "Eudokia",
+      "Theodora",
+      "Irene"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Theodora played an important role in imperial politics and social legislation."
+  },
+  {
+    "id": "history_0262",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Korean dynasty ruled from 1392 until the early twentieth century?",
+    "answers": [
+      "Joseon",
+      "Baekje",
+      "Silla",
+      "Goryeo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Korean alphabet Hangul was created during the Joseon period."
+  },
+  {
+    "id": "history_0263",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient Greek mathematician wrote Elements?",
+    "answers": [
+      "Euclid",
+      "Eratosthenes",
+      "Pythagoras",
+      "Archimedes"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Elements became a foundational text in the teaching of geometry for centuries."
+  },
+  {
+    "id": "history_0264",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which spacecraft made the first successful soft landing on Venus and transmitted data from its surface?",
+    "answers": [
+      "Viking 1",
+      "Venera 7",
+      "Mariner 2",
+      "Pioneer 10"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Venera 7 survived the extreme conditions on Venus long enough to transmit data."
+  },
+  {
+    "id": "history_0265",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient civilisation used a writing system called Linear B?",
+    "answers": [
+      "Ancient Egyptians",
+      "Sumerians",
+      "Mycenaean Greeks",
+      "Incas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Linear B tablets preserve an early form of the Greek language."
+  },
+  {
+    "id": "history_0266",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient Greek city defeated Athens at the end of the Peloponnesian War?",
+    "answers": [
+      "Argos",
+      "Sparta",
+      "Thebes",
+      "Corinth"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The war ended in 404 BC after decades of rivalry."
+  },
+  {
+    "id": "history_0267",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ruler founded the Mughal Empire after victory at Panipat in 1526?",
+    "answers": [
+      "Akbar",
+      "Babur",
+      "Aurangzeb",
+      "Humayun"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Babur wrote an autobiography in Chagatai Turkic."
+  },
+  {
+    "id": "history_0268",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which empire's capital was captured in 1204 during the Fourth Crusade?",
+    "answers": [
+      "Ottoman Empire",
+      "Mamluk Sultanate",
+      "Byzantine Empire",
+      "Holy Roman Empire"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The crusaders established the Latin Empire in Constantinople."
+  },
+  {
+    "id": "history_0269",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Egyptian pharaoh succeeded Hatshepsut as sole ruler and led numerous campaigns in the eastern Mediterranean?",
+    "answers": [
+      "Tutankhamun",
+      "Ramesses II",
+      "Khufu",
+      "Thutmose III"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Thutmose III had already been a co-ruler during Hatshepsut’s reign."
+  },
+  {
+    "id": "history_0270",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Chinese dynasty ruled during the travels traditionally attributed to Marco Polo?",
+    "answers": [
+      "Ming",
+      "Qing",
+      "Yuan",
+      "Song"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Yuan dynasty was founded by a grandson of Genghis Khan."
+  },
+  {
+    "id": "history_0271",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which medieval ruler recaptured Jerusalem from the Crusaders in 1187?",
+    "answers": [
+      "Saladin",
+      "Mehmed II",
+      "Baybars",
+      "Nur ad-Din"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Saladin founded the Ayyubid dynasty, which ruled Egypt and other territories."
+  },
+  {
+    "id": "history_0272",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient African kingdom adopted Christianity under King Ezana in the fourth century?",
+    "answers": [
+      "Songhai",
+      "Mali",
+      "Benin",
+      "Aksum"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Aksum issued coins bearing Christian symbols during Ezana's reign."
+  },
+  {
+    "id": "history_0273",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which spacecraft carried the first crew to orbit the Moon?",
+    "answers": [
+      "Gemini 12",
+      "Apollo 11",
+      "Apollo 10",
+      "Apollo 8"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Apollo 8 astronauts photographed Earth rising above the lunar horizon."
+  },
+  {
+    "id": "history_0274",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Who made the K1 marine timekeeper that James Cook tested on his second voyage?",
+    "answers": [
+      "John Harrison",
+      "Thomas Earnshaw",
+      "Larcum Kendall",
+      "George Graham"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Larcum Kendall made K1 as a copy of John Harrison’s H4 marine timekeeper."
+  },
+  {
+    "id": "history_0275",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which medieval Persian scholar wrote the influential medical encyclopaedia known as The Canon of Medicine?",
+    "answers": [
+      "Al-Biruni",
+      "Al-Khwarizmi",
+      "Avicenna",
+      "Averroes"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Canon was used in medical education in parts of Europe for centuries."
+  },
+  {
+    "id": "history_0276",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which European country recognised American independence in 1778 and signed a military alliance with the new republic?",
+    "answers": [
+      "Spain",
+      "France",
+      "Portugal",
+      "Netherlands"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The alliance followed the American victory at Saratoga."
+  },
+  {
+    "id": "history_0277",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which European explorer led the first expedition confirmed to reach the Pacific Ocean from the Americas?",
+    "answers": [
+      "Ferdinand Magellan",
+      "Vasco Núñez de Balboa",
+      "Francisco Pizarro",
+      "Hernán Cortés"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Balboa crossed the Isthmus of Panama in 1513."
+  },
+  {
+    "id": "history_0278",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient ruler established the Achaemenid Persian Empire?",
+    "answers": [
+      "Darius I",
+      "Xerxes I",
+      "Cyrus the Great",
+      "Artaxerxes I"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Cyrus conquered Babylon in 539 BC."
+  },
+  {
+    "id": "history_0279",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which nineteenth-century designer is associated with the first commercially successful safety elevator demonstration?",
+    "answers": [
+      "Isambard Kingdom Brunel",
+      "Elisha Otis",
+      "George Stephenson",
+      "Henry Bessemer"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Otis demonstrated a safety mechanism intended to stop an elevator platform from falling if its lifting rope failed."
+  },
+  {
+    "id": "history_0280",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Soviet space mission was the first to perform a soft landing on the Moon?",
+    "answers": [
+      "Luna 9",
+      "Luna 2",
+      "Venera 7",
+      "Luna 16"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Luna 9 transmitted panoramic images from the lunar surface in 1966."
+  },
+  {
+    "id": "history_0281",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Who was the first person to win Nobel Prizes in two different scientific fields?",
+    "answers": [
+      "Dorothy Hodgkin",
+      "Marie Curie",
+      "Irène Joliot-Curie",
+      "Lise Meitner"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Marie Curie won the physics prize in 1903 and the chemistry prize in 1911."
+  },
+  {
+    "id": "history_0282",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Chinese empress was the only woman to rule China under the title of emperor?",
+    "answers": [
+      "Wu Zetian",
+      "Empress Dowager Cixi",
+      "Empress Xiaozhuang",
+      "Empress Lü"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wu Zetian established her own Zhou dynasty in 690."
+  },
+  {
+    "id": "history_0283",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which inventor developed the first successful commercial instant camera?",
+    "answers": [
+      "Louis Daguerre",
+      "Oskar Barnack",
+      "George Eastman",
+      "Edwin Land"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Land's Polaroid camera produced a photograph shortly after exposure."
+  },
+  {
+    "id": "history_0284",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Byzantine emperor commissioned the construction of the present Hagia Sophia in the sixth century?",
+    "answers": [
+      "Justinian I",
+      "Basil II",
+      "Constantine I",
+      "Heraclius"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hagia Sophia's enormous dome was a landmark achievement of Byzantine architecture."
+  },
+  {
+    "id": "history_0285",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which treaty in 1494 divided newly claimed overseas territories between Spain and Portugal?",
+    "answers": [
+      "Treaty of Paris",
+      "Treaty of Zaragoza",
+      "Treaty of Madrid",
+      "Treaty of Tordesillas"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The agreement drew a north-south dividing line in the Atlantic."
+  },
+  {
+    "id": "history_0286",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient empire used knotted cords known as quipu to record information?",
+    "answers": [
+      "Roman Empire",
+      "Inca Empire",
+      "Aztec Empire",
+      "Mongol Empire"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Quipu used knots, cord colours and positions to encode information, including numerical records."
+  },
+  {
+    "id": "history_0287",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which country was the first to launch a satellite with its own rocket after the Soviet Union and United States?",
+    "answers": [
+      "Japan",
+      "United Kingdom",
+      "China",
+      "France"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "France launched the Astérix satellite using a Diamant rocket in 1965."
+  },
+  {
+    "id": "history_0288",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which scientist first successfully transmitted a wireless signal across the Atlantic in 1901 according to his reported experiment?",
+    "answers": [
+      "Heinrich Hertz",
+      "Guglielmo Marconi",
+      "Alexander Graham Bell",
+      "Nikola Tesla"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Marconi reported receiving the Morse code letter S in Newfoundland."
+  },
+  {
+    "id": "history_0289",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient Egyptian ruler commissioned the temples at Abu Simbel?",
+    "answers": [
+      "Khufu",
+      "Tutankhamun",
+      "Akhenaten",
+      "Ramesses II"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The temples were relocated in the 1960s to protect them from rising waters."
+  },
+  {
+    "id": "history_0290",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which Ottoman sultan conquered Constantinople in 1453?",
+    "answers": [
+      "Suleiman I",
+      "Selim I",
+      "Murad I",
+      "Mehmed II"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The conquest marked the end of the Byzantine Empire."
+  },
+  {
+    "id": "history_0291",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient Greek device found in a shipwreck is famous for modelling astronomical cycles?",
+    "answers": [
+      "Astrolabe of al-Sufi",
+      "Roman dodecahedron",
+      "Antikythera mechanism",
+      "Phaistos Disc"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Antikythera mechanism used interlocking bronze gears to represent celestial cycles."
+  },
+  {
+    "id": "history_0292",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which nineteenth-century invention used a rotating drum and sequential images to create an illusion of motion?",
+    "answers": [
+      "Zoetrope",
+      "Daguerreotype",
+      "Phonograph",
+      "Stereoscope"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A zoetrope lets viewers see a series of images as a moving scene through slots in a spinning drum."
+  },
+  {
+    "id": "history_0293",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which treaty ended the American Revolutionary War in 1783?",
+    "answers": [
+      "Treaty of Ghent",
+      "Treaty of Paris",
+      "Treaty of Utrecht",
+      "Treaty of Versailles"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Britain recognised the independence of the United States in the treaty."
+  },
+  {
+    "id": "history_0294",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which navigator completed the first circumnavigation of the globe after Magellan's death?",
+    "answers": [
+      "Amerigo Vespucci",
+      "Bartolomeu Dias",
+      "Francis Drake",
+      "Juan Sebastián Elcano"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Elcano returned to Spain aboard the Victoria in 1522."
+  },
+  {
+    "id": "history_0295",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which dynasty established Baghdad as its capital in the eighth century?",
+    "answers": [
+      "Ayyubid",
+      "Fatimid",
+      "Abbasid",
+      "Umayyad"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The original city was designed with a circular layout."
+  },
+  {
+    "id": "history_0296",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which polar explorer led the Fram expedition that deliberately drifted with Arctic ice?",
+    "answers": [
+      "Fridtjof Nansen",
+      "Roald Amundsen",
+      "Ernest Shackleton",
+      "Robert Peary"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Fram was designed to withstand pressure from surrounding sea ice."
+  },
+  {
+    "id": "history_0297",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which engineer designed the Difference Engine and Analytical Engine?",
+    "answers": [
+      "Herman Hollerith",
+      "Charles Babbage",
+      "Alan Turing",
+      "John von Neumann"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Babbage's proposed Analytical Engine incorporated ideas resembling modern programmable computers."
+  },
+  {
+    "id": "history_0298",
+    "category": "history",
+    "difficulty": "medium",
+    "question": "Which ancient Roman building in Rome has a vast concrete dome with a circular opening at its centre?",
+    "answers": [
+      "Colosseum",
+      "Circus Maximus",
+      "Pantheon",
+      "Arch of Titus"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Pantheon's central opening admits daylight and is known as an oculus."
+  },
+  {
+    "id": "history_0299",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which ancient scholar estimated Earth's circumference using shadows in two Egyptian cities?",
+    "answers": [
+      "Eratosthenes",
+      "Euclid",
+      "Hipparchus",
+      "Ptolemy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Eratosthenes used geometry and an estimate of the distance between the cities."
+  },
+  {
+    "id": "history_0300",
+    "category": "history",
+    "difficulty": "hard",
+    "question": "Which historical leader was the first president of the Republic of Vietnam in 1955?",
+    "answers": [
+      "Nguyen Van Thieu",
+      "Ho Chi Minh",
+      "Bao Dai",
+      "Ngo Dinh Diem"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Diem had previously served as prime minister of the State of Vietnam."
+  }
+]

@@ -1,0 +1,5602 @@
+[
+  {
+    "id": "sports_0001",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport has a goalkeeper and is played in a pool?",
+    "answers": [
+      "Diving",
+      "Swimming",
+      "Surfing",
+      "Water polo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Teams pass and shoot a ball while treading water, making the game especially demanding."
+  },
+  {
+    "id": "sports_0002",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which city hosted the 2012 Summer Olympics?",
+    "answers": [
+      "Paris",
+      "Rome",
+      "Madrid",
+      "London"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "London became the first city to host the modern Summer Olympics three times, after 1908 and 1948."
+  },
+  {
+    "id": "sports_0003",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport made Michael Jordan famous?",
+    "answers": [
+      "Tennis",
+      "Baseball",
+      "Golf",
+      "Basketball"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jordan won six NBA championships with the Chicago Bulls during the 1990s."
+  },
+  {
+    "id": "sports_0004",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the name of a race where athletes swim, cycle and run?",
+    "answers": [
+      "Marathon",
+      "Biathlon",
+      "Triathlon",
+      "Pentathlon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A standard triathlon starts with swimming, followed by cycling and running."
+  },
+  {
+    "id": "sports_0006",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which athlete is famous for the celebration called the Lightning Bolt pose?",
+    "answers": [
+      "Mo Farah",
+      "Carl Lewis",
+      "Usain Bolt",
+      "Michael Phelps"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bolt's celebration involves pointing one arm diagonally upward, like a lightning bolt."
+  },
+  {
+    "id": "sports_0007",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which tennis tournament is famous for its grass courts?",
+    "answers": [
+      "US Open",
+      "Wimbledon",
+      "Australian Open",
+      "French Open"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Wimbledon is the only one of the four Grand Slam tournaments played on grass."
+  },
+  {
+    "id": "sports_0008",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which NBA player was nicknamed Shaq?",
+    "answers": [
+      "Shaquille O'Neal",
+      "Scottie Pippen",
+      "Magic Johnson",
+      "Charles Barkley"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "O'Neal won four NBA championships and was famous for his powerful play near the basket."
+  },
+  {
+    "id": "sports_0009",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is the Ballon d'Or award most closely linked to?",
+    "answers": [
+      "Basketball",
+      "Cycling",
+      "Tennis",
+      "Football"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The award was first presented in 1956 and recognizes outstanding football players."
+  },
+  {
+    "id": "sports_0010",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport features the famous race called the Kentucky Derby?",
+    "answers": [
+      "Cycling",
+      "Motor racing",
+      "Running",
+      "Horse racing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Kentucky Derby is held at Churchill Downs in Louisville and is part of the US Triple Crown."
+  },
+  {
+    "id": "sports_0011",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the nickname of New Zealand's men's rugby union team?",
+    "answers": [
+      "Springboks",
+      "Wallabies",
+      "Red Dragons",
+      "All Blacks"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The team is also famous for performing a haka before matches."
+  },
+  {
+    "id": "sports_0012",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country is the football club Juventus from?",
+    "answers": [
+      "Italy",
+      "Spain",
+      "Germany",
+      "France"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Juventus is based in Turin and is known for its black-and-white striped shirts."
+  },
+  {
+    "id": "sports_0013",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What flag signals the finish of a Formula 1 race?",
+    "answers": [
+      "Red flag",
+      "Chequered flag",
+      "Blue flag",
+      "Yellow flag"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The black-and-white pattern marks the end of the race or session."
+  },
+  {
+    "id": "sports_0014",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport would you perform a slam dunk?",
+    "answers": [
+      "Handball",
+      "Basketball",
+      "Volleyball",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A dunk involves putting the ball directly through the hoop from above."
+  },
+  {
+    "id": "sports_0015",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is played on a diamond-shaped field?",
+    "answers": [
+      "Baseball",
+      "Rugby",
+      "Cricket",
+      "Hockey"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The four bases form a square, commonly called a diamond."
+  },
+  {
+    "id": "sports_0016",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a shuttlecock instead of a ball?",
+    "answers": [
+      "Badminton",
+      "Squash",
+      "Table tennis",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A shuttlecock slows rapidly in the air because of its wide feathered or synthetic skirt."
+  },
+  {
+    "id": "sports_0017",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many quarters are in a standard NBA game?",
+    "answers": [
+      "2",
+      "5",
+      "3",
+      "4"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Each NBA quarter lasts 12 minutes, giving a total of 48 minutes of regulation play."
+  },
+  {
+    "id": "sports_0018",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which combat sport made Conor McGregor famous in the UFC?",
+    "answers": [
+      "Fencing",
+      "Judo",
+      "Taekwondo",
+      "Mixed martial arts"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "McGregor became the first UFC fighter to hold titles in two weight divisions at the same time."
+  },
+  {
+    "id": "sports_0020",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the name of the object passed in a relay race?",
+    "answers": [
+      "Puck",
+      "Baton",
+      "Glove",
+      "Racket"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Relay teams must pass the baton within designated exchange zones."
+  },
+  {
+    "id": "sports_0021",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport do athletes sweep the ice in front of a moving stone?",
+    "answers": [
+      "Curling",
+      "Speed skating",
+      "Figure skating",
+      "Ice hockey"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sweeping changes the friction between the stone and ice, helping control its movement."
+  },
+  {
+    "id": "sports_0022",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which city is home to the football club PSG?",
+    "answers": [
+      "Marseille",
+      "Paris",
+      "Nice",
+      "Lyon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "PSG stands for Paris Saint-Germain, and the club plays at the Parc des Princes."
+  },
+  {
+    "id": "sports_0023",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport is associated with the Ryder Cup?",
+    "answers": [
+      "Cricket",
+      "Tennis",
+      "Golf",
+      "Rugby"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Ryder Cup pits teams from Europe and the United States against each other."
+  },
+  {
+    "id": "sports_0025",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which NBA team is named after a dinosaur?",
+    "answers": [
+      "Atlanta Hawks",
+      "Chicago Bulls",
+      "Memphis Grizzlies",
+      "Toronto Raptors"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The team's name was chosen in the 1990s when dinosaurs were popular in entertainment."
+  },
+  {
+    "id": "sports_0026",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did football star Pelé play for?",
+    "answers": [
+      "Brazil",
+      "Spain",
+      "Portugal",
+      "Argentina"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Pelé helped Brazil win three men's World Cups, in 1958, 1962 and 1970."
+  },
+  {
+    "id": "sports_0027",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country hosted the 2022 men's FIFA World Cup?",
+    "answers": [
+      "Qatar",
+      "United Arab Emirates",
+      "Egypt",
+      "Saudi Arabia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The tournament took place in November and December rather than the usual northern summer."
+  },
+  {
+    "id": "sports_0028",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport made Tiger Woods famous?",
+    "answers": [
+      "Tennis",
+      "Baseball",
+      "Boxing",
+      "Golf"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Woods won his first Masters in 1997 at the age of 21."
+  },
+  {
+    "id": "sports_0029",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many points is a free throw worth in basketball?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A free throw is taken from a fixed line without a defender contesting the shot."
+  },
+  {
+    "id": "sports_0030",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a boxer usually wear to protect their teeth?",
+    "answers": [
+      "Mouthguard",
+      "Face mask",
+      "Neck brace",
+      "Helmet"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A mouthguard helps protect teeth and soft tissue inside the mouth during contact."
+  },
+  {
+    "id": "sports_0031",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many points is a touchdown worth before any extra points?",
+    "answers": [
+      "7",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Teams can attempt an extra point or a two-point conversion after a touchdown."
+  },
+  {
+    "id": "sports_0032",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a person who rides a racehorse called?",
+    "answers": [
+      "Jockey",
+      "Pitcher",
+      "Caddie",
+      "Umpire"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Jockeys race in a crouched position to help reduce air resistance and follow the horse's movement."
+  },
+  {
+    "id": "sports_0033",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is played in the Super Bowl?",
+    "answers": [
+      "Baseball",
+      "American football",
+      "Ice hockey",
+      "Basketball"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Super Bowl decides the NFL champion at the end of the playoffs."
+  },
+  {
+    "id": "sports_0034",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a foil, an épée or a sabre?",
+    "answers": [
+      "Fencing",
+      "Gymnastics",
+      "Archery",
+      "Wrestling"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The three weapons have different rules for valid targets and scoring touches."
+  },
+  {
+    "id": "sports_0035",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country hosts the Roland-Garros tennis tournament?",
+    "answers": [
+      "France",
+      "Switzerland",
+      "Spain",
+      "Italy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The tournament is held in Paris and is the clay-court Grand Slam."
+  },
+  {
+    "id": "sports_0036",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which boxer was nicknamed The Greatest?",
+    "answers": [
+      "Lennox Lewis",
+      "George Foreman",
+      "Mike Tyson",
+      "Muhammad Ali"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Ali won Olympic boxing gold in 1960 before becoming a professional heavyweight champion."
+  },
+  {
+    "id": "sports_0037",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country is Formula 1 driver Lewis Hamilton from?",
+    "answers": [
+      "USA",
+      "Canada",
+      "Australia",
+      "United Kingdom"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hamilton was born in Stevenage, England, and won his first F1 title in 2008."
+  },
+  {
+    "id": "sports_0038",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport made Michael Phelps famous?",
+    "answers": [
+      "Cycling",
+      "Swimming",
+      "Running",
+      "Rowing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Phelps won 23 Olympic gold medals across several swimming events."
+  },
+  {
+    "id": "sports_0039",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport made Simone Biles famous?",
+    "answers": [
+      "Tennis",
+      "Gymnastics",
+      "Swimming",
+      "Figure skating"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Biles is known for her difficult tumbling and vaulting skills, several of which bear her name."
+  },
+  {
+    "id": "sports_0040",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is the Tour de France part of?",
+    "answers": [
+      "Road cycling",
+      "Motor racing",
+      "Skiing",
+      "Running"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The race is divided into stages, and the overall winner is determined by total time."
+  },
+  {
+    "id": "sports_0041",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which English football club is nicknamed the Gunners?",
+    "answers": [
+      "Tottenham",
+      "Chelsea",
+      "Everton",
+      "Arsenal"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The nickname reflects the club's origins among workers at a munitions factory."
+  },
+  {
+    "id": "sports_0042",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did ice hockey legend Wayne Gretzky represent?",
+    "answers": [
+      "Finland",
+      "USA",
+      "Canada",
+      "Sweden"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Gretzky was born in Ontario and became known as The Great One."
+  },
+  {
+    "id": "sports_0044",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a pommel horse?",
+    "answers": [
+      "Equestrian",
+      "Gymnastics",
+      "Athletics",
+      "Wrestling"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gymnasts swing their legs around the apparatus while supporting their weight with their arms."
+  },
+  {
+    "id": "sports_0047",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a balance beam?",
+    "answers": [
+      "Figure skating",
+      "Wrestling",
+      "Gymnastics",
+      "Diving"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The competition beam is only 10 centimeters wide."
+  },
+  {
+    "id": "sports_0048",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a yellow card usually mean in soccer?",
+    "answers": [
+      "A substitution",
+      "The match is over",
+      "A goal",
+      "A warning"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A second yellow card in the same match normally leads to a red card and dismissal."
+  },
+  {
+    "id": "sports_0049",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which city hosted the 2024 Summer Olympics?",
+    "answers": [
+      "Berlin",
+      "Paris",
+      "Rome",
+      "London"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Paris also hosted the Summer Olympics in 1900 and 1924."
+  },
+  {
+    "id": "sports_0050",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a hat-trick in soccer?",
+    "answers": [
+      "Three goals by one player",
+      "Three substitutions",
+      "Three draws",
+      "Three yellow cards"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A hat-trick does not have to consist of three consecutive goals."
+  },
+  {
+    "id": "sports_0051",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which animal appears on the Ferrari logo?",
+    "answers": [
+      "Eagle",
+      "Lion",
+      "Horse",
+      "Bull"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The black prancing horse appears against a yellow background in Ferrari's badge."
+  },
+  {
+    "id": "sports_0052",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses the terms birdie and eagle?",
+    "answers": [
+      "Cricket",
+      "Baseball",
+      "Golf",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A birdie is one stroke under par, while an eagle is two strokes under par."
+  },
+  {
+    "id": "sports_0054",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves racing down an icy track headfirst on a small sled?",
+    "answers": [
+      "Bobsleigh",
+      "Curling",
+      "Luge",
+      "Skeleton"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Unlike luge, skeleton is raced face down and headfirst."
+  },
+  {
+    "id": "sports_0055",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country is the martial art of taekwondo originally from?",
+    "answers": [
+      "Japan",
+      "Vietnam",
+      "South Korea",
+      "China"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Taekwondo is especially known for its fast, high kicking techniques."
+  },
+  {
+    "id": "sports_0056",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did tennis player Serena Williams represent?",
+    "answers": [
+      "USA",
+      "Canada",
+      "Australia",
+      "France"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Williams won 23 Grand Slam singles titles during her career."
+  },
+  {
+    "id": "sports_0057",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which tennis player was nicknamed the King of Clay?",
+    "answers": [
+      "Roger Federer",
+      "Novak Djokovic",
+      "Rafael Nadal",
+      "Andy Murray"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nadal won 14 French Open men's singles titles on clay."
+  },
+  {
+    "id": "sports_0058",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is famous for the phrase game, set and match?",
+    "answers": [
+      "Basketball",
+      "Tennis",
+      "Boxing",
+      "Golf"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A tennis match is made up of sets, which are in turn made up of games."
+  },
+  {
+    "id": "sports_0060",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport made Tony Hawk famous?",
+    "answers": [
+      "Skateboarding",
+      "Surfing",
+      "BMX",
+      "Snowboarding"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hawk landed a famous 900-degree spin at the 1999 X Games."
+  },
+  {
+    "id": "sports_0061",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What do athletes throw in the javelin event?",
+    "answers": [
+      "A long spear",
+      "A heavy hammer",
+      "A flat disc",
+      "A metal ball"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The distance is measured from the throwing arc to where the javelin first lands legally."
+  },
+  {
+    "id": "sports_0062",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a bow and arrows?",
+    "answers": [
+      "Archery",
+      "Javelin",
+      "Shooting",
+      "Fencing"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Archers score points by hitting rings on a target, with the center worth the most in target archery."
+  },
+  {
+    "id": "sports_0065",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the name of the trophy awarded to the NHL playoff champions?",
+    "answers": [
+      "Ryder Cup",
+      "Davis Cup",
+      "Heisman Trophy",
+      "Stanley Cup"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The names of winning players and team personnel are engraved on the trophy."
+  },
+  {
+    "id": "sports_0066",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport would you use a paddle to return a tiny lightweight ball across a table?",
+    "answers": [
+      "Table tennis",
+      "Squash",
+      "Pickleball",
+      "Badminton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The ball used in modern table tennis is 40 millimeters in diameter."
+  },
+  {
+    "id": "sports_0068",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport can a fighter win by knockout using only punches?",
+    "answers": [
+      "Boxing",
+      "Golf",
+      "Swimming",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A knockout normally ends the contest when a boxer cannot continue within the count."
+  },
+  {
+    "id": "sports_0069",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did Cristiano Ronaldo grow up in?",
+    "answers": [
+      "Italy",
+      "Portugal",
+      "Spain",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ronaldo grew up on the Portuguese island of Madeira."
+  },
+  {
+    "id": "sports_0070",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did Lionel Messi play for at the 2022 World Cup?",
+    "answers": [
+      "Spain",
+      "Argentina",
+      "Uruguay",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Messi captained Argentina to victory over France in the 2022 final."
+  },
+  {
+    "id": "sports_0071",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is often played on sand with a net between two teams?",
+    "answers": [
+      "Beach volleyball",
+      "Basketball",
+      "Handball",
+      "Water polo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Standard competitive beach volleyball has two players on each team."
+  },
+  {
+    "id": "sports_0072",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a caddie's job in golf?",
+    "answers": [
+      "Keep the official score for everyone",
+      "Carry clubs and advise the player",
+      "Repair the golf course",
+      "Drive the players to the tournament"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A caddie can also help judge distances and read the slope of a green."
+  },
+  {
+    "id": "sports_0073",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What do you call a score of zero in tennis?",
+    "answers": [
+      "Duck",
+      "Love",
+      "Blank",
+      "Nil point"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "After love, the usual tennis scoring sequence is 15, 30 and 40."
+  },
+  {
+    "id": "sports_0074",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country won the men's FIFA World Cup in 2018?",
+    "answers": [
+      "France",
+      "Brazil",
+      "Germany",
+      "Croatia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "France defeated Croatia 4–2 in the 2018 final."
+  },
+  {
+    "id": "sports_0075",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is associated with the famous course at St Andrews?",
+    "answers": [
+      "Golf",
+      "Cricket",
+      "Horse racing",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Old Course at St Andrews in Scotland is often called the home of golf."
+  },
+  {
+    "id": "sports_0076",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which national team did footballer Zlatan Ibrahimović play for?",
+    "answers": [
+      "Norway",
+      "Croatia",
+      "Sweden",
+      "Denmark"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ibrahimović also played club football in Italy, Spain, France, England and the United States."
+  },
+  {
+    "id": "sports_0078",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport combines cross-country skiing and rifle shooting?",
+    "answers": [
+      "Ski jumping",
+      "Biathlon",
+      "Snowboarding",
+      "Nordic combined"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Missed targets in biathlon generally result in extra time or penalty loops, depending on the event."
+  },
+  {
+    "id": "sports_0079",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country is the football club Real Madrid from?",
+    "answers": [
+      "France",
+      "Portugal",
+      "Italy",
+      "Spain"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Real Madrid plays its home matches at the Santiago Bernabéu stadium."
+  },
+  {
+    "id": "sports_0080",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country is Conor McGregor from?",
+    "answers": [
+      "Ireland",
+      "England",
+      "Scotland",
+      "USA"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "McGregor grew up in Dublin and became a champion in two UFC weight divisions."
+  },
+  {
+    "id": "sports_0082",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many rings are on the Olympic flag?",
+    "answers": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The interlocking rings represent the union of five continents in the Olympic movement."
+  },
+  {
+    "id": "sports_0083",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is it called when you knock down all ten pins on your first roll?",
+    "answers": [
+      "Spare",
+      "Foul",
+      "Split",
+      "Strike"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A strike earns bonus points based on the next two rolls."
+  },
+  {
+    "id": "sports_0084",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves climbing a wall with colored holds?",
+    "answers": [
+      "Parkour",
+      "Gymnastics",
+      "High jump",
+      "Sport climbing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Competition climbing includes speed, lead and bouldering disciplines."
+  },
+  {
+    "id": "sports_0085",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which boxer was known as Iron Mike?",
+    "answers": [
+      "Manny Pacquiao",
+      "Mike Tyson",
+      "Michael Spinks",
+      "Mike McCallum"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Tyson became the youngest world heavyweight boxing champion at age 20."
+  },
+  {
+    "id": "sports_0086",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did footballer Erling Haaland choose to represent?",
+    "answers": [
+      "Norway",
+      "Sweden",
+      "Denmark",
+      "England"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Haaland was born in England while his father played club football there, but represents Norway."
+  },
+  {
+    "id": "sports_0087",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which football club is known as the Red Devils?",
+    "answers": [
+      "Liverpool",
+      "Manchester United",
+      "Chelsea",
+      "Arsenal"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Manchester United also uses a red devil in its club crest."
+  },
+  {
+    "id": "sports_0088",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a pit stop allow a Formula 1 team to change during a race?",
+    "answers": [
+      "The race distance",
+      "Tyres",
+      "The driver’s race number",
+      "The starting grid"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fresh tyres can restore grip, but a stop costs time in the pit lane."
+  },
+  {
+    "id": "sports_0090",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses the term home run?",
+    "answers": [
+      "Golf",
+      "Cricket",
+      "Rugby",
+      "Baseball"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A home run generally lets the batter and any runners on base score."
+  },
+  {
+    "id": "sports_0092",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country is the martial art of judo originally from?",
+    "answers": [
+      "China",
+      "South Korea",
+      "Japan",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Judo was developed by Jigoro Kano in Japan in the late nineteenth century."
+  },
+  {
+    "id": "sports_0094",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country does Max Verstappen race for in Formula 1?",
+    "answers": [
+      "Belgium",
+      "Netherlands",
+      "Austria",
+      "Germany"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Verstappen was born in Belgium but competes under the Dutch flag."
+  },
+  {
+    "id": "sports_0095",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves jumping from a springboard into a pool?",
+    "answers": [
+      "Surfing",
+      "Diving",
+      "Water polo",
+      "Rowing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Divers are judged on their movements in the air as well as their entry into the water."
+  },
+  {
+    "id": "sports_0096",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many pins are used in standard ten-pin bowling?",
+    "answers": [
+      "10",
+      "15",
+      "8",
+      "12"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The pins are arranged in a triangle, with one pin at the front and four in the back row."
+  },
+  {
+    "id": "sports_0097",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What color card means a player is sent off in soccer?",
+    "answers": [
+      "Blue",
+      "Red",
+      "Yellow",
+      "Green"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A dismissed player normally cannot be replaced by a substitute."
+  },
+  {
+    "id": "sports_0098",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many players start on a football (soccer) team?",
+    "answers": [
+      "13",
+      "9",
+      "7",
+      "11"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The eleven players include one goalkeeper and ten outfield players."
+  },
+  {
+    "id": "sports_0099",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which of these sprint distances did Usain Bolt set a world record of 9.58 seconds?",
+    "answers": [
+      "1500 meters",
+      "800 meters",
+      "5000 meters",
+      "100 meters"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bolt also won Olympic gold in the 200 meters and the sprint relay."
+  },
+  {
+    "id": "sports_0100",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which country was Ferrari founded?",
+    "answers": [
+      "France",
+      "Italy",
+      "United Kingdom",
+      "Germany"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ferrari is based in Maranello, Italy, and has competed in F1 since its inaugural season."
+  },
+  {
+    "id": "sports_0101",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How long is a marathon in kilometers?",
+    "answers": [
+      "40",
+      "42.195",
+      "50",
+      "45"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The official distance is also about 26.2 miles."
+  },
+  {
+    "id": "sports_0102",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many minutes are in a regular soccer match, not counting added time?",
+    "answers": [
+      "60",
+      "80",
+      "100",
+      "90"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Regulation time consists of two 45-minute halves."
+  },
+  {
+    "id": "sports_0104",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many players from one team are on court in basketball?",
+    "answers": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Five players per side are on the court, with substitutes available on the bench."
+  },
+  {
+    "id": "sports_0106",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which racket sport is played by hitting a ball against the front wall of an enclosed court?",
+    "answers": [
+      "Table tennis",
+      "Squash",
+      "Tennis",
+      "Badminton"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Players take turns hitting the ball against the front wall before it bounces twice."
+  },
+  {
+    "id": "sports_0112",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many holes are in a standard full round of golf?",
+    "answers": [
+      "18",
+      "12",
+      "24",
+      "9"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Golf courses often divide the round into the front nine and back nine."
+  },
+  {
+    "id": "sports_0114",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which indoor team sport involves throwing a ball into a goal and usually allows three steps without dribbling?",
+    "answers": [
+      "Handball",
+      "Futsal",
+      "Volleyball",
+      "Basketball"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Players can dribble to move farther without passing or shooting."
+  },
+  {
+    "id": "sports_0116",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many strikes usually make a batter out in baseball?",
+    "answers": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A batter can occasionally reach first base after an uncaught third strike under specific rules."
+  },
+  {
+    "id": "sports_0118",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves riding waves while standing on a board?",
+    "answers": [
+      "Sailing",
+      "Surfing",
+      "Diving",
+      "Rowing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Surfers position themselves to catch the energy of a breaking wave."
+  },
+  {
+    "id": "sports_0120",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many periods are in a regular NHL game?",
+    "answers": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Each regulation period lasts 20 minutes of playing time."
+  },
+  {
+    "id": "sports_0123",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport can a player win a point with a move called a spike?",
+    "answers": [
+      "Curling",
+      "Boxing",
+      "Golf",
+      "Volleyball"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A spike is a forceful attacking shot directed over the net into the other team's court."
+  },
+  {
+    "id": "sports_0126",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many points is a successful shot from beyond the three-point line worth?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The player's feet must be outside the three-point line when taking the shot."
+  },
+  {
+    "id": "sports_0139",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did footballer Diego Maradona represent?",
+    "answers": [
+      "Italy",
+      "Brazil",
+      "Argentina",
+      "Uruguay"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Maradona captained Argentina to the 1986 World Cup title."
+  },
+  {
+    "id": "sports_0140",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did footballer Zinedine Zidane represent?",
+    "answers": [
+      "Spain",
+      "Belgium",
+      "France",
+      "Italy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Zidane scored twice in France's 3–0 victory in the 1998 World Cup final."
+  },
+  {
+    "id": "sports_0141",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which club is based at Anfield?",
+    "answers": [
+      "Liverpool",
+      "Chelsea",
+      "Everton",
+      "Arsenal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Anfield is famous for the Kop stand and the song You'll Never Walk Alone."
+  },
+  {
+    "id": "sports_0142",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which club plays its home games at Old Trafford?",
+    "answers": [
+      "Manchester City",
+      "Newcastle United",
+      "Manchester United",
+      "Tottenham"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The stadium is widely known as the Theatre of Dreams."
+  },
+  {
+    "id": "sports_0143",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which Spanish club plays at the Santiago Bernabéu?",
+    "answers": [
+      "Real Madrid",
+      "Barcelona",
+      "Sevilla",
+      "Atlético Madrid"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The stadium is named after a former president of the club."
+  },
+  {
+    "id": "sports_0145",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country is home to Bayern Munich?",
+    "answers": [
+      "Germany",
+      "Switzerland",
+      "Austria",
+      "Netherlands"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bayern is based in Munich, the capital of Bavaria."
+  },
+  {
+    "id": "sports_0149",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport has events called slalom and giant slalom?",
+    "answers": [
+      "Alpine skiing",
+      "Speed skating",
+      "Ski jumping",
+      "Ice hockey"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Skiers race downhill through gates, which are closer together in slalom than in giant slalom."
+  },
+  {
+    "id": "sports_0151",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a puck rather than a ball?",
+    "answers": [
+      "Lacrosse",
+      "Field hockey",
+      "Polo",
+      "Ice hockey"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A hockey puck is typically made of vulcanized rubber and slides across the ice."
+  },
+  {
+    "id": "sports_0154",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is played on horseback using a long-handled mallet?",
+    "answers": [
+      "Rodeo",
+      "Show jumping",
+      "Dressage",
+      "Polo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Players ride horses while using mallets to move the ball toward the opposing goal."
+  },
+  {
+    "id": "sports_0156",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What color jersey does the overall leader wear in the Tour de France?",
+    "answers": [
+      "Yellow",
+      "Green",
+      "Red",
+      "Blue"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The yellow jersey identifies the rider with the lowest cumulative time."
+  },
+  {
+    "id": "sports_0163",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which jump uses a long flexible pole?",
+    "answers": [
+      "High jump",
+      "Long jump",
+      "Pole vault",
+      "Triple jump"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The pole bends as the athlete converts forward motion into height."
+  },
+  {
+    "id": "sports_0165",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did sprinter Usain Bolt represent?",
+    "answers": [
+      "Canada",
+      "USA",
+      "Jamaica",
+      "Kenya"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bolt was part of Jamaica's remarkable sprinting success at the Olympics."
+  },
+  {
+    "id": "sports_0166",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did tennis player Rafael Nadal represent?",
+    "answers": [
+      "Italy",
+      "France",
+      "Spain",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nadal was born on the Spanish island of Mallorca."
+  },
+  {
+    "id": "sports_0167",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country did tennis player Roger Federer represent?",
+    "answers": [
+      "Switzerland",
+      "Sweden",
+      "Austria",
+      "Germany"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Federer was born in Basel and won 20 Grand Slam singles titles."
+  },
+  {
+    "id": "sports_0168",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which country does tennis player Novak Djokovic represent?",
+    "answers": [
+      "Slovenia",
+      "Poland",
+      "Croatia",
+      "Serbia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Djokovic was born in Belgrade and won Olympic singles gold in Paris in 2024."
+  },
+  {
+    "id": "sports_0172",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many Grand Slam tennis tournaments are held each year?",
+    "answers": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The four tournaments are the Australian Open, French Open, Wimbledon and US Open."
+  },
+  {
+    "id": "sports_0173",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a tennis serve that the opponent cannot touch called?",
+    "answers": [
+      "Lob",
+      "Ace",
+      "Drop shot",
+      "Volley"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "An ace is a legal serve that wins the point without the receiver touching the ball."
+  },
+  {
+    "id": "sports_0178",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the highest score possible with three darts in standard darts?",
+    "answers": [
+      "200",
+      "150",
+      "170",
+      "180"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Three triple-20 hits produce the maximum score of 180."
+  },
+  {
+    "id": "sports_0179",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many points is the inner bullseye worth in standard darts?",
+    "answers": [
+      "40",
+      "25",
+      "60",
+      "50"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The outer bull is worth 25 points, while the inner bull is worth 50."
+  },
+  {
+    "id": "sports_0181",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a spare in ten-pin bowling?",
+    "answers": [
+      "Clearing all pins in one roll",
+      "Missing every pin",
+      "Clearing all pins in two rolls",
+      "Knocking down five pins"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A spare earns ten points plus the value of the next roll."
+  },
+  {
+    "id": "sports_0182",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "How many players from one team are on the ice in ice hockey at full strength, including the goalie?",
+    "answers": [
+      "8",
+      "6",
+      "5",
+      "7"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The standard six include five skaters and a goalkeeper."
+  },
+  {
+    "id": "sports_0183",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a power play in ice hockey after an opponent gets a penalty?",
+    "answers": [
+      "One team has more players on the ice",
+      "A player scores three goals",
+      "Both teams change goalies",
+      "The game restarts after a goal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The extra player gives the attacking team more space to create scoring chances."
+  },
+  {
+    "id": "sports_0185",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which cycling discipline features tricks on ramps and in skateparks?",
+    "answers": [
+      "BMX freestyle",
+      "Cyclocross",
+      "Road cycling",
+      "Track pursuit"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Freestyle BMX rewards tricks, control and creativity rather than simply finishing first."
+  },
+  {
+    "id": "sports_0189",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which NBA team did Michael Jordan win six championships with?",
+    "answers": [
+      "Washington Wizards",
+      "Boston Celtics",
+      "Detroit Pistons",
+      "Chicago Bulls"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Chicago won two separate runs of three consecutive championships in the 1990s."
+  },
+  {
+    "id": "sports_0190",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport can a player be caught in an offside trap?",
+    "answers": [
+      "Boxing",
+      "Golf",
+      "Tennis",
+      "Football (soccer)"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Defenders move up together to try to leave attackers in an offside position when a pass is played."
+  },
+  {
+    "id": "sports_0199",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which Formula 1 driver is known for winning seven world titles between 1994 and 2004?",
+    "answers": [
+      "Mika Häkkinen",
+      "Ayrton Senna",
+      "Michael Schumacher",
+      "Alain Prost"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Schumacher won two titles with Benetton and five consecutive titles with Ferrari."
+  },
+  {
+    "id": "sports_0200",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country did Formula 1 driver Ayrton Senna come from?",
+    "answers": [
+      "Argentina",
+      "Brazil",
+      "Italy",
+      "Portugal"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Senna was born in São Paulo and won three F1 world championships."
+  },
+  {
+    "id": "sports_0213",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "answers": [
+      "Rome",
+      "Paris",
+      "Athens",
+      "London"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Athens hosted the first modern Olympic Games in 1896."
+  },
+  {
+    "id": "sports_0219",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who was the first person to run a mile in under four minutes?",
+    "answers": [
+      "Roger Bannister",
+      "Sebastian Coe",
+      "Usain Bolt",
+      "Michael Johnson"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Roger Bannister ran a mile in 3 minutes and 59.4 seconds in 1954."
+  },
+  {
+    "id": "sports_0247",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country did Formula 1 champion Mika Häkkinen represent?",
+    "answers": [
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Finland"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Finland."
+  },
+  {
+    "id": "sports_0005",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which color jacket is awarded to the winner of the Masters golf tournament?",
+    "answers": [
+      "Green",
+      "Red",
+      "Yellow",
+      "Blue"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The green jacket is a tradition at Augusta National Golf Club, where the Masters is held."
+  },
+  {
+    "id": "sports_0019",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport is the Dakar Rally part of?",
+    "answers": [
+      "Skiing",
+      "Cycling",
+      "Motorsport",
+      "Sailing"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The event tests drivers and riders over long off-road stages, often through desert terrain."
+  },
+  {
+    "id": "sports_0024",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the men's FIFA World Cup in 2002?",
+    "answers": [
+      "Germany",
+      "France",
+      "Argentina",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Brazil beat Germany 2–0 in the final, with Ronaldo scoring both goals."
+  },
+  {
+    "id": "sports_0043",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country is the martial art of capoeira originally from?",
+    "answers": [
+      "Portugal",
+      "Spain",
+      "Mexico",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Capoeira blends kicks, acrobatics, music and movement, with roots in Afro-Brazilian culture."
+  },
+  {
+    "id": "sports_0045",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport is associated with the America's Cup?",
+    "answers": [
+      "Golf",
+      "Surfing",
+      "Sailing",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The America's Cup is a sailing competition that dates back to 1851."
+  },
+  {
+    "id": "sports_0046",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which winter sport has a competition called the Four Hills Tournament?",
+    "answers": [
+      "Speed skating",
+      "Ski jumping",
+      "Ice hockey",
+      "Biathlon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The competition takes place at four ski jumping venues in Germany and Austria."
+  },
+  {
+    "id": "sports_0053",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which of these is one of the four major men's golf tournaments?",
+    "answers": [
+      "Stanley Cup",
+      "Davis Cup",
+      "The Masters",
+      "Ryder Cup"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Masters is the only men's golf major held at the same course every year."
+  },
+  {
+    "id": "sports_0059",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which club did David Beckham join from Manchester United in 2003?",
+    "answers": [
+      "Barcelona",
+      "AC Milan",
+      "Real Madrid",
+      "Chelsea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Beckham joined the era of Real Madrid's star-filled squad known as the Galácticos."
+  },
+  {
+    "id": "sports_0063",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport is the Six Nations Championship associated with?",
+    "answers": [
+      "Rugby union",
+      "Cricket",
+      "Ice hockey",
+      "Football"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "England, France, Ireland, Italy, Scotland and Wales compete in the tournament."
+  },
+  {
+    "id": "sports_0064",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport is played at the Crucible Theatre during its world championship?",
+    "answers": [
+      "Darts",
+      "Snooker",
+      "Table tennis",
+      "Squash"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The world snooker championship has been associated with the Sheffield theater since 1977."
+  },
+  {
+    "id": "sports_0067",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport features the famous race called the Grand National?",
+    "answers": [
+      "Rowing",
+      "Motor racing",
+      "Cycling",
+      "Horse racing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Grand National is famous for its challenging fences at Aintree near Liverpool."
+  },
+  {
+    "id": "sports_0077",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country hosted the 2014 men's FIFA World Cup?",
+    "answers": [
+      "Spain",
+      "Argentina",
+      "South Africa",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Brazil hosted the tournament for the second time, having also hosted it in 1950."
+  },
+  {
+    "id": "sports_0081",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the women's FIFA World Cup in 2023?",
+    "answers": [
+      "England",
+      "Spain",
+      "Germany",
+      "USA"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Spain beat England 1–0 in the final in Sydney."
+  },
+  {
+    "id": "sports_0089",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country is tennis player Andy Murray from?",
+    "answers": [
+      "United Kingdom",
+      "Australia",
+      "Ireland",
+      "Canada"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Murray was born in Scotland and won Olympic singles gold in 2012 and 2016."
+  },
+  {
+    "id": "sports_0091",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "In the Ryder Cup, the USA competes against which team?",
+    "answers": [
+      "Asia",
+      "Canada",
+      "Australia",
+      "Europe"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The European team includes golfers from several different countries rather than one national side."
+  },
+  {
+    "id": "sports_0093",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country is boxer Manny Pacquiao from?",
+    "answers": [
+      "Philippines",
+      "Mexico",
+      "Japan",
+      "Thailand"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Pacquiao became famous for winning world boxing titles across eight weight divisions."
+  },
+  {
+    "id": "sports_0103",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many players from one team are on court in indoor volleyball?",
+    "answers": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The six players rotate through front-row and back-row positions."
+  },
+  {
+    "id": "sports_0105",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many players start on a rugby union team?",
+    "answers": [
+      "11",
+      "18",
+      "15",
+      "13"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rugby sevens is a separate format with seven players per side."
+  },
+  {
+    "id": "sports_0107",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many sets does a man need to win a singles match at Wimbledon?",
+    "answers": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Men's singles at Wimbledon uses a best-of-five-set format."
+  },
+  {
+    "id": "sports_0108",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the tennis score called when both players have 40?",
+    "answers": [
+      "Break point",
+      "Love",
+      "Deuce",
+      "Match point"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "At deuce, a player normally needs to win two consecutive points to take the game."
+  },
+  {
+    "id": "sports_0109",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is one stroke under par in golf called?",
+    "answers": [
+      "Albatross",
+      "Bogey",
+      "Birdie",
+      "Eagle"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Par is the expected number of strokes for a hole, and a birdie beats it by one."
+  },
+  {
+    "id": "sports_0110",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is two strokes under par in golf called?",
+    "answers": [
+      "Eagle",
+      "Birdie",
+      "Bogey",
+      "Par"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "On a par-five hole, finishing in three strokes is an eagle."
+  },
+  {
+    "id": "sports_0111",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is one stroke over par in golf called?",
+    "answers": [
+      "Bogey",
+      "Ace",
+      "Birdie",
+      "Eagle"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "For example, taking five strokes on a par-four hole is a bogey."
+  },
+  {
+    "id": "sports_0113",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many points is a try worth in rugby union?",
+    "answers": [
+      "6",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "After a try, a team can attempt a conversion worth another two points."
+  },
+  {
+    "id": "sports_0115",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many points is a field goal worth in American football?",
+    "answers": [
+      "1",
+      "2",
+      "6",
+      "3"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A field goal is scored by kicking the ball through the uprights above the crossbar."
+  },
+  {
+    "id": "sports_0117",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many balls usually give a batter a walk in baseball?",
+    "answers": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A walk allows the batter to advance to first base without hitting the ball."
+  },
+  {
+    "id": "sports_0119",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many innings are in a standard MLB game?",
+    "answers": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Extra innings may be played if the score is tied after regulation."
+  },
+  {
+    "id": "sports_0121",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How long is each regular NHL period?",
+    "answers": [
+      "12 minutes",
+      "15 minutes",
+      "30 minutes",
+      "20 minutes"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The game clock stops during stoppages, so a period takes longer than 20 minutes in real time."
+  },
+  {
+    "id": "sports_0122",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How long is an NBA quarter?",
+    "answers": [
+      "15 minutes",
+      "10 minutes",
+      "12 minutes",
+      "20 minutes"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "International FIBA basketball uses ten-minute quarters instead."
+  },
+  {
+    "id": "sports_0124",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How high is a standard basketball hoop?",
+    "answers": [
+      "15 feet",
+      "10 feet",
+      "12 feet",
+      "8 feet"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The standard rim height is about 3.05 meters."
+  },
+  {
+    "id": "sports_0125",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How far is a soccer penalty spot from the goal line?",
+    "answers": [
+      "15 yards",
+      "12 yards",
+      "18 yards",
+      "10 yards"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The spot is approximately 11 meters from the goal line."
+  },
+  {
+    "id": "sports_0127",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the men's FIFA World Cup in 2014?",
+    "answers": [
+      "Brazil",
+      "Germany",
+      "Spain",
+      "Argentina"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Germany beat Argentina 1–0 after extra time in the final."
+  },
+  {
+    "id": "sports_0128",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the men's FIFA World Cup in 2010?",
+    "answers": [
+      "Netherlands",
+      "Spain",
+      "France",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Spain beat the Netherlands 1–0 after extra time in the final."
+  },
+  {
+    "id": "sports_0129",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the men's FIFA World Cup in 2006?",
+    "answers": [
+      "France",
+      "Germany",
+      "Portugal",
+      "Italy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Italy defeated France in a penalty shootout after a 1–1 draw."
+  },
+  {
+    "id": "sports_0130",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the men's FIFA World Cup in 1998?",
+    "answers": [
+      "Brazil",
+      "France",
+      "England",
+      "Argentina"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "France beat Brazil 3–0 in the final in Saint-Denis."
+  },
+  {
+    "id": "sports_0131",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country hosted the first men's FIFA World Cup in 1930?",
+    "answers": [
+      "Italy",
+      "Uruguay",
+      "England",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The tournament was held in Montevideo, with 13 national teams taking part."
+  },
+  {
+    "id": "sports_0132",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the first men's FIFA World Cup?",
+    "answers": [
+      "France",
+      "Uruguay",
+      "Argentina",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Uruguay defeated Argentina 4–2 in the inaugural final."
+  },
+  {
+    "id": "sports_0133",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the UEFA Euro 2004 tournament?",
+    "answers": [
+      "Spain",
+      "Portugal",
+      "Greece",
+      "Germany"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Greece defeated host nation Portugal 1–0 in the final."
+  },
+  {
+    "id": "sports_0134",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the UEFA Euro 2016 tournament?",
+    "answers": [
+      "Portugal",
+      "Belgium",
+      "Italy",
+      "France"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Portugal beat France in extra time thanks to a goal by Éder."
+  },
+  {
+    "id": "sports_0135",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the UEFA Euro 2020 tournament?",
+    "answers": [
+      "Spain",
+      "England",
+      "Italy",
+      "Denmark"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The tournament was postponed until 2021, when Italy defeated England on penalties."
+  },
+  {
+    "id": "sports_0136",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the UEFA Euro 2024 tournament?",
+    "answers": [
+      "Spain",
+      "France",
+      "Germany",
+      "England"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Spain beat England 2–1 in the final in Berlin."
+  },
+  {
+    "id": "sports_0137",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which club did Lionel Messi join after leaving Barcelona in 2021?",
+    "answers": [
+      "Inter Miami",
+      "Bayern Munich",
+      "Paris Saint-Germain",
+      "Manchester City"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Messi spent two seasons with the French club before moving to Inter Miami."
+  },
+  {
+    "id": "sports_0138",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which English club did Cristiano Ronaldo first join in 2003?",
+    "answers": [
+      "Chelsea",
+      "Liverpool",
+      "Manchester United",
+      "Arsenal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ronaldo arrived from Sporting CP and wore the famous number seven shirt."
+  },
+  {
+    "id": "sports_0144",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city is home to the football clubs AC Milan and Inter?",
+    "answers": [
+      "Rome",
+      "Milan",
+      "Turin",
+      "Naples"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The rivals share the stadium commonly known as San Siro."
+  },
+  {
+    "id": "sports_0146",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country is home to Ajax football club?",
+    "answers": [
+      "Netherlands",
+      "Germany",
+      "Denmark",
+      "Belgium"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ajax is based in Amsterdam and is associated with the development of Total Football."
+  },
+  {
+    "id": "sports_0147",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city hosted the 2000 Summer Olympics?",
+    "answers": [
+      "Atlanta",
+      "Athens",
+      "Beijing",
+      "Sydney"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Sydney Games were the second Summer Olympics held in Australia, after Melbourne in 1956."
+  },
+  {
+    "id": "sports_0148",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city hosted the 2008 Summer Olympics?",
+    "answers": [
+      "Tokyo",
+      "Seoul",
+      "Beijing",
+      "Singapore"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The opening ceremony took place at the stadium nicknamed the Bird's Nest."
+  },
+  {
+    "id": "sports_0150",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city hosted the 2004 Summer Olympics?",
+    "answers": [
+      "Athens",
+      "Rome",
+      "Barcelona",
+      "London"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Games returned to the city that hosted the first modern Olympics in 1896."
+  },
+  {
+    "id": "sports_0152",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country hosted the 1994 Winter Olympics?",
+    "answers": [
+      "Sweden",
+      "Finland",
+      "Canada",
+      "Norway"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lillehammer hosted the Games just two years after the previous Winter Olympics in 1992."
+  },
+  {
+    "id": "sports_0153",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city hosted the 2010 Winter Olympics?",
+    "answers": [
+      "Toronto",
+      "Vancouver",
+      "Calgary",
+      "Montreal"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Canadian host city shared events with nearby Whistler."
+  },
+  {
+    "id": "sports_0155",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country hosted the 2018 Winter Olympics?",
+    "answers": [
+      "Russia",
+      "China",
+      "Japan",
+      "South Korea"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The host region was Pyeongchang, with ice events also held in Gangneung."
+  },
+  {
+    "id": "sports_0157",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What color jersey does the overall leader wear in the Giro d'Italia?",
+    "answers": [
+      "Yellow",
+      "White",
+      "Green",
+      "Pink"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The pink jersey reflects the color of the newspaper that founded the race."
+  },
+  {
+    "id": "sports_0158",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country is home to the Vuelta a España cycling race?",
+    "answers": [
+      "Spain",
+      "Italy",
+      "Portugal",
+      "France"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Vuelta is one of cycling's three Grand Tours, alongside the Giro and Tour de France."
+  },
+  {
+    "id": "sports_0159",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the longest individual race in the Olympic swimming pool?",
+    "answers": [
+      "1500 meters",
+      "2000 meters",
+      "800 meters",
+      "3000 meters"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The 1500-meter race is 30 lengths of a 50-meter pool."
+  },
+  {
+    "id": "sports_0160",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many events are in a decathlon?",
+    "answers": [
+      "12",
+      "7",
+      "10",
+      "8"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The decathlon combines ten track and field events over two days."
+  },
+  {
+    "id": "sports_0161",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many events are in a heptathlon?",
+    "answers": [
+      "8",
+      "7",
+      "5",
+      "10"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The word begins with a Greek prefix meaning seven."
+  },
+  {
+    "id": "sports_0162",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the final event in a men's decathlon?",
+    "answers": [
+      "100-meter sprint",
+      "1500-meter run",
+      "Discus throw",
+      "Long jump"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The final race comes after nine other events spread across two days."
+  },
+  {
+    "id": "sports_0164",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of the three-part jump in athletics?",
+    "answers": [
+      "Pole vault",
+      "High jump",
+      "Triple jump",
+      "Hurdles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The sequence is a hop, a step and a jump into the sandpit."
+  },
+  {
+    "id": "sports_0169",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which Grand Slam tennis tournament is played on clay?",
+    "answers": [
+      "French Open",
+      "Wimbledon",
+      "US Open",
+      "Australian Open"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The clay surface generally slows the ball and produces a higher bounce than grass."
+  },
+  {
+    "id": "sports_0170",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city hosts the Australian Open tennis tournament?",
+    "answers": [
+      "Sydney",
+      "Perth",
+      "Brisbane",
+      "Melbourne"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The tournament is held at Melbourne Park during the Australian summer."
+  },
+  {
+    "id": "sports_0171",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city hosts the US Open tennis tournament?",
+    "answers": [
+      "Boston",
+      "New York",
+      "Chicago",
+      "Los Angeles"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The tournament takes place in Queens at the Billie Jean King National Tennis Center."
+  },
+  {
+    "id": "sports_0174",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What sport awards the Davis Cup?",
+    "answers": [
+      "Golf",
+      "Cricket",
+      "Rugby",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Davis Cup is an international men's national-team competition."
+  },
+  {
+    "id": "sports_0175",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the maximum standard break in snooker without a free ball?",
+    "answers": [
+      "155",
+      "180",
+      "150",
+      "147"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A standard maximum break consists of 15 reds with 15 blacks, followed by all six colors."
+  },
+  {
+    "id": "sports_0176",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many points is the black ball worth in snooker?",
+    "answers": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Black is the highest-value colored ball in standard snooker."
+  },
+  {
+    "id": "sports_0177",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many red balls are on a standard snooker table at the start?",
+    "answers": [
+      "12",
+      "10",
+      "15",
+      "16"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Red balls are worth one point each and begin in a triangular formation."
+  },
+  {
+    "id": "sports_0180",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the highest possible score in a game of ten-pin bowling?",
+    "answers": [
+      "250",
+      "360",
+      "200",
+      "300"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A perfect 300 game requires 12 consecutive strikes."
+  },
+  {
+    "id": "sports_0184",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of the NHL team from Toronto?",
+    "answers": [
+      "Maple Leafs",
+      "Bruins",
+      "Canadiens",
+      "Flames"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The team is one of the NHL's Original Six franchises."
+  },
+  {
+    "id": "sports_0186",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of the NBA team from Boston?",
+    "answers": [
+      "Celtics",
+      "Bulls",
+      "Heat",
+      "Lakers"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Celtics have been associated with Boston since their founding in 1946."
+  },
+  {
+    "id": "sports_0187",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of the NBA team from Chicago?",
+    "answers": [
+      "Spurs",
+      "Knicks",
+      "Bulls",
+      "Nets"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Bulls won six NBA titles during the Michael Jordan era."
+  },
+  {
+    "id": "sports_0188",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of the NBA team from Miami?",
+    "answers": [
+      "Rockets",
+      "Suns",
+      "Magic",
+      "Heat"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Miami joined the NBA as an expansion team in 1988."
+  },
+  {
+    "id": "sports_0191",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which city is home to the baseball team called the Yankees?",
+    "answers": [
+      "Chicago",
+      "New York",
+      "Seattle",
+      "Boston"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Yankees play in the Bronx, one of New York City's five boroughs."
+  },
+  {
+    "id": "sports_0192",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country is home to the famous cricket ground Lord's?",
+    "answers": [
+      "Australia",
+      "South Africa",
+      "England",
+      "India"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lord's is located in London and is often called the home of cricket."
+  },
+  {
+    "id": "sports_0193",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many legal balls are in a standard cricket over?",
+    "answers": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wides and no-balls generally do not count toward the six legal deliveries."
+  },
+  {
+    "id": "sports_0194",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "How many runs are scored when a cricket ball is hit over the boundary without bouncing?",
+    "answers": [
+      "8",
+      "6",
+      "4",
+      "5"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A ball that reaches the boundary after bouncing normally scores four runs instead."
+  },
+  {
+    "id": "sports_0195",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport features the Ashes series?",
+    "answers": [
+      "Rugby",
+      "Cricket",
+      "Tennis",
+      "Golf"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Ashes is a famous Test cricket rivalry between England and Australia."
+  },
+  {
+    "id": "sports_0196",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the 2019 men's Rugby World Cup?",
+    "answers": [
+      "South Africa",
+      "Australia",
+      "England",
+      "New Zealand"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "South Africa beat England 32–12 in the final in Japan."
+  },
+  {
+    "id": "sports_0197",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country won the 2023 men's Rugby World Cup?",
+    "answers": [
+      "New Zealand",
+      "France",
+      "Ireland",
+      "South Africa"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "South Africa defeated New Zealand by one point in the final in France."
+  },
+  {
+    "id": "sports_0198",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which country is home to the Monaco Grand Prix?",
+    "answers": [
+      "Spain",
+      "Monaco",
+      "France",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The race takes place on public streets in Monte Carlo and the surrounding area."
+  },
+  {
+    "id": "sports_0217",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which athlete won four gold medals at the 1936 Berlin Olympics?",
+    "answers": [
+      "Jesse Owens",
+      "Emil Zátopek",
+      "Carl Lewis",
+      "Paavo Nurmi"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Jesse Owens."
+  },
+  {
+    "id": "sports_0218",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which runner won the 5000 meters, 10000 meters and marathon at the 1952 Olympics?",
+    "answers": [
+      "Emil Zátopek",
+      "Usain Bolt",
+      "Abebe Bikila",
+      "Michael Johnson"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Zátopek won all three distance races at the 1952 Helsinki Olympics."
+  },
+  {
+    "id": "sports_0222",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which tennis player won all four singles Grand Slams and Olympic gold in 1988?",
+    "answers": [
+      "Chris Evert",
+      "Martina Navratilova",
+      "Steffi Graf",
+      "Monica Seles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Steffi Graf."
+  },
+  {
+    "id": "sports_0232",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which NBA player scored 100 points in a single game in 1962?",
+    "answers": [
+      "Bill Russell",
+      "Oscar Robertson",
+      "Kareem Abdul-Jabbar",
+      "Wilt Chamberlain"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Wilt Chamberlain."
+  },
+  {
+    "id": "sports_0234",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which Olympic sport has a discipline called keirin?",
+    "answers": [
+      "Judo",
+      "Fencing",
+      "Rowing",
+      "Track cycling"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Track cycling."
+  },
+  {
+    "id": "sports_0238",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which baseball team ended its 108-year World Series title drought in 2016?",
+    "answers": [
+      "Chicago Cubs",
+      "New York Mets",
+      "Boston Red Sox",
+      "Cleveland Indians"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Chicago Cubs."
+  },
+  {
+    "id": "sports_0239",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which baseball player broke MLB's modern color barrier in 1947?",
+    "answers": [
+      "Babe Ruth",
+      "Hank Aaron",
+      "Willie Mays",
+      "Jackie Robinson"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Jackie Robinson."
+  },
+  {
+    "id": "sports_0240",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport awards the Claret Jug to its Open champion?",
+    "answers": [
+      "Golf",
+      "Cricket",
+      "Rugby",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Golf."
+  },
+  {
+    "id": "sports_0241",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport uses a scoring system called the stableford system?",
+    "answers": [
+      "Snooker",
+      "Bowling",
+      "Darts",
+      "Golf"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Golf."
+  },
+  {
+    "id": "sports_0245",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Who won the Formula 1 world championship in 2007?",
+    "answers": [
+      "Lewis Hamilton",
+      "Fernando Alonso",
+      "Felipe Massa",
+      "Kimi Räikkönen"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kimi Räikkönen won the Formula 1 world championship in 2007."
+  },
+  {
+    "id": "sports_0201",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the men's FIFA World Cup in 1954?",
+    "answers": [
+      "Uruguay",
+      "Hungary",
+      "Brazil",
+      "West Germany"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "West Germany won the men's FIFA World Cup in 1954."
+  },
+  {
+    "id": "sports_0202",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the men's FIFA World Cup in 1962?",
+    "answers": [
+      "Brazil",
+      "Chile",
+      "Argentina",
+      "Italy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Brazil won the men's FIFA World Cup in 1962."
+  },
+  {
+    "id": "sports_0203",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the men's FIFA World Cup in 1978?",
+    "answers": [
+      "Netherlands",
+      "Argentina",
+      "France",
+      "West Germany"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Argentina won the men's FIFA World Cup in 1978."
+  },
+  {
+    "id": "sports_0204",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the men's FIFA World Cup in 1982?",
+    "answers": [
+      "Italy",
+      "Brazil",
+      "Spain",
+      "West Germany"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Italy won the men's FIFA World Cup in 1982."
+  },
+  {
+    "id": "sports_0205",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who scored the winning goal in the men's 2010 FIFA World Cup final?",
+    "answers": [
+      "Andrés Iniesta",
+      "Fernando Torres",
+      "Iker Casillas",
+      "Cristiano Ronaldo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Andrés Iniesta."
+  },
+  {
+    "id": "sports_0206",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who scored the winning goal in the men's 2014 FIFA World Cup final?",
+    "answers": [
+      "Thomas Müller",
+      "Manuel Neuer",
+      "Mario Götze",
+      "Lionel Messi"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Mario Götze."
+  },
+  {
+    "id": "sports_0207",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the first UEFA European Championship in 1960?",
+    "answers": [
+      "France",
+      "Spain",
+      "Yugoslavia",
+      "Soviet Union"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Soviet Union won the first UEFA European Championship in 1960."
+  },
+  {
+    "id": "sports_0208",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won UEFA Euro 1992?",
+    "answers": [
+      "Sweden",
+      "Germany",
+      "Netherlands",
+      "Denmark"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Denmark won UEFA Euro 1992."
+  },
+  {
+    "id": "sports_0209",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which club won the first European Cup in 1956?",
+    "answers": [
+      "Barcelona",
+      "Real Madrid",
+      "AC Milan",
+      "Benfica"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Real Madrid won the first European Cup in 1956."
+  },
+  {
+    "id": "sports_0210",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which club won the UEFA Champions League final in 2004?",
+    "answers": [
+      "Chelsea",
+      "AC Milan",
+      "Porto",
+      "Monaco"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Porto won the UEFA Champions League final in 2004."
+  },
+  {
+    "id": "sports_0211",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country hosted the 1968 Summer Olympics?",
+    "answers": [
+      "Japan",
+      "Canada",
+      "Mexico",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mexico hosted the 1968 Summer Olympics."
+  },
+  {
+    "id": "sports_0212",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which city hosted the 1952 Summer Olympics?",
+    "answers": [
+      "Helsinki",
+      "Stockholm",
+      "Copenhagen",
+      "Oslo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Helsinki hosted the 1952 Summer Olympics."
+  },
+  {
+    "id": "sports_0214",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which city hosted the first Winter Olympics in 1924?",
+    "answers": [
+      "Chamonix",
+      "St. Moritz",
+      "Oslo",
+      "Innsbruck"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Chamonix hosted the first Winter Olympics in 1924."
+  },
+  {
+    "id": "sports_0215",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which city hosted the 1980 Winter Olympics?",
+    "answers": [
+      "Calgary",
+      "Grenoble",
+      "Lake Placid",
+      "Salt Lake City"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lake Placid hosted the 1980 Winter Olympics."
+  },
+  {
+    "id": "sports_0216",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which city hosted the 1984 Winter Olympics?",
+    "answers": [
+      "Albertville",
+      "Sarajevo",
+      "Lillehammer",
+      "Innsbruck"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sarajevo hosted the 1984 Winter Olympics."
+  },
+  {
+    "id": "sports_0220",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country did marathon runner Abebe Bikila represent?",
+    "answers": [
+      "Ethiopia",
+      "Kenya",
+      "Morocco",
+      "Uganda"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Ethiopia."
+  },
+  {
+    "id": "sports_0221",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who won the men's 100-meter Olympic final in 2004?",
+    "answers": [
+      "Justin Gatlin",
+      "Asafa Powell",
+      "Maurice Greene",
+      "Usain Bolt"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Justin Gatlin won the men's 100-meter Olympic final in 2004."
+  },
+  {
+    "id": "sports_0223",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who won the men's Wimbledon singles title in 2001?",
+    "answers": [
+      "Patrick Rafter",
+      "Rafael Nadal",
+      "Goran Ivanišević",
+      "Carlos Alcaraz"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Goran Ivanišević won the men's Wimbledon singles title in 2001."
+  },
+  {
+    "id": "sports_0224",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who won the men's French Open singles title in 2009?",
+    "answers": [
+      "Robin Söderling",
+      "Roger Federer",
+      "Rafael Nadal",
+      "Novak Djokovic"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Roger Federer won the men's French Open singles title in 2009."
+  },
+  {
+    "id": "sports_0225",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who won the men's US Open singles title in 2009?",
+    "answers": [
+      "Juan Martín del Potro",
+      "Roger Federer",
+      "Andy Murray",
+      "Rafael Nadal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Juan Martín del Potro won the men's US Open singles title in 2009."
+  },
+  {
+    "id": "sports_0226",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which golfer won the Masters in 1986 at age 46?",
+    "answers": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Tom Watson",
+      "Rory McIlroy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Jack Nicklaus."
+  },
+  {
+    "id": "sports_0227",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which golf course hosts the Masters every year?",
+    "answers": [
+      "Pebble Beach",
+      "Royal Troon",
+      "Augusta National",
+      "St Andrews"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Augusta National."
+  },
+  {
+    "id": "sports_0228",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who won the first men's Cricket World Cup in 1975?",
+    "answers": [
+      "West Indies",
+      "India",
+      "Australia",
+      "England"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "West Indies won the first men's Cricket World Cup in 1975."
+  },
+  {
+    "id": "sports_0229",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the men's Cricket World Cup in 1983?",
+    "answers": [
+      "India",
+      "Pakistan",
+      "England",
+      "West Indies"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "India won the men's Cricket World Cup in 1983."
+  },
+  {
+    "id": "sports_0230",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the first men's Rugby World Cup in 1987?",
+    "answers": [
+      "France",
+      "Australia",
+      "England",
+      "New Zealand"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "New Zealand won the first men's Rugby World Cup in 1987."
+  },
+  {
+    "id": "sports_0231",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won the men's Rugby World Cup in 2003?",
+    "answers": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "England"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "England won the men's Rugby World Cup in 2003."
+  },
+  {
+    "id": "sports_0233",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which team won the NBA championship in 2011?",
+    "answers": [
+      "Los Angeles Lakers",
+      "Miami Heat",
+      "Dallas Mavericks",
+      "Chicago Bulls"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dallas Mavericks won the NBA championship in 2011."
+  },
+  {
+    "id": "sports_0235",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which NBA team drafted Kobe Bryant in 1996 before trading him?",
+    "answers": [
+      "Seattle Thunder",
+      "Miami Sharks",
+      "Los Angeles Lakers",
+      "Charlotte Hornets"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Charlotte Hornets."
+  },
+  {
+    "id": "sports_0236",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which team won the first Super Bowl in 1967?",
+    "answers": [
+      "Dallas Cowboys",
+      "Green Bay Packers",
+      "Oakland Raiders",
+      "Kansas City Chiefs"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Green Bay Packers won the first Super Bowl in 1967."
+  },
+  {
+    "id": "sports_0237",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which NFL team won every game of the 1972 season, including the Super Bowl?",
+    "answers": [
+      "New England Patriots",
+      "Chicago Thunder",
+      "Miami Dolphins",
+      "Boston Eagles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Miami Dolphins won all 17 games, finishing their season with a Super Bowl victory in January 1973."
+  },
+  {
+    "id": "sports_0242",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won men's ice hockey gold at the 1980 Winter Olympics?",
+    "answers": [
+      "Canada",
+      "Soviet Union",
+      "USA",
+      "Sweden"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "USA won men's ice hockey gold at the 1980 Winter Olympics."
+  },
+  {
+    "id": "sports_0243",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which country won men's ice hockey gold at the 1998 Winter Olympics?",
+    "answers": [
+      "Russia",
+      "Canada",
+      "Czech Republic",
+      "Finland"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Czech Republic won men's ice hockey gold at the 1998 Winter Olympics."
+  },
+  {
+    "id": "sports_0244",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who was the first Formula 1 world champion in 1950?",
+    "answers": [
+      "Valentino Rossi",
+      "Juan Manuel Fangio",
+      "Giuseppe Farina",
+      "Michael Schumacher"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Giuseppe Farina."
+  },
+  {
+    "id": "sports_0246",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Who won the Formula 1 world championship in 2009?",
+    "answers": [
+      "Mark Webber",
+      "Sebastian Vettel",
+      "Jenson Button",
+      "Lewis Hamilton"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Jenson Button won the Formula 1 world championship in 2009."
+  },
+  {
+    "id": "sports_0248",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which rider won the first Tour de France in 1903?",
+    "answers": [
+      "Chris Froome",
+      "Tadej Pogačar",
+      "Maurice Garin",
+      "Eddy Merckx"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Maurice Garin."
+  },
+  {
+    "id": "sports_0249",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which cyclist was nicknamed The Cannibal?",
+    "answers": [
+      "Greg LeMond",
+      "Miguel Indurain",
+      "Eddy Merckx",
+      "Marco Pantani"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Eddy Merckx."
+  },
+  {
+    "id": "sports_0250",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which boxer defeated Muhammad Ali in their first fight in 1971?",
+    "answers": [
+      "Ken Norton",
+      "Sonny Liston",
+      "George Foreman",
+      "Joe Frazier"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Joe Frazier."
+  },
+  {
+    "id": "sports_0251",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is played by the Harlem Globetrotters?",
+    "answers": [
+      "Basketball",
+      "Baseball",
+      "Ice hockey",
+      "Volleyball"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Basketball."
+  },
+  {
+    "id": "sports_0252",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the name of the machine that smooths the ice between hockey periods?",
+    "answers": [
+      "Ice resurfacer",
+      "Snowplow",
+      "Road roller",
+      "Icebreaker"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Ice resurfacer."
+  },
+  {
+    "id": "sports_0253",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport features a horse jumping over fences with a rider?",
+    "answers": [
+      "Horse racing",
+      "Dressage",
+      "Polo",
+      "Show jumping"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Show jumping."
+  },
+  {
+    "id": "sports_0254",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which Olympic event involves jumping over a horizontal bar without a pole?",
+    "answers": [
+      "High jump",
+      "Long jump",
+      "Triple jump",
+      "Hurdles"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is High jump."
+  },
+  {
+    "id": "sports_0255",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a referee usually signal by pointing to the penalty spot in football?",
+    "answers": [
+      "A free kick from halfway",
+      "A penalty kick",
+      "A corner kick",
+      "A throw-in"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is A penalty kick."
+  },
+  {
+    "id": "sports_0256",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is associated with the famous fighter Rocky Balboa?",
+    "answers": [
+      "Karate",
+      "Wrestling",
+      "Boxing",
+      "Judo"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Boxing."
+  },
+  {
+    "id": "sports_0257",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is at the center of the film Cool Runnings?",
+    "answers": [
+      "Curling",
+      "Bobsleigh",
+      "Ice hockey",
+      "Ski jumping"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Bobsleigh."
+  },
+  {
+    "id": "sports_0258",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is featured in the film Space Jam?",
+    "answers": [
+      "Basketball",
+      "Baseball",
+      "Football",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Basketball."
+  },
+  {
+    "id": "sports_0259",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What kind of racing is featured in the film Cars?",
+    "answers": [
+      "Horse racing",
+      "Motor racing",
+      "Bicycle racing",
+      "Boat racing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Motor racing."
+  },
+  {
+    "id": "sports_0260",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is central to the film The Karate Kid?",
+    "answers": [
+      "Boxing",
+      "Karate",
+      "Judo",
+      "Fencing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Karate."
+  },
+  {
+    "id": "sports_0261",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What happens if a football penalty shootout is still tied after five kicks each?",
+    "answers": [
+      "The result is a draw",
+      "Sudden death kicks",
+      "The home team wins",
+      "A new match starts"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Sudden death kicks."
+  },
+  {
+    "id": "sports_0262",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which swimming stroke is named after an insect?",
+    "answers": [
+      "Breaststroke",
+      "Freestyle",
+      "Butterfly",
+      "Backstroke"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Butterfly."
+  },
+  {
+    "id": "sports_0263",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a board and a sail attached to it?",
+    "answers": [
+      "Water skiing",
+      "Rowing",
+      "Kayaking",
+      "Windsurfing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Windsurfing."
+  },
+  {
+    "id": "sports_0264",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a parachute to slow a fall from an aircraft?",
+    "answers": [
+      "Bungee jumping",
+      "Skydiving",
+      "Rock climbing",
+      "Hang gliding"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Skydiving."
+  },
+  {
+    "id": "sports_0265",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a race against the clock called?",
+    "answers": [
+      "Derby",
+      "Relay",
+      "Playoff",
+      "Time trial"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Time trial."
+  },
+  {
+    "id": "sports_0266",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport might you hear the term hole in one?",
+    "answers": [
+      "Bowling",
+      "Golf",
+      "Snooker",
+      "Darts"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Golf."
+  },
+  {
+    "id": "sports_0267",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the usual name for a football match between local rivals?",
+    "answers": [
+      "Qualifier",
+      "Friendly",
+      "Final",
+      "Derby"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Derby."
+  },
+  {
+    "id": "sports_0268",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport has a scoring area called the end zone?",
+    "answers": [
+      "Ice hockey",
+      "American football",
+      "Cricket",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is American football."
+  },
+  {
+    "id": "sports_0269",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What do cyclists in a road race call the main group of riders?",
+    "answers": [
+      "Scrum",
+      "Grid",
+      "Peloton",
+      "Pack line"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Peloton."
+  },
+  {
+    "id": "sports_0270",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport features a move called a wheelie?",
+    "answers": [
+      "Fencing",
+      "Sailing",
+      "BMX riding",
+      "Swimming"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is BMX riding."
+  },
+  {
+    "id": "sports_0271",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In which sport do athletes perform routines on ice to music?",
+    "answers": [
+      "Speed skating",
+      "Curling",
+      "Figure skating",
+      "Ice hockey"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Figure skating."
+  },
+  {
+    "id": "sports_0272",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a halfpipe for tricks on snow?",
+    "answers": [
+      "Cross-country skiing",
+      "Snowboarding",
+      "Biathlon",
+      "Bobsleigh"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Snowboarding."
+  },
+  {
+    "id": "sports_0273",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the main purpose of a spotter in weight training?",
+    "answers": [
+      "Help keep the lifter safe",
+      "Clean the weights",
+      "Count spectators",
+      "Choose the music"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Help keep the lifter safe."
+  },
+  {
+    "id": "sports_0274",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the name for lifting a weight from the floor to standing in powerlifting?",
+    "answers": [
+      "Deadlift",
+      "Bench press",
+      "Shoulder press",
+      "Bicep curl"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Deadlift."
+  },
+  {
+    "id": "sports_0275",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is most closely linked to the term checkmate?",
+    "answers": [
+      "Darts",
+      "Chess",
+      "Snooker",
+      "Bridge"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Chess."
+  },
+  {
+    "id": "sports_0276",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a small white ball called a jack as a target?",
+    "answers": [
+      "Baseball",
+      "Lawn bowls",
+      "Croquet",
+      "Golf"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Lawn bowls."
+  },
+  {
+    "id": "sports_0277",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a mallet to hit balls through hoops on grass?",
+    "answers": [
+      "Golf",
+      "Polo",
+      "Croquet",
+      "Cricket"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Croquet."
+  },
+  {
+    "id": "sports_0278",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which game uses a cube of chalk on the tip of a cue?",
+    "answers": [
+      "Pool",
+      "Bowling",
+      "Table tennis",
+      "Darts"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Pool."
+  },
+  {
+    "id": "sports_0279",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a board pulled by a kite over water?",
+    "answers": [
+      "Water polo",
+      "Kitesurfing",
+      "Rowing",
+      "Windsurfing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Kitesurfing."
+  },
+  {
+    "id": "sports_0280",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "What is the name of the person who steers and calls instructions in a rowing boat?",
+    "answers": [
+      "Caddie",
+      "Jockey",
+      "Umpire",
+      "Coxswain"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The coxswain steers the boat and gives instructions to the crew."
+  },
+  {
+    "id": "sports_0281",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves moving down a river in a large inflatable boat?",
+    "answers": [
+      "Diving",
+      "Water polo",
+      "Rafting",
+      "Sailing"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Rafting."
+  },
+  {
+    "id": "sports_0282",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves racing on a track with banked corners called a velodrome?",
+    "answers": [
+      "Track cycling",
+      "Athletics",
+      "Motocross",
+      "Speed skating"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Track cycling."
+  },
+  {
+    "id": "sports_0283",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which boxer was famous for comparing his movement to a butterfly and his punches to a bee?",
+    "answers": [
+      "Muhammad Ali",
+      "George Foreman",
+      "Mike Tyson",
+      "Joe Frazier"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Muhammad Ali."
+  },
+  {
+    "id": "sports_0284",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a black belt usually indicate in martial arts?",
+    "answers": [
+      "A first lesson",
+      "An advanced rank",
+      "A weight class",
+      "A referee"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is An advanced rank."
+  },
+  {
+    "id": "sports_0285",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is associated with the term alley-oop?",
+    "answers": [
+      "Golf",
+      "Cricket",
+      "Rugby",
+      "Basketball"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Basketball."
+  },
+  {
+    "id": "sports_0286",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a golf club designed mainly for rolling the ball on the green called?",
+    "answers": [
+      "Iron",
+      "Driver",
+      "Wedge",
+      "Putter"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Putter."
+  },
+  {
+    "id": "sports_0287",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a tee at the start of each hole?",
+    "answers": [
+      "Golf",
+      "Tennis",
+      "Squash",
+      "Badminton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Golf."
+  },
+  {
+    "id": "sports_0288",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a safety car do during a motor race?",
+    "answers": [
+      "Slows the field when there is danger",
+      "Measures the fastest lap",
+      "Delivers fuel to the cars",
+      "Leads the winner to the podium"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Slows the field when there is danger."
+  },
+  {
+    "id": "sports_0289",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is most closely associated with a bucking bull?",
+    "answers": [
+      "Polo",
+      "Dressage",
+      "Rodeo",
+      "Show jumping"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Rodeo."
+  },
+  {
+    "id": "sports_0290",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What do runners usually wear to identify themselves in a race?",
+    "answers": [
+      "Medal",
+      "Number bib",
+      "Team flag",
+      "Arm cast"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Number bib."
+  },
+  {
+    "id": "sports_0291",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport features the famous race called the Indianapolis 500?",
+    "answers": [
+      "Horse racing",
+      "Motor racing",
+      "Cycling",
+      "Running"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Motor racing."
+  },
+  {
+    "id": "sports_0292",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport is associated with the term face-off?",
+    "answers": [
+      "Tennis",
+      "Ice hockey",
+      "Golf",
+      "Boxing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Ice hockey."
+  },
+  {
+    "id": "sports_0293",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport features a player called a pitcher?",
+    "answers": [
+      "Volleyball",
+      "Football",
+      "Baseball",
+      "Rugby"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Baseball."
+  },
+  {
+    "id": "sports_0294",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of the area where baseball pitchers warm up?",
+    "answers": [
+      "End zone",
+      "Penalty box",
+      "Bullpen",
+      "Dugout"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pitchers use the bullpen to warm up before entering a game."
+  },
+  {
+    "id": "sports_0295",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a bat and wickets?",
+    "answers": [
+      "Softball",
+      "Rounders",
+      "Baseball",
+      "Cricket"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Cricket."
+  },
+  {
+    "id": "sports_0296",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a scrum to restart play?",
+    "answers": [
+      "Tennis",
+      "Rugby union",
+      "Volleyball",
+      "Basketball"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Rugby union."
+  },
+  {
+    "id": "sports_0297",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a tennis match between two pairs of players called?",
+    "answers": [
+      "Singles",
+      "Doubles",
+      "Mixed race",
+      "Relay"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Doubles."
+  },
+  {
+    "id": "sports_0298",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which racket sport is commonly played in an enclosed glass-walled court with solid rackets?",
+    "answers": [
+      "Table tennis",
+      "Lawn tennis",
+      "Padel",
+      "Badminton"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Padel."
+  },
+  {
+    "id": "sports_0299",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which racket sport uses a perforated plastic ball and solid paddles?",
+    "answers": [
+      "Padel",
+      "Badminton",
+      "Pickleball",
+      "Squash"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Pickleball."
+  },
+  {
+    "id": "sports_0300",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the name of a football shot taken from the corner of the pitch?",
+    "answers": [
+      "Throw-in",
+      "Corner kick",
+      "Penalty kick",
+      "Goal kick"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Corner kick."
+  },
+  {
+    "id": "sports_0301",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What part of a runner normally decides who crosses the finish line first?",
+    "answers": [
+      "Torso",
+      "Hand",
+      "Head",
+      "Leading foot"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Torso."
+  },
+  {
+    "id": "sports_0302",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What color medal is awarded for third place at the Olympics?",
+    "answers": [
+      "Silver",
+      "Bronze",
+      "Gold",
+      "Platinum"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Bronze."
+  },
+  {
+    "id": "sports_0303",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport has athletes called sprinters and hurdlers?",
+    "answers": [
+      "Athletics",
+      "Rowing",
+      "Swimming",
+      "Gymnastics"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Athletics."
+  },
+  {
+    "id": "sports_0304",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the term for a personal best performance?",
+    "answers": [
+      "Match point",
+      "World title",
+      "Personal record",
+      "Team foul"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Personal record."
+  },
+  {
+    "id": "sports_0305",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport has a position called a quarterback?",
+    "answers": [
+      "Ice hockey",
+      "American football",
+      "Baseball",
+      "Basketball"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is American football."
+  },
+  {
+    "id": "sports_0306",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a football match called when neither team wins?",
+    "answers": [
+      "Replay",
+      "Derby",
+      "Walkover",
+      "Draw"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Draw."
+  },
+  {
+    "id": "sports_0307",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a team's reserve player commonly called?",
+    "answers": [
+      "Captain",
+      "Substitute",
+      "Referee",
+      "Coach"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Substitute."
+  },
+  {
+    "id": "sports_0308",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport features a move called a layup?",
+    "answers": [
+      "Baseball",
+      "Rugby",
+      "Basketball",
+      "Tennis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Basketball."
+  },
+  {
+    "id": "sports_0309",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In football, who gets the goal on the scoreboard when a defender scores an own goal?",
+    "answers": [
+      "The opposing team",
+      "Both teams",
+      "Neither team",
+      "The defender’s team"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is The opposing team."
+  },
+  {
+    "id": "sports_0310",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which gymnastics discipline uses ribbons, hoops and balls in routines?",
+    "answers": [
+      "Trampolining",
+      "Aerobic gymnastics",
+      "Rhythmic gymnastics",
+      "Artistic gymnastics"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Rhythmic gymnastics."
+  },
+  {
+    "id": "sports_0311",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a spring-loaded platform for acrobatic jumps?",
+    "answers": [
+      "Pole vault",
+      "Long jump",
+      "Figure skating",
+      "Trampolining"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Trampolining."
+  },
+  {
+    "id": "sports_0312",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves competing to catch fish?",
+    "answers": [
+      "Sailing",
+      "Angling",
+      "Rowing",
+      "Surfing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Angling."
+  },
+  {
+    "id": "sports_0313",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which athletics event uses a heavy metal ball pushed from near the neck?",
+    "answers": [
+      "Shot put",
+      "Javelin",
+      "Discus",
+      "Hammer throw"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Shot put."
+  },
+  {
+    "id": "sports_0314",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which throwing event uses a flat circular object?",
+    "answers": [
+      "Javelin",
+      "Discus",
+      "Shot put",
+      "Hammer throw"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Discus."
+  },
+  {
+    "id": "sports_0315",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves navigating to marked points using a map and compass?",
+    "answers": [
+      "Orienteering",
+      "Fencing",
+      "Sprint cycling",
+      "Rowing"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Orienteering."
+  },
+  {
+    "id": "sports_0316",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a competition where the loser is eliminated called?",
+    "answers": [
+      "Training camp",
+      "Knockout tournament",
+      "Friendly",
+      "League"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Knockout tournament."
+  },
+  {
+    "id": "sports_0317",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a move called a tackle and a ball shaped like an oval?",
+    "answers": [
+      "Basketball",
+      "Tennis",
+      "Volleyball",
+      "Rugby"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Rugby."
+  },
+  {
+    "id": "sports_0318",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name for the official who calls balls and strikes in baseball?",
+    "answers": [
+      "Timekeeper",
+      "Jockey",
+      "Caddie",
+      "Umpire"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Umpire."
+  },
+  {
+    "id": "sports_0319",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport features a pom-pom routine as a competitive discipline?",
+    "answers": [
+      "Wrestling",
+      "Cheerleading",
+      "Archery",
+      "Fencing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Cheerleading."
+  },
+  {
+    "id": "sports_0320",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport involves jumping from a plane with a wingsuit?",
+    "answers": [
+      "Ski jumping",
+      "Paragliding",
+      "Hang gliding",
+      "Wingsuit flying"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Wingsuit flying."
+  },
+  {
+    "id": "sports_0321",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a board on wheels and tricks such as an ollie?",
+    "answers": [
+      "Skateboarding",
+      "Cycling",
+      "Surfing",
+      "Snowboarding"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Skateboarding."
+  },
+  {
+    "id": "sports_0322",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a race involving dogs pulling a sled called?",
+    "answers": [
+      "Dog sled racing",
+      "Speed skating",
+      "Bobsleigh",
+      "Horse racing"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Dog sled racing."
+  },
+  {
+    "id": "sports_0323",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport uses a long narrow boat and a double-bladed paddle in its most common form?",
+    "answers": [
+      "Rowing",
+      "Canoe sprint in a canoe",
+      "Sailing",
+      "Kayaking"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Kayaking."
+  },
+  {
+    "id": "sports_0324",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the usual name for a competition between the winners of two leagues or cups?",
+    "answers": [
+      "Friendly tournament",
+      "Relegation playoff",
+      "Super cup",
+      "Qualifying round"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Super cup."
+  },
+  {
+    "id": "sports_0325",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the term for a match played without competitive points at stake?",
+    "answers": [
+      "Qualifier",
+      "Final",
+      "Playoff",
+      "Friendly"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Friendly."
+  },
+  {
+    "id": "sports_0326",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Why do golfers often wear a glove on one hand?",
+    "answers": [
+      "To improve grip",
+      "To keep score",
+      "To signal a shot",
+      "To protect the ball"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is To improve grip."
+  },
+  {
+    "id": "sports_0327",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Why do track cyclists often ride close behind one another?",
+    "answers": [
+      "To reduce air resistance",
+      "To shorten the track",
+      "To increase tyre grip",
+      "To avoid the finish line"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is To reduce air resistance."
+  },
+  {
+    "id": "sports_0328",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a football referee check with VAR?",
+    "answers": [
+      "Video footage of incidents",
+      "Ticket sales",
+      "Player heart rates",
+      "Weather forecasts"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Video footage of incidents."
+  },
+  {
+    "id": "sports_0329",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What was the purpose of the DRS system used in Formula 1 from 2011 to 2025?",
+    "answers": [
+      "Change tyre pressure",
+      "Increase fuel capacity",
+      "Cool the brakes",
+      "Reduce aerodynamic drag"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Reduce aerodynamic drag."
+  },
+  {
+    "id": "sports_0330",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Why do swimming pools have lane ropes during races?",
+    "answers": [
+      "To reduce waves between lanes",
+      "To heat the water",
+      "To mark lap times",
+      "To measure water depth"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is To reduce waves between lanes."
+  },
+  {
+    "id": "sports_0331",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a negative split mean in running?",
+    "answers": [
+      "The runner changes lanes",
+      "The first half is faster",
+      "The second half is faster",
+      "The race is abandoned"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is The second half is faster."
+  },
+  {
+    "id": "sports_0332",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which muscles are mainly targeted by a standard bench press?",
+    "answers": [
+      "Chest muscles",
+      "Calves",
+      "Lower back",
+      "Hamstrings"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Chest muscles."
+  },
+  {
+    "id": "sports_0333",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the main purpose of a warm-up before exercise?",
+    "answers": [
+      "Reduce blood flow",
+      "Lower body temperature",
+      "Replace sleep",
+      "Prepare the body for activity"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A warm-up gradually raises body temperature and prepares muscles for exercise."
+  },
+  {
+    "id": "sports_0334",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Why do some athletes use starting blocks?",
+    "answers": [
+      "To push off quickly",
+      "To protect knees",
+      "To measure stride length",
+      "To count laps"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is To push off quickly."
+  },
+  {
+    "id": "sports_0335",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a false start mean in a race?",
+    "answers": [
+      "Missing the finish line",
+      "Finishing in the wrong lane",
+      "Starting before the signal",
+      "Running too slowly"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A false start happens when a competitor starts before the starting signal."
+  },
+  {
+    "id": "sports_0336",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport features a competition called the Solheim Cup?",
+    "answers": [
+      "Women's tennis",
+      "Women's cycling",
+      "Women's rugby",
+      "Women's golf"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Women's golf."
+  },
+  {
+    "id": "sports_0337",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport features the Thomas Cup?",
+    "answers": [
+      "Squash",
+      "Badminton",
+      "Volleyball",
+      "Table tennis"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Badminton."
+  },
+  {
+    "id": "sports_0338",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a best-of-seven playoff series require a team to win?",
+    "answers": [
+      "Seven games",
+      "Three games",
+      "Five games",
+      "Four games"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Four games."
+  },
+  {
+    "id": "sports_0339",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of a golf score of three strokes under par on one hole?",
+    "answers": [
+      "Birdie",
+      "Bogey",
+      "Albatross",
+      "Eagle"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Albatross."
+  },
+  {
+    "id": "sports_0340",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "At 40–30 in tennis, what does the server need to win the game?",
+    "answers": [
+      "One more point",
+      "Two more points",
+      "A tiebreak",
+      "Three more points"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is One more point."
+  },
+  {
+    "id": "sports_0341",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What happens when a tennis player wins a game on their opponent's serve?",
+    "answers": [
+      "They change rackets",
+      "They lose a set",
+      "They break serve",
+      "They call a let"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is They break serve."
+  },
+  {
+    "id": "sports_0342",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "In which sport can a team score a point called a safety?",
+    "answers": [
+      "American football",
+      "Cricket",
+      "Basketball",
+      "Volleyball"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is American football."
+  },
+  {
+    "id": "sports_0343",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is a triple-double in basketball?",
+    "answers": [
+      "Three consecutive three-pointers",
+      "Two players scoring 30 points",
+      "Double digits in three statistical categories",
+      "Three overtime periods"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Double digits in three statistical categories."
+  },
+  {
+    "id": "sports_0344",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport uses the term googly for a type of delivery?",
+    "answers": [
+      "Darts",
+      "Tennis",
+      "Cricket",
+      "Baseball"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Cricket."
+  },
+  {
+    "id": "sports_0345",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is a perfect game in baseball?",
+    "answers": [
+      "Every batter hits a home run",
+      "No pitch is called a ball",
+      "Every inning ends with one run",
+      "No opposing batter reaches base"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is No opposing batter reaches base."
+  },
+  {
+    "id": "sports_0346",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What does icing refer to in ice hockey?",
+    "answers": [
+      "Covering the puck with snow",
+      "Freezing a player's stick",
+      "Shooting the puck across specified lines without it being touched",
+      "Changing goalkeepers"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Shooting the puck across specified lines without it being touched."
+  },
+  {
+    "id": "sports_0347",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a clean sheet in football?",
+    "answers": [
+      "No substitutions used",
+      "No goals conceded",
+      "No fouls committed",
+      "No goals scored by either team"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is No goals conceded."
+  },
+  {
+    "id": "sports_0348",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What does a football aggregate score combine?",
+    "answers": [
+      "Goals over multiple legs",
+      "Possession percentages",
+      "Penalty shootout attempts",
+      "Yellow cards"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Goals over multiple legs."
+  },
+  {
+    "id": "sports_0349",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is a nutmeg in football?",
+    "answers": [
+      "Scoring directly from a corner",
+      "Heading the ball backwards",
+      "Blocking a shot with a hand",
+      "Passing the ball between an opponent's legs"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Passing the ball between an opponent's legs."
+  },
+  {
+    "id": "sports_0350",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "In Olympic judo, what happens when a competitor scores ippon?",
+    "answers": [
+      "They must change belts",
+      "They receive a warning",
+      "They lose a point",
+      "They win the contest"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is They win the contest."
+  },
+  {
+    "id": "sports_0351",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What does a southpaw stance usually mean in boxing?",
+    "answers": [
+      "Left hand and foot forward",
+      "Right hand and foot forward",
+      "Both feet together",
+      "Fighting without gloves"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Right hand and foot forward."
+  },
+  {
+    "id": "sports_0352",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the main goal of a judo throw?",
+    "answers": [
+      "Touch the opponent's head",
+      "Push the opponent out of a ring",
+      "Put the opponent on their back",
+      "Score with a punch"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Put the opponent on their back."
+  },
+  {
+    "id": "sports_0353",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport includes the disciplines lead, boulder and speed?",
+    "answers": [
+      "Skiing",
+      "Gymnastics",
+      "Cycling",
+      "Sport climbing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Sport climbing."
+  },
+  {
+    "id": "sports_0354",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a red flag normally mean in Formula 1?",
+    "answers": [
+      "The session is suspended",
+      "The pit lane is mandatory",
+      "Overtaking is encouraged",
+      "The race is finished"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is The session is suspended."
+  },
+  {
+    "id": "sports_0355",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the fastest lap in motor racing?",
+    "answers": [
+      "The final lap",
+      "The first lap",
+      "The lap with most overtakes",
+      "The quickest completed lap"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is The quickest completed lap."
+  },
+  {
+    "id": "sports_0356",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What does a sprint finish mean in a long race?",
+    "answers": [
+      "A restart after a crash",
+      "A fast effort near the end",
+      "A slow final lap",
+      "A race stopped early"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is A fast effort near the end."
+  },
+  {
+    "id": "sports_0357",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the purpose of a pacemaker in distance running?",
+    "answers": [
+      "Measure blood pressure",
+      "Set a target pace",
+      "Carry refreshments",
+      "Judge the finish"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Set a target pace."
+  },
+  {
+    "id": "sports_0358",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport uses a technique called the Fosbury flop?",
+    "answers": [
+      "Diving",
+      "Pole vault",
+      "High jump",
+      "Long jump"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is High jump."
+  },
+  {
+    "id": "sports_0359",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the takeoff board used for in long jump?",
+    "answers": [
+      "Mark the legal takeoff point",
+      "Hold the sand in place",
+      "Measure landing depth",
+      "Time the run-up"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Mark the legal takeoff point."
+  },
+  {
+    "id": "sports_0360",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which swimming stroke starts with the swimmer already in the water in individual races?",
+    "answers": [
+      "Backstroke",
+      "Breaststroke",
+      "Freestyle",
+      "Butterfly"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Backstroke."
+  },
+  {
+    "id": "sports_0361",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What does a swimming medley combine?",
+    "answers": [
+      "Different swimming strokes",
+      "Swimming and running",
+      "Different pool lengths",
+      "Swimming and diving"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Different swimming strokes."
+  },
+  {
+    "id": "sports_0362",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport has an event called the individual pursuit?",
+    "answers": [
+      "Alpine skiing",
+      "Track cycling",
+      "Archery",
+      "Gymnastics"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Track cycling."
+  },
+  {
+    "id": "sports_0363",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What does a sailboat do when it tacks?",
+    "answers": [
+      "Turns its bow through the wind",
+      "Stops moving completely",
+      "Raises a flag",
+      "Drops its anchor"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Turns its bow through the wind."
+  },
+  {
+    "id": "sports_0364",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "On a sailing boat, which side is port when facing forward?",
+    "answers": [
+      "Left",
+      "Back",
+      "Right",
+      "Front"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Left."
+  },
+  {
+    "id": "sports_0365",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "In curling, what is the circular scoring area called?",
+    "answers": [
+      "Circle line",
+      "Ring road",
+      "House",
+      "Green"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is House."
+  },
+  {
+    "id": "sports_0366",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the main purpose of sweeping in curling?",
+    "answers": [
+      "Make the stone heavier",
+      "Mark the score",
+      "Influence how far and how much the stone curls",
+      "Stop the clock"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Influence how far and how much the stone curls."
+  },
+  {
+    "id": "sports_0367",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "In rhythmic gymnastics, which of these is not a standard handheld apparatus?",
+    "answers": [
+      "A ball",
+      "A bat",
+      "A hoop",
+      "A ribbon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is A bat."
+  },
+  {
+    "id": "sports_0368",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "In figure skating, what is an axel?",
+    "answers": [
+      "A jump",
+      "A scoring penalty",
+      "A spin only",
+      "A type of skate"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is A jump."
+  },
+  {
+    "id": "sports_0369",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport includes the clean and jerk?",
+    "answers": [
+      "Olympic weightlifting",
+      "Powerlifting",
+      "Cross-country skiing",
+      "Wrestling"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Olympic weightlifting."
+  },
+  {
+    "id": "sports_0370",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which lift is not part of standard powerlifting?",
+    "answers": [
+      "Bench press",
+      "Deadlift",
+      "Squat",
+      "Snatch"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Snatch."
+  },
+  {
+    "id": "sports_0371",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the main difference between a kayak paddle and a traditional canoe paddle?",
+    "answers": [
+      "A kayak paddle is always metal",
+      "A kayak paddle has no blade",
+      "A kayak paddle is used only on land",
+      "A kayak paddle usually has two blades"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is A kayak paddle usually has two blades."
+  },
+  {
+    "id": "sports_0372",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport uses the term breakaway for riders escaping the main group?",
+    "answers": [
+      "Archery",
+      "Golf",
+      "Road cycling",
+      "Bowling"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Road cycling."
+  },
+  {
+    "id": "sports_0373",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is a domestique in professional road cycling?",
+    "answers": [
+      "A spectator",
+      "A race referee",
+      "A rider who supports a team leader",
+      "A bike mechanic"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is A rider who supports a team leader."
+  },
+  {
+    "id": "sports_0374",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport features the term bogey-free round?",
+    "answers": [
+      "Snooker",
+      "Golf",
+      "Bowling",
+      "Darts"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Golf."
+  },
+  {
+    "id": "sports_0375",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the purpose of a handicap in golf?",
+    "answers": [
+      "Choose ball color",
+      "Limit tee height",
+      "Determine club length",
+      "Help players of different abilities compete"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Help players of different abilities compete."
+  },
+  {
+    "id": "sports_0376",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "In tennis, what does a let on a serve normally mean?",
+    "answers": [
+      "The server loses the point",
+      "The match ends",
+      "The receiver wins the game",
+      "The serve is replayed"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is The serve is replayed."
+  },
+  {
+    "id": "sports_0377",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the usual target number in a game of 501 darts?",
+    "answers": [
+      "Reach exactly 180",
+      "Reach exactly 100",
+      "Reach exactly 1000",
+      "Reach exactly zero"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Reach exactly zero."
+  },
+  {
+    "id": "sports_0378",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which cyclist is famous for the nickname The Badger?",
+    "answers": [
+      "Mark Cavendish",
+      "Miguel Indurain",
+      "Greg LeMond",
+      "Bernard Hinault"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Bernard Hinault."
+  },
+  {
+    "id": "sports_0379",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which boxer was known as the Brown Bomber?",
+    "answers": [
+      "Mike Tyson",
+      "Floyd Mayweather",
+      "Sugar Ray Robinson",
+      "Joe Louis"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Joe Louis."
+  },
+  {
+    "id": "sports_0380",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which tennis player was known for the phrase You cannot be serious?",
+    "answers": [
+      "Ivan Lendl",
+      "Jimmy Connors",
+      "Björn Borg",
+      "John McEnroe"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is John McEnroe."
+  },
+  {
+    "id": "sports_0381",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which athlete famously jumped 8.90 meters at the 1968 Olympics?",
+    "answers": [
+      "Mike Powell",
+      "Bob Beamon",
+      "Usain Bolt",
+      "Mo Farah"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Bob Beamon."
+  },
+  {
+    "id": "sports_0382",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which tennis player popularized a two-handed backhand and won five straight Wimbledon men's singles titles from 1976 to 1980?",
+    "answers": [
+      "Ivan Lendl",
+      "Björn Borg",
+      "Boris Becker",
+      "John McEnroe"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Björn Borg."
+  },
+  {
+    "id": "sports_0383",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "Which sport uses the term bonspiel for a tournament?",
+    "answers": [
+      "Curling",
+      "Snooker",
+      "Fencing",
+      "Archery"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Curling."
+  },
+  {
+    "id": "sports_0384",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which fencing weapon allows touches with both the tip and the edge of the blade?",
+    "answers": [
+      "None of the three",
+      "Sabre",
+      "Épée",
+      "Foil"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Sabre."
+  },
+  {
+    "id": "sports_0385",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "In épée fencing, which part of the body is a valid target?",
+    "answers": [
+      "Only the arms",
+      "The entire body",
+      "Only the head",
+      "Only the torso"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is The entire body."
+  },
+  {
+    "id": "sports_0386",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "What is the name of the ski jumping style where the skis form a V?",
+    "answers": [
+      "Telemark",
+      "V-style",
+      "Parallel slalom",
+      "Skating stride"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The skis point outward to form a V, helping the jumper generate lift."
+  },
+  {
+    "id": "sports_0387",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which athletics event uses a metal ball attached to a wire and handle?",
+    "answers": [
+      "Hammer throw",
+      "Discus",
+      "Javelin",
+      "Shot put"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Athletes swing and release a metal ball attached to a wire and handle."
+  },
+  {
+    "id": "sports_0388",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which stroke comes first in an individual swimming medley?",
+    "answers": [
+      "Freestyle",
+      "Backstroke",
+      "Breaststroke",
+      "Butterfly"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Butterfly."
+  },
+  {
+    "id": "sports_0389",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which stroke comes first in a swimming medley relay?",
+    "answers": [
+      "Breaststroke",
+      "Butterfly",
+      "Freestyle",
+      "Backstroke"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Backstroke."
+  },
+  {
+    "id": "sports_0390",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the maximum score for a single dart in standard darts?",
+    "answers": [
+      "60",
+      "50",
+      "40",
+      "100"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The triple 20 section scores 60 points, more than the bullseye."
+  },
+  {
+    "id": "sports_0391",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "In standard 501 darts, what is the highest possible three-dart checkout?",
+    "answers": [
+      "167",
+      "170",
+      "160",
+      "180"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is 170."
+  },
+  {
+    "id": "sports_0392",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "What is a golden set in tennis?",
+    "answers": [
+      "A set won without losing a point",
+      "The last set of a final",
+      "A set won without losing a game only",
+      "A set won in a tiebreak"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is A set won without losing a point."
+  },
+  {
+    "id": "sports_0393",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "What does the phrase redpoint mean in sport climbing?",
+    "answers": [
+      "Climbing without a rope over a sea cliff",
+      "Climbing a route blindfolded",
+      "Climbing a route without falling after previous practice",
+      "Reaching the top of an unfamiliar route on the first attempt"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The correct answer is Climbing a route without falling after previous practice."
+  },
+  {
+    "id": "sports_0394",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "What does the term onsight mean in sport climbing?",
+    "answers": [
+      "Completing a route after practicing every move",
+      "Climbing down a route",
+      "Climbing with a partner on the same rope",
+      "Completing a route first try without prior information"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Completing a route first try without prior information."
+  },
+  {
+    "id": "sports_0395",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which sport has an event called the Madison?",
+    "answers": [
+      "Speed skating",
+      "Track cycling",
+      "Rowing",
+      "Ski jumping"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Track cycling."
+  },
+  {
+    "id": "sports_0396",
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "Which sport awards the Vince Lombardi Trophy?",
+    "answers": [
+      "Basketball",
+      "American football",
+      "Baseball",
+      "Ice hockey"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is American football."
+  },
+  {
+    "id": "sports_0397",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "What is the name of the trophy awarded to the winner of the men's Rugby World Cup?",
+    "answers": [
+      "Calcutta Cup",
+      "Bledisloe Cup",
+      "Davis Cup",
+      "Webb Ellis Cup"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Webb Ellis Cup."
+  },
+  {
+    "id": "sports_0398",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which racing event traditionally starts with a swim in San Francisco Bay near Alcatraz Island?",
+    "answers": [
+      "Ironman Wales",
+      "Boston Marathon",
+      "Tour of California",
+      "Escape from Alcatraz Triathlon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The correct answer is Escape from Alcatraz Triathlon."
+  },
+  {
+    "id": "sports_0399",
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "What is the name of the tight turn at the Monaco Grand Prix near the Fairmont hotel?",
+    "answers": [
+      "Hairpin",
+      "Ascari",
+      "Parabolica",
+      "Eau Rouge"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The correct answer is Hairpin."
+  },
+  {
+    "id": "sports_0400",
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "Which gymnastics skill is named after gymnast Nadia Comăneci?",
+    "answers": [
+      "Axel jump",
+      "Comăneci salto",
+      "Fosbury flop",
+      "Tsukahara vault"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The correct answer is Comăneci salto."
+  }
+]

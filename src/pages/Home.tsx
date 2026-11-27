@@ -1,6 +1,6 @@
 import {ArrowUpRight,BookOpen,Clock3,Gauge,Sparkles,Users} from 'lucide-react';
 import {Reminder} from '../components/ui';
-export type GameId='cheers'|'ravit'|'higher-lower'|'bus';
+export type GameId='cheers'|'ravit'|'higher-lower'|'bus'|'trivia';
 export default function Home({onStart,onCaseOpening,onPrivacyPolicy}:{onStart:(game:GameId)=>void;onCaseOpening:()=>void;onPrivacyPolicy:()=>void}){
  const quit=()=>{window.close();if(!window.closed)window.alert('Your browser does not allow this app to close its tab. Close the tab manually to quit.');};
  const games=[
@@ -9,6 +9,7 @@ export default function Home({onStart,onCaseOpening,onPrivacyPolicy}:{onStart:(g
   {title:'Higher or Lower',description:"Guess the hidden card's rank. Miss twice and pass the deck.",players:'2+ players',duration:'15–25 min',difficulty:'Easy',action:()=>onStart('higher-lower'),label:'Play Higher or Lower',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/higher-lower-art.png" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/60 via-transparent to-transparent"/></div>},
   {title:'Beer Opening',description:'Add your friends, spin the bottle, and see who gets picked.',players:'2+ players',duration:'5–10 min',difficulty:'Easy',action:onCaseOpening,label:'Play Beer Opening',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/beer-opening-art.png" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/50 via-transparent to-transparent"/></div>},
   {title:'Bus Driver',description:'Play through the guesses, pyramid, and final bus challenge.',players:'1–6 players',duration:'20–30 min',difficulty:'Medium',action:()=>onStart('bus'),label:'Play Bus Driver',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/bus-driver-art.png" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/50 via-transparent to-transparent"/></div>},
+  {title:'Party Trivia',description:'Choose categories, answer out loud, and compete for the top score.',players:'2+ players',duration:'10–20 min',difficulty:'All levels',action:()=>onStart('trivia'),label:'Play Party Trivia',art:<div className="group relative h-44 overflow-hidden bg-[#24103d]"><img src="/party-trivia-logo.webp" alt="" className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"/><div className="absolute inset-0 bg-gradient-to-t from-[#100918]/50 via-transparent to-transparent"/></div>},
  ];
  return <div className="home-shell relative isolate min-h-screen overflow-hidden">
   <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden overflow-hidden xl:block">
@@ -36,7 +37,7 @@ export default function Home({onStart,onCaseOpening,onPrivacyPolicy}:{onStart:(g
    <section id="games" aria-labelledby="games-heading" className="scroll-mt-6">
     <div className="mb-4 flex items-end justify-between gap-3">
      <div><p className="text-xs font-bold uppercase tracking-[.18em] text-violet-300">Choose your game</p><h2 id="games-heading" className="mt-1 text-2xl font-bold tracking-tight text-white">The game shelf</h2></div>
-     <span className="hidden text-xs text-zinc-500 sm:block">5 games · Pick one to get started</span>
+     <span className="hidden text-xs text-zinc-500 sm:block">6 games · Pick one to get started</span>
     </div>
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
      {games.map(game=><button type="button" key={game.title} onClick={game.action} aria-label={`${game.label}. ${game.players}, ${game.duration}, ${game.difficulty} difficulty.`} className="group flex min-h-full flex-col overflow-hidden rounded-3xl border border-white/[.09] bg-[#100e15]/85 text-left shadow-[0_12px_36px_rgba(0,0,0,.2)] transition-all duration-200 hover:-translate-y-1 hover:border-violet-300/35 hover:shadow-[0_18px_48px_rgba(49,22,72,.38)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-300">

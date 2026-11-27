@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "music_0001",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Zombie in 1994?",
+    "answers": [
+      "U2",
+      "The Corrs",
+      "The Cranberries",
+      "Garbage"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Cranberries — The song was written by Dolores O'Riordan."
+  },
+  {
+    "id": "music_0002",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the song Happy for Despicable Me 2?",
+    "answers": [
+      "Bruno Mars",
+      "Pharrell Williams",
+      "Pitbull",
+      "Usher"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pharrell Williams — The song was nominated for an Academy Award."
+  },
+  {
+    "id": "music_0003",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Poker Face?",
+    "answers": [
+      "Katy Perry",
+      "Britney Spears",
+      "Kesha",
+      "Lady Gaga"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lady Gaga’s Poker Face appeared on The Fame."
+  },
+  {
+    "id": "music_0004",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang the 1987 hit Never Gonna Give You Up?",
+    "answers": [
+      "Phil Collins",
+      "George Michael",
+      "Rick Astley",
+      "Bryan Adams"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rick Astley — The song later became associated with rickrolling."
+  },
+  {
+    "id": "music_0005",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is Louis Armstrong especially associated with?",
+    "answers": [
+      "Trumpet",
+      "Bassoon",
+      "Accordion",
+      "Viola"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Trumpet — Armstrong was also an influential jazz singer."
+  },
+  {
+    "id": "music_0006",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song I Was Made for Lovin' You?",
+    "answers": [
+      "Scorpions",
+      "Van Halen",
+      "Aerosmith",
+      "Kiss"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kiss — The song incorporates disco influences."
+  },
+  {
+    "id": "music_0007",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded Purple Rain?",
+    "answers": [
+      "George Michael",
+      "Michael Jackson",
+      "Prince",
+      "David Bowie"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Prince — The song shares its title with a 1984 film and its soundtrack."
+  },
+  {
+    "id": "music_0008",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which musician is associated with the song Three Little Birds?",
+    "answers": [
+      "Peter Gabriel",
+      "Stevie Wonder",
+      "Jimmy Cliff",
+      "Bob Marley"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "It appeared on Bob Marley and the Wailers' Exodus."
+  },
+  {
+    "id": "music_0009",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded the song We Are Family?",
+    "answers": [
+      "The Supremes",
+      "The Pointer Sisters",
+      "Sister Sledge",
+      "TLC"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sister Sledge — Nile Rodgers and Bernard Edwards wrote the song."
+  },
+  {
+    "id": "music_0010",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Don't Stop Believin'?",
+    "answers": [
+      "Foreigner",
+      "Boston",
+      "Journey",
+      "Toto"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Journey’s Don't Stop Believin' appeared on Escape."
+  },
+  {
+    "id": "music_0011",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which boy band did Ricky Martin join before his solo career?",
+    "answers": [
+      "Take That",
+      "Menudo",
+      "NSYNC",
+      "Backstreet Boys"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ricky Martin was a member of Menudo before his solo career."
+  },
+  {
+    "id": "music_0012",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Another Brick in the Wall, Part 2?",
+    "answers": [
+      "Led Zeppelin",
+      "Yes",
+      "Pink Floyd",
+      "Genesis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pink Floyd’s Another Brick in the Wall, Part 2 appeared on The Wall."
+  },
+  {
+    "id": "music_0013",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Beautiful in 2002?",
+    "answers": [
+      "Christina Aguilera",
+      "Pink",
+      "Jessica Simpson",
+      "Britney Spears"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Christina Aguilera — Linda Perry wrote the song."
+  },
+  {
+    "id": "music_0014",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang the 1980 hit 9 to 5?",
+    "answers": [
+      "Tina Turner",
+      "Dolly Parton",
+      "Diana Ross",
+      "Cher"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Dolly Parton — The song was written for the film of the same name."
+  },
+  {
+    "id": "music_0015",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is traditionally associated with Scottish pipe bands?",
+    "answers": [
+      "Mandolin",
+      "Banjo",
+      "Bagpipes",
+      "Maracas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bagpipes use a bag to supply air to their pipes."
+  },
+  {
+    "id": "music_0016",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Call Me Maybe?",
+    "answers": [
+      "Selena Gomez",
+      "Katy Perry",
+      "Taylor Swift",
+      "Carly Rae Jepsen"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Carly Rae Jepsen’s Call Me Maybe appeared on her album Kiss."
+  },
+  {
+    "id": "music_0017",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang Waka Waka (This Time for Africa)?",
+    "answers": [
+      "Jennifer Lopez",
+      "Gloria Estefan",
+      "Rihanna",
+      "Shakira"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Shakira — The song was the official anthem of the 2010 FIFA World Cup."
+  },
+  {
+    "id": "music_0018",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang the song You're Beautiful?",
+    "answers": [
+      "Ed Sheeran",
+      "James Blunt",
+      "Robbie Williams",
+      "Sam Smith"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "James Blunt’s You're Beautiful appeared on Back to Bedlam."
+  },
+  {
+    "id": "music_0019",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded the song Believe in 1998?",
+    "answers": [
+      "Madonna",
+      "Cher",
+      "Tina Turner",
+      "Janet Jackson"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Cher — The recording famously uses Auto-Tune as an audible effect."
+  },
+  {
+    "id": "music_0020",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer is nicknamed The Boss?",
+    "answers": [
+      "Bruce Springsteen",
+      "Billy Joel",
+      "Tom Petty",
+      "Bob Dylan"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bruce Springsteen — Springsteen has frequently performed with the E Street Band."
+  },
+  {
+    "id": "music_0021",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song All of Me in 2013?",
+    "answers": [
+      "John Legend",
+      "Chris Brown",
+      "Ne-Yo",
+      "Usher"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "John Legend’s All of Me appeared on Love in the Future."
+  },
+  {
+    "id": "music_0022",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song Africa?",
+    "answers": [
+      "Journey",
+      "Toto",
+      "Kansas",
+      "Foreigner"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Africa appeared on Toto IV."
+  },
+  {
+    "id": "music_0023",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is a large member of the violin family played seated with an endpin?",
+    "answers": [
+      "Cello",
+      "Viola",
+      "Mandolin",
+      "Trumpet"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The cello normally has four strings."
+  },
+  {
+    "id": "music_0024",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Smells Like Teen Spirit?",
+    "answers": [
+      "Green Day",
+      "Pearl Jam",
+      "Radiohead",
+      "Nirvana"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Nirvana’s Smells Like Teen Spirit opens the album Nevermind."
+  },
+  {
+    "id": "music_0025",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded Lose Yourself?",
+    "answers": [
+      "Drake",
+      "Eminem",
+      "Nas",
+      "Jay-Z"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Eminem’s Lose Yourself was featured in 8 Mile."
+  },
+  {
+    "id": "music_0026",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band released the song Numb in 2003?",
+    "answers": [
+      "Linkin Park",
+      "Slipknot",
+      "Foo Fighters",
+      "Korn"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Linkin Park’s Numb closes the album Meteora."
+  },
+  {
+    "id": "music_0027",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded Someone Like You?",
+    "answers": [
+      "Adele",
+      "Dido",
+      "Sia",
+      "Leona Lewis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Adele’s Someone Like You appeared on 21."
+  },
+  {
+    "id": "music_0028",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang the 2013 hit Roar?",
+    "answers": [
+      "Sia",
+      "Adele",
+      "Rihanna",
+      "Katy Perry"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Katy Perry — Roar appeared on Prism."
+  },
+  {
+    "id": "music_0029",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded the song Y.M.C.A.?",
+    "answers": [
+      "Kool & the Gang",
+      "Earth, Wind & Fire",
+      "Boney M.",
+      "Village People"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Village People — The song inspired a dance in which people form letters with their arms."
+  },
+  {
+    "id": "music_0030",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song Another One Bites the Dust?",
+    "answers": [
+      "Aerosmith",
+      "The Rolling Stones",
+      "Kiss",
+      "Queen"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Queen — Bassist John Deacon wrote the song."
+  },
+  {
+    "id": "music_0031",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded Sorry in 2015?",
+    "answers": [
+      "Ed Sheeran",
+      "Justin Bieber",
+      "The Weeknd",
+      "Bruno Mars"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Justin Bieber’s Sorry appeared on Purpose."
+  },
+  {
+    "id": "music_0032",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song We Are the Champions?",
+    "answers": [
+      "Queen",
+      "AC/DC",
+      "Bon Jovi",
+      "U2"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Queen — The song was released in 1977 and became a sporting anthem."
+  },
+  {
+    "id": "music_0033",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang the 2014 hit Shake It Off?",
+    "answers": [
+      "Miley Cyrus",
+      "Ariana Grande",
+      "Demi Lovato",
+      "Taylor Swift"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Taylor Swift — The song was released in August 2014."
+  },
+  {
+    "id": "music_0034",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who released the album 1989?",
+    "answers": [
+      "Katy Perry",
+      "Taylor Swift",
+      "Miley Cyrus",
+      "Adele"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Taylor Swift named the album after her birth year."
+  },
+  {
+    "id": "music_0035",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the song Levitating?",
+    "answers": [
+      "Ariana Grande",
+      "Dua Lipa",
+      "Rihanna",
+      "Doja Cat"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Dua Lipa — The song blends pop with disco influences."
+  },
+  {
+    "id": "music_0036",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded Piano Man?",
+    "answers": [
+      "James Taylor",
+      "Bruce Springsteen",
+      "Billy Joel",
+      "Elton John"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Billy Joel — The song draws on Joel's experience playing in a bar."
+  },
+  {
+    "id": "music_0037",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "What is a group of four musicians called?",
+    "answers": [
+      "Trio",
+      "Quintet",
+      "Quartet",
+      "Duet"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Quartet — The prefix quart- refers to four."
+  },
+  {
+    "id": "music_0038",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band featured John Lennon and Paul McCartney?",
+    "answers": [
+      "The Who",
+      "The Kinks",
+      "The Rolling Stones",
+      "The Beatles"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Beatles — The group formed in Liverpool."
+  },
+  {
+    "id": "music_0039",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who released the 1982 album Thriller?",
+    "answers": [
+      "Michael Jackson",
+      "Stevie Wonder",
+      "Lionel Richie",
+      "Prince"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Michael Jackson — Thriller was released in 1982."
+  },
+  {
+    "id": "music_0040",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song Basket Case?",
+    "answers": [
+      "Sum 41",
+      "Blink-182",
+      "Weezer",
+      "Green Day"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Green Day’s Basket Case appeared on Dookie."
+  },
+  {
+    "id": "music_0041",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the song Stronger in 2007?",
+    "answers": [
+      "Eminem",
+      "Kanye West",
+      "Lil Wayne",
+      "Jay-Z"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kanye West — It incorporates a sample from Daft Punk."
+  },
+  {
+    "id": "music_0042",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded the song I Will Always Love You for The Bodyguard?",
+    "answers": [
+      "Toni Braxton",
+      "Céline Dion",
+      "Mariah Carey",
+      "Whitney Houston"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Whitney Houston — The song was written and first recorded by Dolly Parton."
+  },
+  {
+    "id": "music_0043",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song Enter Sandman?",
+    "answers": [
+      "Metallica",
+      "Slayer",
+      "Anthrax",
+      "Megadeth"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The song opens Metallica's self-titled 1991 album."
+  },
+  {
+    "id": "music_0044",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who was the lead singer of Queen during its classic era?",
+    "answers": [
+      "Freddie Mercury",
+      "Mick Jagger",
+      "David Bowie",
+      "Elton John"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Freddie Mercury — Mercury was also a pianist and songwriter."
+  },
+  {
+    "id": "music_0045",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded My Heart Will Go On?",
+    "answers": [
+      "Céline Dion",
+      "Mariah Carey",
+      "Whitney Houston",
+      "Toni Braxton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Céline Dion’s My Heart Will Go On was featured in Titanic."
+  },
+  {
+    "id": "music_0046",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is typically played with two brushes or sticks in jazz?",
+    "answers": [
+      "Drums",
+      "Harp",
+      "Bassoon",
+      "Oboe"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wire brushes produce a softer sound than many drumsticks."
+  },
+  {
+    "id": "music_0047",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the 2002 song Complicated?",
+    "answers": [
+      "Hilary Duff",
+      "Pink",
+      "Avril Lavigne",
+      "Kelly Clarkson"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Avril Lavigne — It was her debut single."
+  },
+  {
+    "id": "music_0048",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded the song Survivor in 2001?",
+    "answers": [
+      "TLC",
+      "Spice Girls",
+      "Destiny's Child",
+      "En Vogue"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Destiny's Child’s Survivor is the title track of their third studio album."
+  },
+  {
+    "id": "music_0049",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the 2004 song American Idiot?",
+    "answers": [
+      "Blink-182",
+      "Sum 41",
+      "Green Day",
+      "The Offspring"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Green Day’s American Idiot is the title track of a rock opera album."
+  },
+  {
+    "id": "music_0050",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band released the song With or Without You?",
+    "answers": [
+      "INXS",
+      "The Police",
+      "R.E.M.",
+      "U2"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "U2’s With or Without You appeared on The Joshua Tree."
+  },
+  {
+    "id": "music_0051",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Respect in 1967?",
+    "answers": [
+      "Etta James",
+      "Nina Simone",
+      "Diana Ross",
+      "Aretha Franklin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Aretha Franklin — Otis Redding wrote and originally recorded the song."
+  },
+  {
+    "id": "music_0052",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded Waterfalls?",
+    "answers": [
+      "Spice Girls",
+      "Destiny's Child",
+      "En Vogue",
+      "TLC"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "TLC’s Waterfalls appeared on CrazySexyCool."
+  },
+  {
+    "id": "music_0053",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which percussion instrument consists of a bent metal rod with three sides and an open corner?",
+    "answers": [
+      "Tambourine",
+      "Triangle",
+      "Gong",
+      "Castanets"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A triangle is an unpitched percussion instrument in typical orchestral use."
+  },
+  {
+    "id": "music_0054",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded Havana featuring Young Thug?",
+    "answers": [
+      "Ariana Grande",
+      "Selena Gomez",
+      "Dua Lipa",
+      "Camila Cabello"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Camila Cabello’s Havana appeared on Camila."
+  },
+  {
+    "id": "music_0055",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist sang Hound Dog in a famous 1956 recording?",
+    "answers": [
+      "Buddy Holly",
+      "Chuck Berry",
+      "Elvis Presley",
+      "Little Richard"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Elvis Presley — Big Mama Thornton recorded the song earlier."
+  },
+  {
+    "id": "music_0056",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer released Firework?",
+    "answers": [
+      "Lady Gaga",
+      "Katy Perry",
+      "Selena Gomez",
+      "Pink"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Katy Perry’s Firework appeared on Teenage Dream."
+  },
+  {
+    "id": "music_0057",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang the song Single Ladies (Put a Ring on It)?",
+    "answers": [
+      "Kesha",
+      "Beyoncé",
+      "Rihanna",
+      "Alicia Keys"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Beyoncé’s Single Ladies (Put a Ring on It) was released in 2008."
+  },
+  {
+    "id": "music_0058",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Livin' on a Prayer?",
+    "answers": [
+      "Bon Jovi",
+      "Def Leppard",
+      "Europe",
+      "Scorpions"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bon Jovi’s Livin' on a Prayer appeared on Slippery When Wet."
+  },
+  {
+    "id": "music_0059",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded the song Drivers License?",
+    "answers": [
+      "Sabrina Carpenter",
+      "Olivia Rodrigo",
+      "Billie Eilish",
+      "Lorde"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Olivia Rodrigo’s Drivers License was the lead single from Sour."
+  },
+  {
+    "id": "music_0060",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which electronic duo released the song One More Time in 2000?",
+    "answers": [
+      "Air",
+      "Justice",
+      "The Chemical Brothers",
+      "Daft Punk"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Daft Punk’s One More Time opens the album Discovery."
+  },
+  {
+    "id": "music_0061",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Born This Way?",
+    "answers": [
+      "Kylie Minogue",
+      "Kesha",
+      "Lady Gaga",
+      "Madonna"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lady Gaga’s Born This Way is the title track of her 2011 album."
+  },
+  {
+    "id": "music_0062",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer released the album Rated R in 2009?",
+    "answers": [
+      "Rihanna",
+      "Alicia Keys",
+      "Adele",
+      "Beyoncé"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Rihanna — The album includes the single Russian Roulette."
+  },
+  {
+    "id": "music_0063",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument has black and white keys and strings struck by hammers?",
+    "answers": [
+      "Clarinet",
+      "Piano",
+      "Trumpet",
+      "Harp"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A piano produces sound when its hammers strike strings."
+  },
+  {
+    "id": "music_0064",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument uses a bow and usually has four strings?",
+    "answers": [
+      "Tuba",
+      "Xylophone",
+      "Accordion",
+      "Violin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A violin is tuned in fifths."
+  },
+  {
+    "id": "music_0065",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded Shape of You?",
+    "answers": [
+      "Justin Bieber",
+      "Harry Styles",
+      "Shawn Mendes",
+      "Ed Sheeran"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Ed Sheeran’s Shape of You appeared on Divide."
+  },
+  {
+    "id": "music_0066",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song I Still Haven't Found What I'm Looking For?",
+    "answers": [
+      "Coldplay",
+      "U2",
+      "R.E.M.",
+      "The Police"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "U2’s I Still Haven't Found What I'm Looking For appeared on The Joshua Tree."
+  },
+  {
+    "id": "music_0067",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang Material Girl?",
+    "answers": [
+      "Madonna",
+      "Cher",
+      "Tina Turner",
+      "Cyndi Lauper"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Madonna’s Material Girl appeared on Like a Virgin."
+  },
+  {
+    "id": "music_0068",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is played by blowing across a mouth hole in its standard concert form?",
+    "answers": [
+      "Violin",
+      "Flute",
+      "Guitar",
+      "Timpani"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The concert flute is a woodwind instrument."
+  },
+  {
+    "id": "music_0069",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the 2012 hit Gangnam Style?",
+    "answers": [
+      "G-Dragon",
+      "Rain",
+      "Jungkook",
+      "Psy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Psy — The song takes its name from a district of Seoul."
+  },
+  {
+    "id": "music_0070",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Thunderstruck?",
+    "answers": [
+      "AC/DC",
+      "Deep Purple",
+      "Iron Maiden",
+      "Metallica"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "AC/DC’s Thunderstruck opens The Razors Edge."
+  },
+  {
+    "id": "music_0071",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which term describes a performance by one musician alone?",
+    "answers": [
+      "Chorus",
+      "Quartet",
+      "Solo",
+      "Duet"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A solo features a single performer or featured musical part."
+  },
+  {
+    "id": "music_0072",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song Creep in 1992?",
+    "answers": [
+      "Radiohead",
+      "Oasis",
+      "Nirvana",
+      "Blur"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Radiohead’s Creep appeared on Pablo Honey."
+  },
+  {
+    "id": "music_0073",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the song Hello in 2015?",
+    "answers": [
+      "Adele",
+      "Katy Perry",
+      "Taylor Swift",
+      "Beyoncé"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Adele — Hello was the lead single from 25."
+  },
+  {
+    "id": "music_0074",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the 1983 song Girls Just Want to Have Fun?",
+    "answers": [
+      "Cyndi Lauper",
+      "Madonna",
+      "Blondie",
+      "Pat Benatar"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cyndi Lauper’s Girls Just Want to Have Fun appeared on She's So Unusual."
+  },
+  {
+    "id": "music_0075",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Uptown Girl in 1983?",
+    "answers": [
+      "Elton John",
+      "Billy Joel",
+      "Sting",
+      "Phil Collins"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Billy Joel’s Uptown Girl appeared on An Innocent Man."
+  },
+  {
+    "id": "music_0076",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Angels in 1997?",
+    "answers": [
+      "Robbie Williams",
+      "George Michael",
+      "Gary Barlow",
+      "Ronan Keating"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Robbie Williams’ Angels appeared on Life thru a Lens."
+  },
+  {
+    "id": "music_0077",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which brass instrument is best known for its long sliding tube?",
+    "answers": [
+      "Harmonica",
+      "Trombone",
+      "Trumpet",
+      "Clarinet"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Trombone — Moving the slide changes the length of the air column."
+  },
+  {
+    "id": "music_0078",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded Umbrella with Jay-Z?",
+    "answers": [
+      "Sia",
+      "Beyoncé",
+      "Rihanna",
+      "Adele"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rihanna — Umbrella appeared on Good Girl Gone Bad."
+  },
+  {
+    "id": "music_0079",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is held near the mouth and played by blowing or drawing air through holes?",
+    "answers": [
+      "Harmonica",
+      "Mandolin",
+      "Cymbal",
+      "Triangle"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Harmonica — Air passing over reeds produces the notes."
+  },
+  {
+    "id": "music_0080",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded Wannabe?",
+    "answers": [
+      "TLC",
+      "Destiny's Child",
+      "Little Mix",
+      "Spice Girls"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Spice Girls — Wannabe was the group's debut single."
+  },
+  {
+    "id": "music_0081",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Imagine in 1971?",
+    "answers": [
+      "George Harrison",
+      "Paul McCartney",
+      "John Lennon",
+      "Ringo Starr"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "John Lennon — Imagine is the title track of Lennon's 1971 album."
+  },
+  {
+    "id": "music_0082",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is associated with a DJ scratching records?",
+    "answers": [
+      "Harmonica",
+      "Marimba",
+      "Accordion",
+      "Turntable"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Turntable — Scratching involves moving a record back and forth under a stylus."
+  },
+  {
+    "id": "music_0083",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded the 2016 hit Cheap Thrills?",
+    "answers": [
+      "Sia",
+      "Pink",
+      "Lorde",
+      "Adele"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sia’s Cheap Thrills appeared on This Is Acting."
+  },
+  {
+    "id": "music_0084",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded Bad Romance?",
+    "answers": [
+      "Lady Gaga",
+      "Katy Perry",
+      "Dua Lipa",
+      "Ariana Grande"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lady Gaga’s Bad Romance appeared on The Fame Monster."
+  },
+  {
+    "id": "music_0085",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang Rocket Man?",
+    "answers": [
+      "Rod Stewart",
+      "Paul Simon",
+      "Billy Joel",
+      "Elton John"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Elton John — Bernie Taupin wrote the lyrics."
+  },
+  {
+    "id": "music_0086",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Hotel California?",
+    "answers": [
+      "Fleetwood Mac",
+      "Journey",
+      "Boston",
+      "Eagles"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Eagles — The song is the title track of the band’s 1976 album."
+  },
+  {
+    "id": "music_0087",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded the song Chandelier?",
+    "answers": [
+      "Ellie Goulding",
+      "Lorde",
+      "Lana Del Rey",
+      "Sia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Sia’s Chandelier appeared on 1000 Forms of Fear."
+  },
+  {
+    "id": "music_0088",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the song Espresso in 2024?",
+    "answers": [
+      "Sabrina Carpenter",
+      "Dua Lipa",
+      "Ariana Grande",
+      "Olivia Rodrigo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sabrina Carpenter’s Espresso appeared on Short n' Sweet."
+  },
+  {
+    "id": "music_0089",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Californication?",
+    "answers": [
+      "Red Hot Chili Peppers",
+      "Green Day",
+      "The Offspring",
+      "Blink-182"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Red Hot Chili Peppers — The song is the title track of the band’s 1999 album."
+  },
+  {
+    "id": "music_0090",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song Boulevard of Broken Dreams?",
+    "answers": [
+      "Paramore",
+      "My Chemical Romance",
+      "Green Day",
+      "Fall Out Boy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Green Day’s Boulevard of Broken Dreams appeared on American Idiot."
+  },
+  {
+    "id": "music_0091",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument typically has six strings in its standard form?",
+    "answers": [
+      "Violin",
+      "Flute",
+      "Guitar",
+      "Trumpet"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A standard guitar is usually tuned E A D G B E."
+  },
+  {
+    "id": "music_0092",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded We Will Rock You?",
+    "answers": [
+      "The Who",
+      "Queen",
+      "Kiss",
+      "AC/DC"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Queen — The song features a distinctive stomp-stomp-clap rhythm."
+  },
+  {
+    "id": "music_0093",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded Halo?",
+    "answers": [
+      "Kelly Clarkson",
+      "Alicia Keys",
+      "Rihanna",
+      "Beyoncé"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Beyoncé’s Halo appeared on I Am... Sasha Fierce."
+  },
+  {
+    "id": "music_0094",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded I Want It That Way?",
+    "answers": [
+      "Westlife",
+      "NSYNC",
+      "Backstreet Boys",
+      "Take That"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Backstreet Boys — The song appeared on Millennium in 1999."
+  },
+  {
+    "id": "music_0095",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Bohemian Rhapsody?",
+    "answers": [
+      "The Beatles",
+      "Queen",
+      "Oasis",
+      "ABBA"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Queen’s Bohemian Rhapsody appeared on A Night at the Opera in 1975."
+  },
+  {
+    "id": "music_0096",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded Blinding Lights?",
+    "answers": [
+      "Usher",
+      "Post Malone",
+      "Drake",
+      "The Weeknd"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Weeknd’s Blinding Lights appeared on After Hours."
+  },
+  {
+    "id": "music_0097",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded the song Bad Guy?",
+    "answers": [
+      "Lorde",
+      "Olivia Rodrigo",
+      "Billie Eilish",
+      "Halsey"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Billie Eilish’s Bad Guy appeared on When We All Fall Asleep, Where Do We Go?"
+  },
+  {
+    "id": "music_0098",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang the song New Rules?",
+    "answers": [
+      "Rita Ora",
+      "Dua Lipa",
+      "Camila Cabello",
+      "Ariana Grande"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Dua Lipa’s New Rules appeared on her debut studio album."
+  },
+  {
+    "id": "music_0099",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer is known for Rolling in the Deep?",
+    "answers": [
+      "Beyoncé",
+      "Adele",
+      "Rihanna",
+      "Pink"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The song opens Adele's album 21."
+  },
+  {
+    "id": "music_0100",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is associated with a drum kit?",
+    "answers": [
+      "Snare drum",
+      "Oboe",
+      "Cello",
+      "Harp"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The snare drum uses wires that vibrate against its lower head."
+  },
+  {
+    "id": "music_0101",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Every Breath You Take?",
+    "answers": [
+      "Dire Straits",
+      "The Police",
+      "The Cure",
+      "The Smiths"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Police — Sting wrote the song."
+  },
+  {
+    "id": "music_0102",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded the song Hips Don't Lie with Wyclef Jean?",
+    "answers": [
+      "Christina Aguilera",
+      "Shakira",
+      "Rihanna",
+      "Jennifer Lopez"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Shakira’s Hips Don't Lie was released in 2006."
+  },
+  {
+    "id": "music_0103",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which musical instrument has pedals and many strings plucked by hand?",
+    "answers": [
+      "Maracas",
+      "Trombone",
+      "Concert harp",
+      "Recorder"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Concert harp — Its pedals allow the player to change string pitches."
+  },
+  {
+    "id": "music_0104",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Sweet Child o' Mine?",
+    "answers": [
+      "Aerosmith",
+      "Metallica",
+      "Bon Jovi",
+      "Guns N' Roses"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Guns N' Roses — The song appeared on Appetite for Destruction."
+  },
+  {
+    "id": "music_0105",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the album Future Nostalgia?",
+    "answers": [
+      "Ariana Grande",
+      "Billie Eilish",
+      "Dua Lipa",
+      "Selena Gomez"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dua Lipa — The album includes disco-influenced pop music."
+  },
+  {
+    "id": "music_0106",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which Swedish group sang Dancing Queen?",
+    "answers": [
+      "Ace of Base",
+      "ABBA",
+      "Roxette",
+      "Europe"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "ABBA’s Dancing Queen was released in 1976."
+  },
+  {
+    "id": "music_0107",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the song Toxic?",
+    "answers": [
+      "Gwen Stefani",
+      "Christina Aguilera",
+      "Britney Spears",
+      "Pink"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Britney Spears — The song appeared on In the Zone."
+  },
+  {
+    "id": "music_0108",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who recorded the song Superstition in 1972?",
+    "answers": [
+      "Al Green",
+      "Marvin Gaye",
+      "Stevie Wonder",
+      "James Brown"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Stevie Wonder — The song features a distinctive clavinet riff."
+  },
+  {
+    "id": "music_0109",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song The Final Countdown?",
+    "answers": [
+      "Boston",
+      "Survivor",
+      "Europe",
+      "Queen"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Europe — The Swedish band's song was released in 1986."
+  },
+  {
+    "id": "music_0110",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded the song Eye of the Tiger?",
+    "answers": [
+      "Foreigner",
+      "Toto",
+      "Survivor",
+      "Journey"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Survivor — The song was written for Rocky III."
+  },
+  {
+    "id": "music_0111",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang Like a Virgin?",
+    "answers": [
+      "Madonna",
+      "Cher",
+      "Cyndi Lauper",
+      "Whitney Houston"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Madonna — The song was the title track of her 1984 album."
+  },
+  {
+    "id": "music_0112",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer recorded Flowers in 2023?",
+    "answers": [
+      "Billie Eilish",
+      "Selena Gomez",
+      "Dua Lipa",
+      "Miley Cyrus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Miley Cyrus’s Flowers appeared on Endless Summer Vacation."
+  },
+  {
+    "id": "music_0113",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band recorded Yellow?",
+    "answers": [
+      "Snow Patrol",
+      "Coldplay",
+      "Keane",
+      "Muse"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Coldplay — Yellow appeared on Parachutes."
+  },
+  {
+    "id": "music_0114",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument is often played with a pair of sticks and has wooden bars?",
+    "answers": [
+      "Xylophone",
+      "Tuba",
+      "Harp",
+      "Saxophone"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Xylophone — Its bars are arranged to produce different pitches."
+  },
+  {
+    "id": "music_0115",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded the song Mamma Mia?",
+    "answers": [
+      "Ace of Base",
+      "ABBA",
+      "Bee Gees",
+      "Boney M."
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "ABBA — The song later inspired the title of a stage musical."
+  },
+  {
+    "id": "music_0116",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded Stayin' Alive?",
+    "answers": [
+      "Boney M.",
+      "ABBA",
+      "Bee Gees",
+      "Village People"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bee Gees — The song featured in the film Saturday Night Fever."
+  },
+  {
+    "id": "music_0117",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist recorded the song As It Was?",
+    "answers": [
+      "Shawn Mendes",
+      "Harry Styles",
+      "Niall Horan",
+      "Justin Bieber"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Harry Styles’s As It Was appeared on Harry's House."
+  },
+  {
+    "id": "music_0118",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band sang Wonderwall?",
+    "answers": [
+      "Coldplay",
+      "Blur",
+      "Oasis",
+      "The Verve"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Oasis — The song appeared on (What’s the Story) Morning Glory?"
+  },
+  {
+    "id": "music_0119",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group recorded the song Dynamite in 2020?",
+    "answers": [
+      "BTS",
+      "Blackpink",
+      "Twice",
+      "EXO"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "BTS — Dynamite was recorded in English."
+  },
+  {
+    "id": "music_0120",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Who sang Jolene?",
+    "answers": [
+      "Shania Twain",
+      "Cher",
+      "Dolly Parton",
+      "Carole King"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dolly Parton — Parton wrote and recorded the song."
+  },
+  {
+    "id": "music_0121",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which musical accidental normally lowers a natural note by a semitone?",
+    "answers": [
+      "Flat",
+      "Natural",
+      "Accent",
+      "Sharp"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A flat can also appear in a key signature."
+  },
+  {
+    "id": "music_0122",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist or group released the album The College Dropout?",
+    "answers": [
+      "Drake",
+      "Jay-Z",
+      "Nas",
+      "Kanye West"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kanye West — It was West's debut studio album."
+  },
+  {
+    "id": "music_0123",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which musician is associated with the song Johnny B. Goode?",
+    "answers": [
+      "Chuck Berry",
+      "Jerry Lee Lewis",
+      "Fats Domino",
+      "Little Richard"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Chuck Berry’s Johnny B. Goode was released in 1958."
+  },
+  {
+    "id": "music_0124",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band featured brothers Angus and Malcolm Young?",
+    "answers": [
+      "INXS",
+      "Silverchair",
+      "Midnight Oil",
+      "AC/DC"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "AC/DC — The brothers were born in Scotland and grew up in Australia."
+  },
+  {
+    "id": "music_0125",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released OK Computer, featuring Paranoid Android?",
+    "answers": [
+      "Blur",
+      "Radiohead",
+      "Oasis",
+      "Pulp"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Radiohead — The album was released in 1997."
+  },
+  {
+    "id": "music_0126",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist performed the winning Eurovision song Fairytale in 2009?",
+    "answers": [
+      "Alexander Rybak",
+      "Eric Saade",
+      "Måns Zelmerlöw",
+      "Dima Bilan"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Alexander Rybak — Rybak represented Norway and played violin."
+  },
+  {
+    "id": "music_0127",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer released the visual album Lemonade in 2016?",
+    "answers": [
+      "Alicia Keys",
+      "Beyoncé",
+      "Rihanna",
+      "Solange"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Beyoncé — The album was accompanied by a film."
+  },
+  {
+    "id": "music_0128",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which guitarist leads the Latin rock band known for Black Magic Woman?",
+    "answers": [
+      "Eric Clapton",
+      "Carlos Santana",
+      "Jeff Beck",
+      "Jimmy Page"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Carlos Santana — The band blends rock with Latin musical influences."
+  },
+  {
+    "id": "music_0129",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which Swedish DJ released Wake Me Up in 2013?",
+    "answers": [
+      "Alesso",
+      "Avicii",
+      "Kygo",
+      "David Guetta"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Avicii — The track blends electronic dance music with acoustic guitar."
+  },
+  {
+    "id": "music_0130",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which composer wrote Clair de lune as part of Suite bergamasque?",
+    "answers": [
+      "Claude Debussy",
+      "Gabriel Fauré",
+      "Maurice Ravel",
+      "Erik Satie"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Claude Debussy — Its title means moonlight in French."
+  },
+  {
+    "id": "music_0131",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist or group released the album Back in Black?",
+    "answers": [
+      "Kiss",
+      "Judas Priest",
+      "Metallica",
+      "AC/DC"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "AC/DC — The album was released in 1980."
+  },
+  {
+    "id": "music_0132",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer features on Mark Ronson's Uptown Funk?",
+    "answers": [
+      "Justin Timberlake",
+      "Bruno Mars",
+      "Usher",
+      "Pharrell Williams"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bruno Mars — The track won Record of the Year at the 2016 Grammy Awards."
+  },
+  {
+    "id": "music_0133",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which rapper released To Pimp a Butterfly in 2015?",
+    "answers": [
+      "J. Cole",
+      "Tyler, the Creator",
+      "Kendrick Lamar",
+      "Drake"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Kendrick Lamar — It draws on jazz, funk and spoken word."
+  },
+  {
+    "id": "music_0134",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released Pet Sounds, featuring God Only Knows?",
+    "answers": [
+      "The Beach Boys",
+      "The Byrds",
+      "The Monkees",
+      "The Beatles"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Beach Boys — Brian Wilson was its principal producer."
+  },
+  {
+    "id": "music_0135",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist or group released the album Bridge over Troubled Water?",
+    "answers": [
+      "The Beach Boys",
+      "Simon & Garfunkel",
+      "The Everly Brothers",
+      "The Byrds"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Simon & Garfunkel — It was the duo's final studio album before their original breakup."
+  },
+  {
+    "id": "music_0136",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released Radioactive and Believer?",
+    "answers": [
+      "OneRepublic",
+      "Maroon 5",
+      "Coldplay",
+      "Imagine Dragons"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Imagine Dragons formed in Las Vegas, Nevada."
+  },
+  {
+    "id": "music_0137",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which country did Lordi represent at Eurovision in 2006?",
+    "answers": [
+      "Sweden",
+      "Finland",
+      "Iceland",
+      "Norway"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Finland — The band won with Hard Rock Hallelujah."
+  },
+  {
+    "id": "music_0138",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer performed the title song of the Bond film Skyfall?",
+    "answers": [
+      "Adele",
+      "Madonna",
+      "Billie Eilish",
+      "Sam Smith"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Adele — The song won the Academy Award for Best Original Song."
+  },
+  {
+    "id": "music_0139",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer released the 1984 album Born in the U.S.A.?",
+    "answers": [
+      "Bruce Springsteen",
+      "John Mellencamp",
+      "Bob Dylan",
+      "Tom Petty"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bruce Springsteen — The album Born in the U.S.A. was released in 1984."
+  },
+  {
+    "id": "music_0140",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band debuted with Definitely Maybe in 1994?",
+    "answers": [
+      "Blur",
+      "Pulp",
+      "Suede",
+      "Oasis"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Oasis — The album includes the single Supersonic."
+  },
+  {
+    "id": "music_0141",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which musician played lead guitar in Led Zeppelin?",
+    "answers": [
+      "David Gilmour",
+      "Eric Clapton",
+      "Pete Townshend",
+      "Jimmy Page"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jimmy Page — Page previously played in the Yardbirds."
+  },
+  {
+    "id": "music_0142",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which country is the band a-ha from?",
+    "answers": [
+      "Norway",
+      "Denmark",
+      "Sweden",
+      "Iceland"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Norway — The trio recorded Take On Me."
+  },
+  {
+    "id": "music_0143",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which musician founded Foo Fighters after playing drums in Nirvana?",
+    "answers": [
+      "Pat Smear",
+      "Krist Novoselic",
+      "Dave Grohl",
+      "Taylor Hawkins"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dave Grohl — Grohl recorded most of the instruments on the first Foo Fighters album himself."
+  },
+  {
+    "id": "music_0144",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which group featured brothers Barry, Robin and Maurice Gibb?",
+    "answers": [
+      "The Kinks",
+      "The Beach Boys",
+      "The Jackson 5",
+      "Bee Gees"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bee Gees — The brothers wrote many songs for other artists as well."
+  },
+  {
+    "id": "music_0145",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which composer wrote The Four Seasons?",
+    "answers": [
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Arcangelo Corelli",
+      "Antonio Vivaldi"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Antonio Vivaldi — The work consists of four violin concertos."
+  },
+  {
+    "id": "music_0146",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which singer released 7 Rings in 2019?",
+    "answers": [
+      "Ariana Grande",
+      "Selena Gomez",
+      "Demi Lovato",
+      "Dua Lipa"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ariana Grande's 7 Rings borrows its melody from My Favorite Things from The Sound of Music."
+  },
+  {
+    "id": "music_0147",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which instrument did jazz musician Miles Davis play?",
+    "answers": [
+      "Tenor saxophone",
+      "Trumpet",
+      "Double bass",
+      "Piano"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Trumpet — Davis helped shape several developments in modern jazz, including cool jazz."
+  },
+  {
+    "id": "music_0148",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which DJ released the song Titanium featuring Sia?",
+    "answers": [
+      "Calvin Harris",
+      "Tiësto",
+      "Martin Garrix",
+      "David Guetta"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "David Guetta and Sia also collaborated on the hit She Wolf (Falling to Pieces)."
+  },
+  {
+    "id": "music_0149",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist or group released the album In Rainbows?",
+    "answers": [
+      "Radiohead",
+      "Keane",
+      "Muse",
+      "Coldplay"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Radiohead — It was initially offered as a pay-what-you-want download in 2007."
+  },
+  {
+    "id": "music_0150",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which group featured Debbie Harry as lead singer?",
+    "answers": [
+      "Blondie",
+      "The Pretenders",
+      "The Go-Go's",
+      "The Bangles"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Blondie emerged from New York's punk and new wave scene."
+  },
+  {
+    "id": "music_0151",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which brass instrument is normally the lowest-pitched in a standard symphony orchestra?",
+    "answers": [
+      "French horn",
+      "Trumpet",
+      "Tuba",
+      "Cornet"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tuba — Its long tubing helps produce low notes."
+  },
+  {
+    "id": "music_0152",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which instrument did Adolphe Sax invent?",
+    "answers": [
+      "Saxophone",
+      "Clarinet",
+      "Oboe",
+      "Trumpet"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Saxophone — The instrument uses a single reed despite its typically metal body."
+  },
+  {
+    "id": "music_0153",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which country is the band INXS from?",
+    "answers": [
+      "Australia",
+      "Ireland",
+      "New Zealand",
+      "Canada"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Australia — The band's classic lineup featured Michael Hutchence on vocals."
+  },
+  {
+    "id": "music_0154",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which Scottish DJ released Summer in 2014?",
+    "answers": [
+      "Calvin Harris",
+      "Avicii",
+      "Alesso",
+      "Zedd"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Calvin Harris sang the vocals himself on Summer."
+  },
+  {
+    "id": "music_0155",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist released Circles in 2019?",
+    "answers": [
+      "Drake",
+      "The Weeknd",
+      "Travis Scott",
+      "Post Malone"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Post Malone's Circles appeared on his album Hollywood's Bleeding."
+  },
+  {
+    "id": "music_0156",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released the concept album The Black Parade?",
+    "answers": [
+      "Fall Out Boy",
+      "Paramore",
+      "My Chemical Romance",
+      "Panic! at the Disco"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "My Chemical Romance — The album follows a concept centred on a dying patient."
+  },
+  {
+    "id": "music_0157",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which rapper released Hotline Bling in 2015?",
+    "answers": [
+      "Kendrick Lamar",
+      "Drake",
+      "J. Cole",
+      "Lil Wayne"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Drake appeared in the Canadian TV series Degrassi: The Next Generation before becoming a rap superstar."
+  },
+  {
+    "id": "music_0158",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which artist won Eurovision in 2012 with Euphoria?",
+    "answers": [
+      "Alexander Rybak",
+      "Emmelie de Forest",
+      "Loreen",
+      "Conchita Wurst"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Loreen represented Sweden."
+  },
+  {
+    "id": "music_0159",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which instrument has a bellows and keyboards or buttons?",
+    "answers": [
+      "Sitar",
+      "Accordion",
+      "Glockenspiel",
+      "Mandolin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Accordion — Air driven by the bellows causes reeds to vibrate."
+  },
+  {
+    "id": "music_0160",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band featured Sting on bass and vocals?",
+    "answers": [
+      "The Police",
+      "The Jam",
+      "The Clash",
+      "Dire Straits"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Police — The trio also featured Andy Summers and Stewart Copeland."
+  },
+  {
+    "id": "music_0161",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist wrote and first released the song Hallelujah in 1984?",
+    "answers": [
+      "Bob Dylan",
+      "Rufus Wainwright",
+      "Leonard Cohen",
+      "Jeff Buckley"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Leonard Cohen — The original appears on Various Positions."
+  },
+  {
+    "id": "music_0162",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which music awards are presented by the Recording Academy?",
+    "answers": [
+      "Emmy Awards",
+      "Grammy Awards",
+      "Tony Awards",
+      "Academy Awards"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Grammy Awards — The first Grammy ceremony took place in 1959."
+  },
+  {
+    "id": "music_0163",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist won the 1999 Grammy Award for Album of the Year for her debut solo album?",
+    "answers": [
+      "Erykah Badu",
+      "Missy Elliott",
+      "Lauryn Hill",
+      "Mary J. Blige"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lauryn Hill also won Best New Artist at the same ceremony."
+  },
+  {
+    "id": "music_0164",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which rapper released Drop It Like It's Hot with Pharrell Williams?",
+    "answers": [
+      "Dr. Dre",
+      "Ice Cube",
+      "Snoop Dogg",
+      "50 Cent"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Snoop Dogg's Drop It Like It's Hot became his first US Billboard Hot 100 number-one single."
+  },
+  {
+    "id": "music_0165",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which electronic duo released Random Access Memories?",
+    "answers": [
+      "Air",
+      "Daft Punk",
+      "Justice",
+      "Moby"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Daft Punk — The album was released in 2013."
+  },
+  {
+    "id": "music_0166",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer was formerly a member of the Fugees?",
+    "answers": [
+      "Alicia Keys",
+      "Erykah Badu",
+      "Mary J. Blige",
+      "Lauryn Hill"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lauryn Hill — The group also featured Wyclef Jean and Pras."
+  },
+  {
+    "id": "music_0167",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which genre is most closely associated with the use of a walking bass line and swing rhythms?",
+    "answers": [
+      "Ambient",
+      "Punk rock",
+      "Techno",
+      "Jazz"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jazz — Walking bass lines often move in quarter notes."
+  },
+  {
+    "id": "music_0168",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band released Mr. Brightside on their debut album Hot Fuss?",
+    "answers": [
+      "The Strokes",
+      "Kings of Leon",
+      "The Bravery",
+      "The Killers"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Killers — The album was released in 2004."
+  },
+  {
+    "id": "music_0169",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which country singer recorded a cover of Nine Inch Nails’ Hurt for American IV?",
+    "answers": [
+      "Kris Kristofferson",
+      "Willie Nelson",
+      "Waylon Jennings",
+      "Johnny Cash"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Johnny Cash — The recording appeared on Cash’s 2002 album."
+  },
+  {
+    "id": "music_0170",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which genre is associated with Detroit pioneers Juan Atkins, Derrick May and Kevin Saunderson?",
+    "answers": [
+      "Folk rock",
+      "Ska",
+      "Trance",
+      "Techno"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Techno — The three musicians are often called the Belleville Three."
+  },
+  {
+    "id": "music_0171",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which rapper recorded California Love with Dr. Dre?",
+    "answers": [
+      "The Notorious B.I.G.",
+      "Nas",
+      "Ice Cube",
+      "Tupac Shakur"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tupac Shakur released California Love in 1995 after signing with Death Row Records."
+  },
+  {
+    "id": "music_0172",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band featured Robert Smith as its lead singer?",
+    "answers": [
+      "The Smiths",
+      "Joy Division",
+      "Depeche Mode",
+      "The Cure"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Cure — Smith is known for his distinctive voice and guitar style."
+  },
+  {
+    "id": "music_0173",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which rapper is featured on Jennifer Lopez's 2011 hit On the Floor?",
+    "answers": [
+      "Flo Rida",
+      "Pitbull",
+      "Ludacris",
+      "Sean Paul"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pitbull and Jennifer Lopez also collaborated on Dance Again."
+  },
+  {
+    "id": "music_0174",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which Brazilian musical style is associated with João Gilberto?",
+    "answers": [
+      "Fado",
+      "Bossa nova",
+      "Flamenco",
+      "Calypso"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bossa nova — It combines samba-derived rhythms with jazz-influenced harmony."
+  },
+  {
+    "id": "music_0175",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band released Clocks on A Rush of Blood to the Head?",
+    "answers": [
+      "Coldplay",
+      "Snow Patrol",
+      "Travis",
+      "Keane"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Coldplay — The album was released in 2002."
+  },
+  {
+    "id": "music_0176",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which masked DJ released Happier with Bastille?",
+    "answers": [
+      "Marshmello",
+      "Deadmau5",
+      "Alan Walker",
+      "Zedd"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Marshmello is known for wearing a white helmet with a smiling face."
+  },
+  {
+    "id": "music_0177",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which country is the band Rammstein from?",
+    "answers": [
+      "Germany",
+      "Austria",
+      "Netherlands",
+      "Switzerland"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Germany — The band formed in Berlin in 1994."
+  },
+  {
+    "id": "music_0178",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band recorded Chop Suey! and Toxicity?",
+    "answers": [
+      "Slipknot",
+      "System of a Down",
+      "Korn",
+      "Disturbed"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "System of a Down — The band’s members are of Armenian heritage."
+  },
+  {
+    "id": "music_0179",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band featured brothers Noel and Liam Gallagher?",
+    "answers": [
+      "Suede",
+      "Blur",
+      "Oasis",
+      "Pulp"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Oasis — Noel wrote many of the group's songs."
+  },
+  {
+    "id": "music_0180",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist or group released the album Ray of Light?",
+    "answers": [
+      "Kylie Minogue",
+      "Madonna",
+      "Janet Jackson",
+      "Cher"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Madonna — William Orbit helped produce the album."
+  },
+  {
+    "id": "music_0181",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which genre is associated with the Ramones and the Sex Pistols?",
+    "answers": [
+      "Disco",
+      "Punk rock",
+      "Progressive rock",
+      "Synth-pop"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Punk rock — Early punk often favoured short, energetic songs."
+  },
+  {
+    "id": "music_0182",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which band did Phil Collins join as a drummer in 1970?",
+    "answers": [
+      "Yes",
+      "King Crimson",
+      "Pink Floyd",
+      "Genesis"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Genesis — Collins had previously played drums in the band Flaming Youth."
+  },
+  {
+    "id": "music_0183",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which term describes the speed of music?",
+    "answers": [
+      "Timbre",
+      "Dynamics",
+      "Tempo",
+      "Harmony"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tempo is often measured in beats per minute."
+  },
+  {
+    "id": "music_0184",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which city is associated with the emergence of grunge bands such as Nirvana and Pearl Jam?",
+    "answers": [
+      "Austin",
+      "Seattle",
+      "Boston",
+      "Miami"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Seattle — The region's independent music scene became internationally influential in the early 1990s."
+  },
+  {
+    "id": "music_0185",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer released Running Up That Hill on Hounds of Love?",
+    "answers": [
+      "Björk",
+      "Annie Lennox",
+      "Kate Bush",
+      "Tori Amos"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Kate Bush — The album was released in 1985."
+  },
+  {
+    "id": "music_0186",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which metal band released Duality in 2004?",
+    "answers": [
+      "Korn",
+      "Slipknot",
+      "Disturbed",
+      "Limp Bizkit"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Slipknot formed in Des Moines, Iowa, and became known for its distinctive masks."
+  },
+  {
+    "id": "music_0187",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which composer wrote the ballet Swan Lake?",
+    "answers": [
+      "Sergei Prokofiev",
+      "Igor Stravinsky",
+      "Pyotr Ilyich Tchaikovsky",
+      "Nikolai Rimsky-Korsakov"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pyotr Ilyich Tchaikovsky — Its first production took place in Moscow in 1877."
+  },
+  {
+    "id": "music_0188",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which instrument is associated with the Australian Aboriginal tradition of sustained drone playing?",
+    "answers": [
+      "Didgeridoo",
+      "Bagpipes",
+      "Kalimba",
+      "Ocarina"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Didgeridoo — Circular breathing can help sustain the sound."
+  },
+  {
+    "id": "music_0189",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which country is the band Måneskin from?",
+    "answers": [
+      "Spain",
+      "France",
+      "Italy",
+      "Greece"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Italy — The group won Eurovision in 2021."
+  },
+  {
+    "id": "music_0190",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "What is the Italian musical term for gradually becoming louder?",
+    "answers": [
+      "Staccato",
+      "Diminuendo",
+      "Crescendo",
+      "Legato"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A widening hairpin can indicate a crescendo."
+  },
+  {
+    "id": "music_0191",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released The Dark Side of the Moon in 1973?",
+    "answers": [
+      "Pink Floyd",
+      "King Crimson",
+      "Yes",
+      "Genesis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Pink Floyd — Its cover features a prism dispersing light."
+  },
+  {
+    "id": "music_0192",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which Puerto Rican artist released the album Un Verano Sin Ti?",
+    "answers": [
+      "J Balvin",
+      "Bad Bunny",
+      "Daddy Yankee",
+      "Ozuna"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bad Bunny — The album became the first Spanish-language album nominated for the Grammy Award for Album of the Year, in 2023."
+  },
+  {
+    "id": "music_0193",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which composer wrote the opera Carmen?",
+    "answers": [
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Charles Gounod",
+      "Georges Bizet"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Georges Bizet — It premiered in Paris in 1875."
+  },
+  {
+    "id": "music_0194",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist or group released the album Songs in the Key of Life?",
+    "answers": [
+      "Al Green",
+      "Marvin Gaye",
+      "Stevie Wonder",
+      "Curtis Mayfield"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Stevie Wonder — It includes Sir Duke."
+  },
+  {
+    "id": "music_0195",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which Indian string instrument is associated with Ravi Shankar?",
+    "answers": [
+      "Bansuri",
+      "Tabla",
+      "Sitar",
+      "Sarod"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The sitar has movable frets and sympathetic strings."
+  },
+  {
+    "id": "music_0196",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released Do I Wanna Know? on the album AM?",
+    "answers": [
+      "The Killers",
+      "Franz Ferdinand",
+      "The Strokes",
+      "Arctic Monkeys"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Arctic Monkeys — The album was released in 2013."
+  },
+  {
+    "id": "music_0197",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist or group released the album What's Going On?",
+    "answers": [
+      "Sam Cooke",
+      "Stevie Wonder",
+      "Otis Redding",
+      "Marvin Gaye"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Marvin Gaye — The album explores social and political issues."
+  },
+  {
+    "id": "music_0198",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band was fronted by Jim Morrison?",
+    "answers": [
+      "The Doors",
+      "The Byrds",
+      "Jefferson Airplane",
+      "The Beach Boys"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The group took its name from The Doors of Perception."
+  },
+  {
+    "id": "music_0199",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer was a member of Destiny's Child before her solo career?",
+    "answers": [
+      "Ciara",
+      "Beyoncé",
+      "Alicia Keys",
+      "Rihanna"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Beyoncé — The group's classic trio also included Kelly Rowland and Michelle Williams."
+  },
+  {
+    "id": "music_0200",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which genre is associated with the Nashville sound and artists such as Patsy Cline?",
+    "answers": [
+      "Reggae",
+      "House",
+      "Ska",
+      "Country"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Country — The Nashville sound incorporated smoother pop-oriented arrangements."
+  },
+  {
+    "id": "music_0201",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which rapper released Stan on The Marshall Mathers LP?",
+    "answers": [
+      "Snoop Dogg",
+      "Ice Cube",
+      "Eminem",
+      "Dr. Dre"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Eminem — The album was released in 2000."
+  },
+  {
+    "id": "music_0202",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist was born Reginald Kenneth Dwight?",
+    "answers": [
+      "Elton John",
+      "David Bowie",
+      "Rod Stewart",
+      "Phil Collins"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Elton John — He adopted his stage name in the 1960s."
+  },
+  {
+    "id": "music_0203",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which genre developed in the Bronx during the 1970s?",
+    "answers": [
+      "Grunge",
+      "Britpop",
+      "Hip-hop",
+      "Disco"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hip-hop — DJing and MCing were central to its early development."
+  },
+  {
+    "id": "music_0204",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band featured drummer Ringo Starr?",
+    "answers": [
+      "The Animals",
+      "The Kinks",
+      "The Who",
+      "The Beatles"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Starr joined the Beatles in 1962."
+  },
+  {
+    "id": "music_0205",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which composer wrote the Finnish tone poem Finlandia?",
+    "answers": [
+      "Edvard Grieg",
+      "Jean Sibelius",
+      "Hugo Alfvén",
+      "Carl Nielsen"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jean Sibelius — The work dates from the period of Russian rule in Finland."
+  },
+  {
+    "id": "music_0206",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which K-pop group released How You Like That in 2020?",
+    "answers": [
+      "TWICE",
+      "Red Velvet",
+      "ITZY",
+      "BLACKPINK"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "BLACKPINK debuted in 2016 with the songs Whistle and Boombayah."
+  },
+  {
+    "id": "music_0207",
+    "category": "music-facts",
+    "difficulty": "easy",
+    "question": "Which country did ABBA represent at Eurovision in 1974?",
+    "answers": [
+      "Norway",
+      "Sweden",
+      "Denmark",
+      "Finland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sweden — They won with Waterloo."
+  },
+  {
+    "id": "music_0208",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which woodwind instrument is normally the smallest and highest-pitched in a standard orchestra?",
+    "answers": [
+      "Bass clarinet",
+      "Piccolo",
+      "Oboe",
+      "Bassoon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The piccolo sounds an octave above its written pitch."
+  },
+  {
+    "id": "music_0209",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which city is closely associated with the origins of Motown Records?",
+    "answers": [
+      "New Orleans",
+      "Memphis",
+      "Detroit",
+      "Chicago"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Detroit — Berry Gordy founded the label in 1959."
+  },
+  {
+    "id": "music_0210",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist was born Stefani Germanotta?",
+    "answers": [
+      "Pink",
+      "Katy Perry",
+      "Lady Gaga",
+      "Lorde"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lady Gaga — She studied at New York University's Tisch School of the Arts before leaving to pursue music."
+  },
+  {
+    "id": "music_0211",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist released the 2024 hit Beautiful Things?",
+    "answers": [
+      "Shawn Mendes",
+      "Harry Styles",
+      "Lewis Capaldi",
+      "Benson Boone"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Benson Boone competed on American Idol in 2021 before leaving the show."
+  },
+  {
+    "id": "music_0212",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which duo consisted of Annie Lennox and Dave Stewart?",
+    "answers": [
+      "Pet Shop Boys",
+      "Roxette",
+      "Eurythmics",
+      "Erasure"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Eurythmics — Their hits include Sweet Dreams (Are Made of This)."
+  },
+  {
+    "id": "music_0213",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which Norwegian DJ released Firestone featuring Conrad Sewell?",
+    "answers": [
+      "Kygo",
+      "Avicii",
+      "Alesso",
+      "Alan Walker"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kygo became widely known for his tropical house sound."
+  },
+  {
+    "id": "music_0214",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which duo released Seven Nation Army on Elephant?",
+    "answers": [
+      "The Hives",
+      "The Strokes",
+      "The White Stripes",
+      "The Black Keys"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The White Stripes — The album was released in 2003."
+  },
+  {
+    "id": "music_0215",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which musician created the Ziggy Stardust persona?",
+    "answers": [
+      "Lou Reed",
+      "Marc Bolan",
+      "Elton John",
+      "David Bowie"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "David Bowie — The character is a fictional rock star."
+  },
+  {
+    "id": "music_0216",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer was born Farrokh Bulsara?",
+    "answers": [
+      "David Bowie",
+      "George Michael",
+      "Freddie Mercury",
+      "Elton John"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Freddie Mercury — He was born in Zanzibar."
+  },
+  {
+    "id": "music_0217",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which group featured rapper André 3000?",
+    "answers": [
+      "De La Soul",
+      "Outkast",
+      "Wu-Tang Clan",
+      "Public Enemy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Outkast's other member is Big Boi."
+  },
+  {
+    "id": "music_0218",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer released the song Someone You Loved?",
+    "answers": [
+      "Lewis Capaldi",
+      "James Arthur",
+      "Sam Smith",
+      "George Ezra"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lewis Capaldi's Someone You Loved reached number one in both the UK and the US."
+  },
+  {
+    "id": "music_0219",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which country is associated with the origins of reggae?",
+    "answers": [
+      "Cuba",
+      "Trinidad and Tobago",
+      "Jamaica",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Reggae developed from earlier Jamaican styles including ska and rocksteady."
+  },
+  {
+    "id": "music_0220",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist released the 2019 hit Old Town Road?",
+    "answers": [
+      "Post Malone",
+      "Lil Baby",
+      "Lil Nas X",
+      "Travis Scott"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lil Nas X collaborated with Billy Ray Cyrus on the famous remix of Old Town Road."
+  },
+  {
+    "id": "music_0221",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which instrument is associated with bluegrass and usually has five strings in that tradition?",
+    "answers": [
+      "Mandolin",
+      "Fiddle",
+      "Banjo",
+      "Dobro"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Banjo — The short fifth string commonly functions as a drone."
+  },
+  {
+    "id": "music_0222",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer was the lead vocalist of the band No Doubt?",
+    "answers": [
+      "Avril Lavigne",
+      "Gwen Stefani",
+      "Pink",
+      "Fergie"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gwen Stefani — The band formed in California."
+  },
+  {
+    "id": "music_0223",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which genre originated in Argentina and Uruguay around the Río de la Plata?",
+    "answers": [
+      "Samba",
+      "Flamenco",
+      "Polka",
+      "Tango"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tango is both a musical and dance tradition."
+  },
+  {
+    "id": "music_0224",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which composer wrote the opera The Magic Flute?",
+    "answers": [
+      "Franz Schubert",
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Joseph Haydn"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wolfgang Amadeus Mozart — It premiered in Vienna in 1791."
+  },
+  {
+    "id": "music_0225",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which rapper released In da Club on Get Rich or Die Tryin’?",
+    "answers": [
+      "50 Cent",
+      "Nelly",
+      "Snoop Dogg",
+      "Eminem"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "50 Cent — The album was released in 2003."
+  },
+  {
+    "id": "music_0226",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band was fronted by Kurt Cobain?",
+    "answers": [
+      "Nirvana",
+      "Alice in Chains",
+      "Soundgarden",
+      "Pearl Jam"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Nirvana — Cobain played guitar and wrote songs for the group."
+  },
+  {
+    "id": "music_0227",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer released the 2018 hit Sweet but Psycho?",
+    "answers": [
+      "Bebe Rexha",
+      "Ava Max",
+      "Dua Lipa",
+      "Halsey"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ava Max became known for her signature asymmetrical hairstyle, nicknamed the Max Cut."
+  },
+  {
+    "id": "music_0228",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist released the song Space Oddity in 1969?",
+    "answers": [
+      "Lou Reed",
+      "Elton John",
+      "Marc Bolan",
+      "David Bowie"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "David Bowie — The song introduces the fictional astronaut Major Tom."
+  },
+  {
+    "id": "music_0229",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which composer wrote the orchestral suite The Planets?",
+    "answers": [
+      "Gustav Holst",
+      "Edward Elgar",
+      "Benjamin Britten",
+      "Ralph Vaughan Williams"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gustav Holst — The suite contains seven movements named after planets."
+  },
+  {
+    "id": "music_0230",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which DJ released Animals in 2013?",
+    "answers": [
+      "Hardwell",
+      "Afrojack",
+      "Martin Garrix",
+      "Tiësto"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Martin Garrix was just 17 when Animals became an international hit."
+  },
+  {
+    "id": "music_0231",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist recorded the song Fast Car in 1988?",
+    "answers": [
+      "Joni Mitchell",
+      "Tracy Chapman",
+      "Joan Armatrading",
+      "Suzanne Vega"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Tracy Chapman’s Fast Car appeared on her debut album."
+  },
+  {
+    "id": "music_0232",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which composer wrote the oratorio Messiah?",
+    "answers": [
+      "George Frideric Handel",
+      "Johann Sebastian Bach",
+      "Henry Purcell",
+      "Joseph Haydn"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "George Frideric Handel — It includes the Hallelujah chorus."
+  },
+  {
+    "id": "music_0233",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band posed on a London zebra crossing for the cover of Abbey Road?",
+    "answers": [
+      "The Who",
+      "The Kinks",
+      "The Rolling Stones",
+      "The Beatles"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Beatles — The photograph was taken outside the recording studios in August 1969."
+  },
+  {
+    "id": "music_0234",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released Dreams and Go Your Own Way on Rumours?",
+    "answers": [
+      "Heart",
+      "Fleetwood Mac",
+      "Eagles",
+      "ABBA"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fleetwood Mac — The album was released in 1977."
+  },
+  {
+    "id": "music_0235",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist or group released the album The Blueprint?",
+    "answers": [
+      "Jay-Z",
+      "50 Cent",
+      "Eminem",
+      "Nas"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Jay-Z — It includes Izzo (H.O.V.A.)."
+  },
+  {
+    "id": "music_0236",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer won Eurovision in 1988 representing Switzerland?",
+    "answers": [
+      "Sandra Kim",
+      "Lara Fabian",
+      "Céline Dion",
+      "France Gall"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Céline Dion — She performed Ne partez pas sans moi."
+  },
+  {
+    "id": "music_0237",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer released the song Unstoppable on the album This Is Acting?",
+    "answers": [
+      "Sia",
+      "Lorde",
+      "Adele",
+      "Ellie Goulding"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sia often used oversized wigs to conceal her face during performances."
+  },
+  {
+    "id": "music_0238",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released In the End on their 2000 debut album?",
+    "answers": [
+      "Papa Roach",
+      "Evanescence",
+      "Linkin Park",
+      "Korn"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Linkin Park — The song appeared on the band’s debut album, Hybrid Theory."
+  },
+  {
+    "id": "music_0239",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which composer wrote the piano piece Für Elise?",
+    "answers": [
+      "Robert Schumann",
+      "Ludwig van Beethoven",
+      "Frédéric Chopin",
+      "Franz Liszt"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ludwig van Beethoven — The piece is a bagatelle in A minor."
+  },
+  {
+    "id": "music_0240",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer released the 2015 hit Can't Feel My Face?",
+    "answers": [
+      "Usher",
+      "Chris Brown",
+      "Jason Derulo",
+      "The Weeknd"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Weeknd's real name is Abel Makkonen Tesfaye."
+  },
+  {
+    "id": "music_0241",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "What was Avicii's real name?",
+    "answers": [
+      "Anton Zaslavski",
+      "Adam Wiles",
+      "Martijn Garritsen",
+      "Tim Bergling"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tim Bergling — His stage name was inspired by a term from Buddhist cosmology."
+  },
+  {
+    "id": "music_0242",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer was born Peter Gene Hernandez?",
+    "answers": [
+      "Pitbull",
+      "Bruno Mars",
+      "Jason Derulo",
+      "Ne-Yo"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bruno Mars performed as an Elvis impersonator as a child."
+  },
+  {
+    "id": "music_0243",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "What is Snoop Dogg's birth name?",
+    "answers": [
+      "Andre Romell Young",
+      "Calvin Cordozar Broadus Jr.",
+      "O'Shea Jackson",
+      "Curtis James Jackson III"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Calvin Cordozar Broadus Jr. — His mother nicknamed him Snoopy as a child."
+  },
+  {
+    "id": "music_0244",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which musician produced Talking Heads' album Remain in Light?",
+    "answers": [
+      "Steve Albini",
+      "Trevor Horn",
+      "Brian Eno",
+      "Daniel Lanois"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Brian Eno — The album incorporates layered rhythmic patterns influenced by Afrobeat."
+  },
+  {
+    "id": "music_0245",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which German electronic group released Autobahn in 1974?",
+    "answers": [
+      "Tangerine Dream",
+      "Kraftwerk",
+      "Neu!",
+      "Can"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kraftwerk — The title track evokes the experience of travelling on a motorway."
+  },
+  {
+    "id": "music_0246",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which band features lead singer Serj Tankian?",
+    "answers": [
+      "Korn",
+      "System of a Down",
+      "Slipknot",
+      "Rage Against the Machine"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "System of a Down — Serj Tankian released his debut solo album Elect the Dead in 2007."
+  },
+  {
+    "id": "music_0247",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer was born Katheryn Elizabeth Hudson?",
+    "answers": [
+      "Lady Gaga",
+      "Pink",
+      "Miley Cyrus",
+      "Katy Perry"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Katy Perry released a gospel album under the name Katy Hudson in 2001."
+  },
+  {
+    "id": "music_0248",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which member of BLACKPINK was born in Thailand?",
+    "answers": [
+      "Lisa",
+      "Jennie",
+      "Jisoo",
+      "Rosé"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lisa trained in South Korea before making her debut with the group."
+  },
+  {
+    "id": "music_0249",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which producer co-founded Def Jam Recordings with Russell Simmons?",
+    "answers": [
+      "Rick Rubin",
+      "Dr. Dre",
+      "Pharrell Williams",
+      "Timbaland"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Rick Rubin — Rubin later produced recordings across many genres."
+  },
+  {
+    "id": "music_0250",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer was the featured vocalist on Zedd's 2012 song Clarity?",
+    "answers": [
+      "Ellie Goulding",
+      "Foxes",
+      "Sia",
+      "Hayley Williams"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Foxes — The track won Best Dance Recording at the 2014 Grammy Awards."
+  },
+  {
+    "id": "music_0251",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which band featured guitarist and songwriter Tom Morello alongside Zack de la Rocha?",
+    "answers": [
+      "Audioslave",
+      "Soundgarden",
+      "Pearl Jam",
+      "Rage Against the Machine"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tom Morello later joined Audioslave with Chris Cornell and two other Rage Against the Machine members."
+  },
+  {
+    "id": "music_0252",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which member of the Beatles wrote Here Comes the Sun?",
+    "answers": [
+      "John Lennon",
+      "Paul McCartney",
+      "Ringo Starr",
+      "George Harrison"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "George Harrison wrote Here Comes the Sun at Eric Clapton's home."
+  },
+  {
+    "id": "music_0253",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released the album London Calling?",
+    "answers": [
+      "The Clash",
+      "Sex Pistols",
+      "Buzzcocks",
+      "The Jam"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Clash — Its cover depicts Paul Simonon smashing his bass guitar."
+  },
+  {
+    "id": "music_0254",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which Brazilian composer co-wrote The Girl from Ipanema with Vinicius de Moraes?",
+    "answers": [
+      "João Gilberto",
+      "Gilberto Gil",
+      "Antônio Carlos Jobim",
+      "Caetano Veloso"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Antônio Carlos Jobim — Jobim composed the music and Moraes wrote the original Portuguese lyrics."
+  },
+  {
+    "id": "music_0255",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer duetted with Freddie Mercury on Barcelona?",
+    "answers": [
+      "Céline Dion",
+      "Sarah Brightman",
+      "Montserrat Caballé",
+      "Maria Callas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Montserrat Caballé — The song is the title track of a collaborative album released in 1988."
+  },
+  {
+    "id": "music_0256",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist released Tubular Bells in 1973?",
+    "answers": [
+      "Brian Eno",
+      "Jean-Michel Jarre",
+      "Mike Oldfield",
+      "Vangelis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mike Oldfield — Part of the album was used in The Exorcist."
+  },
+  {
+    "id": "music_0257",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which composer wrote the Goldberg Variations?",
+    "answers": [
+      "Domenico Scarlatti",
+      "George Frideric Handel",
+      "Georg Philipp Telemann",
+      "Johann Sebastian Bach"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Johann Sebastian Bach — The work consists of an aria and thirty variations."
+  },
+  {
+    "id": "music_0258",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer was born Eilleen Regina Edwards?",
+    "answers": [
+      "Dolly Parton",
+      "Faith Hill",
+      "Carrie Underwood",
+      "Shania Twain"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Shania Twain grew up in Ontario, Canada, and became an international country-pop star."
+  },
+  {
+    "id": "music_0259",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which bassist played in the classic lineup of the band Cream?",
+    "answers": [
+      "John Entwistle",
+      "John Paul Jones",
+      "Jack Bruce",
+      "Geezer Butler"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Jack Bruce — Cream also included Eric Clapton and Ginger Baker."
+  },
+  {
+    "id": "music_0260",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which drummer co-founded Metallica with James Hetfield?",
+    "answers": [
+      "Dave Lombardo",
+      "Nicko McBrain",
+      "Lars Ulrich",
+      "Charlie Benante"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lars Ulrich was born in Denmark and moved to the United States as a teenager."
+  },
+  {
+    "id": "music_0261",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer features on Eminem's song Stan through a sample of Thank You?",
+    "answers": [
+      "Sia",
+      "Adele",
+      "Dido",
+      "Alanis Morissette"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dido’s original song appeared on her debut album, No Angel."
+  },
+  {
+    "id": "music_0262",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which artist was born Armando Christian Pérez?",
+    "answers": [
+      "Daddy Yankee",
+      "Pitbull",
+      "Don Omar",
+      "Flo Rida"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pitbull was born in Miami to Cuban parents."
+  },
+  {
+    "id": "music_0263",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which rapper released Illmatic in 1994?",
+    "answers": [
+      "Rakim",
+      "Nas",
+      "Jay-Z",
+      "Big L"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Nas — The album includes N.Y. State of Mind."
+  },
+  {
+    "id": "music_0264",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which band released the album Unknown Pleasures?",
+    "answers": [
+      "New Order",
+      "Joy Division",
+      "Bauhaus",
+      "The Cure"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Joy Division — Its cover depicts a visualization of pulsar radio signals."
+  },
+  {
+    "id": "music_0265",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which dancer stars in the music video for Sia’s Chandelier?",
+    "answers": [
+      "JoJo Siwa",
+      "Sabrina Carpenter",
+      "Maddie Ziegler",
+      "Zendaya"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Maddie Ziegler — The music video was released in 2014."
+  },
+  {
+    "id": "music_0266",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which country won the first Eurovision Song Contest in 1956?",
+    "answers": [
+      "Switzerland",
+      "France",
+      "Italy",
+      "Netherlands"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Switzerland — Lys Assia won with Refrain."
+  },
+  {
+    "id": "music_0267",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Who composed the jazz standard Take Five?",
+    "answers": [
+      "Paul Desmond",
+      "Dave Brubeck",
+      "Gerry Mulligan",
+      "Stan Getz"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Paul Desmond — Desmond was an alto saxophonist and composer."
+  },
+  {
+    "id": "music_0268",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which producer and DJ was born Adam Richard Wiles?",
+    "answers": [
+      "David Guetta",
+      "Martin Garrix",
+      "Calvin Harris",
+      "Tiësto"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Calvin Harris released his debut album I Created Disco in 2007."
+  },
+  {
+    "id": "music_0269",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which guitarist played the famous solo on Michael Jackson's Beat It?",
+    "answers": [
+      "Steve Vai",
+      "Eddie Van Halen",
+      "Slash",
+      "Joe Satriani"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Eddie Van Halen — The guitar solo was a guest contribution to the recording."
+  },
+  {
+    "id": "music_0270",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which Nigerian musician pioneered Afrobeat with his band Africa 70?",
+    "answers": [
+      "Youssou N'Dour",
+      "Fela Kuti",
+      "King Sunny Adé",
+      "Salif Keita"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fela Kuti — His music combined jazz, funk and West African rhythmic traditions."
+  },
+  {
+    "id": "music_0271",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer replaced Bon Scott as AC/DC's lead vocalist in 1980?",
+    "answers": [
+      "Axl Rose",
+      "Bruce Dickinson",
+      "Brian Johnson",
+      "Rob Halford"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Brian Johnson — Johnson joined the band in 1980."
+  },
+  {
+    "id": "music_0272",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which jazz saxophonist recorded A Love Supreme?",
+    "answers": [
+      "Sonny Rollins",
+      "Ornette Coleman",
+      "Charlie Parker",
+      "John Coltrane"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "John Coltrane — The four-part suite was recorded in 1964."
+  },
+  {
+    "id": "music_0273",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which producer worked with the Beatles on most of their studio albums?",
+    "answers": [
+      "George Martin",
+      "Phil Spector",
+      "Brian Eno",
+      "Quincy Jones"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "George Martin — Martin also contributed instrumental arrangements to their recordings."
+  },
+  {
+    "id": "music_0274",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Who fronted Genesis before Phil Collins became its lead singer?",
+    "answers": [
+      "Phil Collins",
+      "Peter Gabriel",
+      "Sting",
+      "David Gilmour"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Peter Gabriel — Gabriel left the band in 1975 and later released the solo hit Sledgehammer."
+  },
+  {
+    "id": "music_0275",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which producer worked with Michael Jackson on Off the Wall, Thriller and Bad?",
+    "answers": [
+      "Nile Rodgers",
+      "David Foster",
+      "Rick Rubin",
+      "Quincy Jones"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Quincy Jones — Jones had an extensive career as a jazz arranger before these albums."
+  },
+  {
+    "id": "music_0276",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer was born Robyn Rihanna Fenty?",
+    "answers": [
+      "Beyoncé",
+      "Alicia Keys",
+      "Rihanna",
+      "Nicki Minaj"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rihanna was born in Barbados and uses her surname for her Fenty brands."
+  },
+  {
+    "id": "music_0277",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which group released the album The Low End Theory?",
+    "answers": [
+      "The Roots",
+      "A Tribe Called Quest",
+      "De La Soul",
+      "Outkast"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A Tribe Called Quest — The album features jazz-influenced production."
+  },
+  {
+    "id": "music_0278",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which rapper's birth name is Onika Tanya Maraj?",
+    "answers": [
+      "Cardi B",
+      "Nicki Minaj",
+      "Doja Cat",
+      "Missy Elliott"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Nicki Minaj was born in Trinidad and Tobago and grew up in New York City."
+  },
+  {
+    "id": "music_0279",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer performed vocals on Avicii's 2013 hit Wake Me Up?",
+    "answers": [
+      "Aloe Blacc",
+      "John Legend",
+      "Pharrell Williams",
+      "Sam Smith"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Aloe Blacc — He also helped write the song alongside the producer and guitarist Mike Einziger."
+  },
+  {
+    "id": "music_0280",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which drummer played on Led Zeppelin's original studio albums?",
+    "answers": [
+      "John Bonham",
+      "Keith Moon",
+      "Ginger Baker",
+      "Ian Paice"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "John Bonham — Bonham was known for his powerful drum sound."
+  },
+  {
+    "id": "music_0281",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which producer developed the recording approach known as the Wall of Sound?",
+    "answers": [
+      "Brian Wilson",
+      "Tom Dowd",
+      "Phil Spector",
+      "George Martin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Phil Spector — The technique used layered instruments and reverberation to create a dense sound."
+  },
+  {
+    "id": "music_0282",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which electronic instrument is played without physically touching its pitch and volume controls?",
+    "answers": [
+      "Clavinet",
+      "Mellotron",
+      "Ondes Martenot",
+      "Theremin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Theremin — The performer's hands interact with electromagnetic fields around antennas."
+  },
+  {
+    "id": "music_0283",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which group released the album Enter the Wu-Tang (36 Chambers)?",
+    "answers": [
+      "Wu-Tang Clan",
+      "A Tribe Called Quest",
+      "Public Enemy",
+      "N.W.A."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wu-Tang Clan — RZA produced the group's debut studio album."
+  },
+  {
+    "id": "music_0284",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which band released the song Bring Me to Life featuring Paul McCoy?",
+    "answers": [
+      "Paramore",
+      "Evanescence",
+      "Within Temptation",
+      "Nightwish"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Evanescence's Bring Me to Life won the Grammy for Best Hard Rock Performance in 2004."
+  },
+  {
+    "id": "music_0285",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which term describes a composition technique in which a theme is imitated by successive voices?",
+    "answers": [
+      "Canon",
+      "Cadence",
+      "Glissando",
+      "Ostinato"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "In a canon, later voices follow the leading voice according to a rule."
+  },
+  {
+    "id": "music_0286",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer performed the chorus on Jay-Z's Empire State of Mind?",
+    "answers": [
+      "Beyoncé",
+      "Alicia Keys",
+      "Rihanna",
+      "Mary J. Blige"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Alicia Keys later recorded her own version titled Empire State of Mind (Part II) Broken Down."
+  },
+  {
+    "id": "music_0287",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which composer wrote the piece 4′33″?",
+    "answers": [
+      "John Cage",
+      "Pierre Boulez",
+      "Morton Feldman",
+      "Karlheinz Stockhausen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "John Cage — The score directs performers not to play their instruments during its three movements."
+  },
+  {
+    "id": "music_0288",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which former member of One Direction released the solo single Pillowtalk?",
+    "answers": [
+      "Harry Styles",
+      "Niall Horan",
+      "Zayn Malik",
+      "Louis Tomlinson"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Zayn Malik — Malik left the group in 2015 and released the single in 2016."
+  },
+  {
+    "id": "music_0289",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which artist released the album Oxygène in 1976?",
+    "answers": [
+      "Vangelis",
+      "Klaus Schulze",
+      "Mike Oldfield",
+      "Jean-Michel Jarre"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jean-Michel Jarre — The album is largely instrumental electronic music."
+  },
+  {
+    "id": "music_0290",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which musician led the Parliament-Funkadelic collective?",
+    "answers": [
+      "George Clinton",
+      "Sly Stone",
+      "Bootsy Collins",
+      "James Brown"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "George Clinton — Clinton led the related groups Parliament and Funkadelic."
+  },
+  {
+    "id": "music_0291",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which instrument uses a rotating wheel to bow its strings?",
+    "answers": [
+      "Hammered dulcimer",
+      "Lute",
+      "Nyckelharpa",
+      "Hurdy-gurdy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hurdy-gurdy — A crank turns the rosined wheel against the strings."
+  },
+  {
+    "id": "music_0292",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which album won the Grammy Award for Album of the Year at the 1998 ceremony?",
+    "answers": [
+      "Time Out of Mind",
+      "OK Computer",
+      "The Velvet Rope",
+      "Homogenic"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Time Out of Mind — Bob Dylan recorded the album with producer Daniel Lanois."
+  },
+  {
+    "id": "music_0293",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which artist won Eurovision in 1965 with Poupée de cire, poupée de son?",
+    "answers": [
+      "France Gall",
+      "Françoise Hardy",
+      "Lys Assia",
+      "Vicky Leandros"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "France Gall — She represented Luxembourg with a song written by Serge Gainsbourg."
+  },
+  {
+    "id": "music_0294",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which singer had a worldwide hit in 1990 with the Prince-written song Nothing Compares 2 U?",
+    "answers": [
+      "Prince",
+      "George Michael",
+      "Sinéad O’Connor",
+      "David Bowie"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sinéad O’Connor released Nothing Compares 2 U on her second studio album in 1990."
+  },
+  {
+    "id": "music_0295",
+    "category": "music-facts",
+    "difficulty": "medium",
+    "question": "Which artist released the song HUMBLE. in 2017?",
+    "answers": [
+      "Drake",
+      "J. Cole",
+      "Travis Scott",
+      "Kendrick Lamar"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kendrick Lamar's album DAMN. won the Pulitzer Prize for Music in 2018."
+  },
+  {
+    "id": "music_0296",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which band included John Cale and Lou Reed as founding members?",
+    "answers": [
+      "The Velvet Underground",
+      "MC5",
+      "The Stooges",
+      "Television"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Velvet Underground — Cale played viola and other instruments in the band."
+  },
+  {
+    "id": "music_0297",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which guitarist played alongside Roger Taylor in Smile before they formed Queen?",
+    "answers": [
+      "Jimmy Page",
+      "Eric Clapton",
+      "Brian May",
+      "David Gilmour"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Brian May — May earned a doctorate in astrophysics in 2007."
+  },
+  {
+    "id": "music_0298",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which singer collaborated with Daft Punk on Get Lucky as the lead vocalist?",
+    "answers": [
+      "Bruno Mars",
+      "The Weeknd",
+      "Justin Timberlake",
+      "Pharrell Williams"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Pharrell Williams — Get Lucky also features guitarist Nile Rodgers, a founding member of Chic."
+  },
+  {
+    "id": "music_0299",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which artist was born Benito Antonio Martínez Ocasio?",
+    "answers": [
+      "J Balvin",
+      "Ozuna",
+      "Daddy Yankee",
+      "Bad Bunny"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bad Bunny worked in a supermarket in Puerto Rico before becoming a global music star."
+  },
+  {
+    "id": "music_0300",
+    "category": "music-facts",
+    "difficulty": "hard",
+    "question": "Which pianist led the quartet that recorded the album Time Out?",
+    "answers": [
+      "Duke Ellington",
+      "Charles Mingus",
+      "Count Basie",
+      "Dave Brubeck"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Dave Brubeck — The album was released in 1959 and explores unusual time signatures."
+  }
+]

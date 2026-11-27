@@ -1,0 +1,5602 @@
+[
+  {
+    "id": "general_knowledge_0001",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is associated with a distinctive black-and-white face and digging setts?",
+    "answers": [
+      "Hare",
+      "Beaver",
+      "Badger",
+      "Otter"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "European badgers live in underground burrow systems."
+  },
+  {
+    "id": "general_knowledge_0002",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal has blue blood because it uses copper-based haemocyanin?",
+    "answers": [
+      "Horseshoe crab",
+      "Goldfish",
+      "Frog",
+      "Crocodile"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Horseshoe crab blood carries oxygen using haemocyanin rather than haemoglobin."
+  },
+  {
+    "id": "general_knowledge_0003",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for laughing calls when excited or threatened?",
+    "answers": [
+      "Kookaburra",
+      "Swan",
+      "Eagle",
+      "Flamingo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The laughing kookaburra is native to Australia."
+  },
+  {
+    "id": "general_knowledge_0004",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game features explosive creatures called Creepers?",
+    "answers": [
+      "Terraria",
+      "Fortnite",
+      "Roblox",
+      "Minecraft"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Minecraft Creepers originated from a modelling mistake made while creating a pig."
+  },
+  {
+    "id": "general_knowledge_0005",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which famous ship sank on its maiden voyage in 1912?",
+    "answers": [
+      "Queen Mary",
+      "Titanic",
+      "Endeavour",
+      "Mayflower"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Titanic was built in Belfast and sank during its maiden voyage in 1912."
+  },
+  {
+    "id": "general_knowledge_0006",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company is associated with the Mustang car?",
+    "answers": [
+      "Fiat",
+      "Ford",
+      "Skoda",
+      "Toyota"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ford introduced the Mustang in 1964, helping popularise the pony car category."
+  },
+  {
+    "id": "general_knowledge_0007",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is made by baking batter in a patterned iron?",
+    "answers": [
+      "Crepe",
+      "Waffle",
+      "Brioche",
+      "Doughnut"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Waffles are cooked between patterned hot plates that create pockets for toppings."
+  },
+  {
+    "id": "general_knowledge_0008",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which dairy product is traditionally made by fermenting milk with specific bacterial starter cultures?",
+    "answers": [
+      "Yogurt",
+      "Honey",
+      "Margarine",
+      "Jam"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Fermentation produces lactic acid and a characteristic tang."
+  },
+  {
+    "id": "general_knowledge_0009",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is usually made from a dough that is rolled into a crescent shape?",
+    "answers": [
+      "Pretzel",
+      "Bagel",
+      "Croissant",
+      "Baguette"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Laminated dough creates its flaky layers."
+  },
+  {
+    "id": "general_knowledge_0010",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which bird is famous for standing on one leg and having pink plumage?",
+    "answers": [
+      "Flamingo",
+      "Eagle",
+      "Swan",
+      "Raven"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Flamingos get their pink colour from carotenoid pigments in their food, including algae and small crustaceans."
+  },
+  {
+    "id": "general_knowledge_0011",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for having a spiny body and curling into a ball?",
+    "answers": [
+      "Ferret",
+      "Otter",
+      "Hedgehog",
+      "Mink"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Curling protects its vulnerable underside."
+  },
+  {
+    "id": "general_knowledge_0012",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for changing colour and moving its eyes independently?",
+    "answers": [
+      "Tortoise",
+      "Chameleon",
+      "Crocodile",
+      "Iguana"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Chameleons change colour for communication and temperature regulation, not just camouflage."
+  },
+  {
+    "id": "general_knowledge_0013",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company markets KitKat in most countries outside the United States?",
+    "answers": [
+      "Hershey",
+      "Mars",
+      "Ferrero",
+      "Nestlé"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "KitKat originated in Britain and is marketed by Nestlé in most countries."
+  },
+  {
+    "id": "general_knowledge_0014",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What is a word made from the initial letters of other words and pronounced as a word called?",
+    "answers": [
+      "Suffix",
+      "Palindrome",
+      "Acronym",
+      "Antonym"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "NASA is a familiar example of this kind of abbreviation."
+  },
+  {
+    "id": "general_knowledge_0015",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for its long neck?",
+    "answers": [
+      "Giraffe",
+      "Buffalo",
+      "Zebra",
+      "Camel"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Giraffes have seven neck vertebrae, the same number as humans."
+  },
+  {
+    "id": "general_knowledge_0016",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which breakfast mixture typically contains rolled oats, nuts and dried fruit without being baked into clusters?",
+    "answers": [
+      "Ravioli",
+      "Polenta",
+      "Muesli",
+      "Custard"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Muesli was popularised by Swiss physician Maximilian Bircher-Benner."
+  },
+  {
+    "id": "general_knowledge_0017",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which brand is known for its three-stripe design?",
+    "answers": [
+      "Adidas",
+      "New Balance",
+      "Nike",
+      "Converse"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Adidas takes its name from the nickname and surname of founder Adolf Dassler."
+  },
+  {
+    "id": "general_knowledge_0018",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fairy-tale character leaves a trail of breadcrumbs with his sister?",
+    "answers": [
+      "Peter Pan",
+      "Aladdin",
+      "Hansel",
+      "Jack"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hansel and Gretel was collected by the Brothers Grimm."
+  },
+  {
+    "id": "general_knowledge_0019",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game character is known for collecting gold rings?",
+    "answers": [
+      "Mario",
+      "Sonic",
+      "Link",
+      "Kirby"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Rings protect Sonic from many forms of damage in the games."
+  },
+  {
+    "id": "general_knowledge_0020",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally made with a thin pancake folded around a filling?",
+    "answers": [
+      "Scone",
+      "Bagel",
+      "Crepe",
+      "Biscotti"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Crepes can be served with sweet or savoury fillings."
+  },
+  {
+    "id": "general_knowledge_0021",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which online encyclopaedia launched in 2001 and allows volunteers to edit articles?",
+    "answers": [
+      "Britannica",
+      "Wiktionary",
+      "Wikipedia",
+      "IMDb"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wikipedia is maintained through collaborative editing."
+  },
+  {
+    "id": "general_knowledge_0022",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which bird is often associated with wisdom in Western folklore?",
+    "answers": [
+      "Flamingo",
+      "Ostrich",
+      "Seagull",
+      "Owl"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "In ancient Greek mythology, the owl was associated with Athena, goddess of wisdom."
+  },
+  {
+    "id": "general_knowledge_0023",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which messaging app is known for disappearing photo messages called Snaps?",
+    "answers": [
+      "WhatsApp",
+      "Telegram",
+      "Snapchat",
+      "Signal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Snapchat launched in 2011."
+  },
+  {
+    "id": "general_knowledge_0024",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally associated with an eighteenth-century English earl who wanted to eat without interrupting his activities?",
+    "answers": [
+      "Pizza",
+      "Croissant",
+      "Bagel",
+      "Sandwich"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The fourth Earl of Sandwich helped popularise the name for a meal served between slices of bread."
+  },
+  {
+    "id": "general_knowledge_0025",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which brand produces the Prius hybrid car?",
+    "answers": [
+      "Volvo",
+      "BMW",
+      "Toyota",
+      "Fiat"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Toyota launched the Prius in Japan in 1997."
+  },
+  {
+    "id": "general_knowledge_0026",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal is known for a courtship dance performed by males with colourful displays?",
+    "answers": [
+      "Ostrich",
+      "Bird-of-paradise",
+      "Penguin",
+      "Pelican"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Many birds-of-paradise live in New Guinea and nearby islands."
+  },
+  {
+    "id": "general_knowledge_0027",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features a yellow character that eats dots in a maze?",
+    "answers": [
+      "Pong",
+      "Pac-Man",
+      "Tetris",
+      "Frogger"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pac-Man was originally known as Puck Man in Japan."
+  },
+  {
+    "id": "general_knowledge_0028",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company is famous for the Windows operating system?",
+    "answers": [
+      "Microsoft",
+      "Adobe",
+      "Intel",
+      "IBM"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Windows was first released in 1985."
+  },
+  {
+    "id": "general_knowledge_0029",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features a character named Lara Croft?",
+    "answers": [
+      "Tomb Raider",
+      "Uncharted",
+      "Resident Evil",
+      "Portal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lara Croft made her debut in the original Tomb Raider in 1996."
+  },
+  {
+    "id": "general_knowledge_0030",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for carrying large antlers and living in northern forests?",
+    "answers": [
+      "Moose",
+      "Pangolin",
+      "Cheetah",
+      "Zebra"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Adult males grow and shed their antlers seasonally."
+  },
+  {
+    "id": "general_knowledge_0031",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for producing cube-shaped droppings?",
+    "answers": [
+      "Koala",
+      "Wombat",
+      "Badger",
+      "Platypus"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Wombats form their unusually shaped droppings inside the intestine."
+  },
+  {
+    "id": "general_knowledge_0032",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is a traditional Italian frozen dessert made with milk or cream?",
+    "answers": [
+      "Baklava",
+      "Churros",
+      "Pretzel",
+      "Gelato"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Gelato is typically churned with less air than many other styles of ice cream."
+  },
+  {
+    "id": "general_knowledge_0033",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which bird is notable for being unable to fly and swimming in the sea?",
+    "answers": [
+      "Owl",
+      "Eagle",
+      "Sparrow",
+      "Penguin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Penguins use their wings as flippers to propel themselves underwater."
+  },
+  {
+    "id": "general_knowledge_0034",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game series features the character Master Chief?",
+    "answers": [
+      "Doom",
+      "Half-Life",
+      "Destiny",
+      "Halo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Master Chief first appeared in Halo: Combat Evolved in 2001."
+  },
+  {
+    "id": "general_knowledge_0035",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has fingerprints remarkably similar to human fingerprints?",
+    "answers": [
+      "Panda",
+      "Koala",
+      "Kangaroo",
+      "Wombat"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Koalas have individual ridge patterns on their fingertips."
+  },
+  {
+    "id": "general_knowledge_0036",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company produces the Acrobat PDF software?",
+    "answers": [
+      "Adobe",
+      "Spotify",
+      "Intel",
+      "Cisco"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "PDF stands for Portable Document Format."
+  },
+  {
+    "id": "general_knowledge_0037",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which brand is known for interlocking plastic toy bricks?",
+    "answers": [
+      "LEGO",
+      "Playmobil",
+      "Fisher-Price",
+      "Hot Wheels"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The name LEGO comes from the Danish words leg godt, meaning play well."
+  },
+  {
+    "id": "general_knowledge_0038",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which online service was originally limited to students at Harvard University?",
+    "answers": [
+      "Instagram",
+      "Reddit",
+      "LinkedIn",
+      "Facebook"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Facebook launched in 2004 under the name TheFacebook."
+  },
+  {
+    "id": "general_knowledge_0039",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for having quills used in defence?",
+    "answers": [
+      "Ferret",
+      "Porcupine",
+      "Seal",
+      "Otter"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Porcupines cannot shoot their quills; the quills detach on contact."
+  },
+  {
+    "id": "general_knowledge_0040",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which brand makes the Galaxy range of smartphones?",
+    "answers": [
+      "Nokia",
+      "Motorola",
+      "Samsung",
+      "Sony"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Samsung introduced the Galaxy S smartphone series in 2010."
+  },
+  {
+    "id": "general_knowledge_0041",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What is the word for a period of one hundred years?",
+    "answers": [
+      "Decade",
+      "Century",
+      "Season",
+      "Fortnight"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Centennial celebrations mark hundred-year anniversaries."
+  },
+  {
+    "id": "general_knowledge_0042",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game features a character called Gordon Freeman?",
+    "answers": [
+      "Doom",
+      "Quake",
+      "Halo",
+      "Half-Life"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Gordon Freeman is a physicist in the fictional Half-Life universe."
+  },
+  {
+    "id": "general_knowledge_0043",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which language uses the greeting bonjour?",
+    "answers": [
+      "French",
+      "Italian",
+      "German",
+      "Portuguese"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The French greeting bonjour combines the words for good and day."
+  },
+  {
+    "id": "general_knowledge_0044",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal's black-and-white markings are sometimes compared to a fingerprint because individuals differ?",
+    "answers": [
+      "Zebra",
+      "Polar bear",
+      "Hippopotamus",
+      "Gorilla"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Individual zebras have distinctive stripe patterns."
+  },
+  {
+    "id": "general_knowledge_0045",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What colour is an aircraft's flight recorder usually painted?",
+    "answers": [
+      "Black",
+      "White",
+      "Bright orange",
+      "Dark blue"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Flight recorders are brightly coloured to make them easier to locate."
+  },
+  {
+    "id": "general_knowledge_0046",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which brand is known for the Air Jordan shoe line?",
+    "answers": [
+      "Nike",
+      "Puma",
+      "Asics",
+      "Reebok"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Nike takes its name from the Greek goddess of victory."
+  },
+  {
+    "id": "general_knowledge_0047",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is commonly served with a dipping sauce called salsa at Mexican-style restaurants?",
+    "answers": [
+      "Crumpets",
+      "Rice pudding",
+      "Pancakes",
+      "Tortilla chips"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tortilla chips are usually made from corn tortillas cut into pieces and fried or baked."
+  },
+  {
+    "id": "general_knowledge_0048",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which holiday traditionally features a decorated evergreen tree?",
+    "answers": [
+      "Valentine's Day",
+      "Christmas",
+      "Halloween",
+      "Easter"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The tradition of decorating Christmas trees became widespread in Europe during the nineteenth century."
+  },
+  {
+    "id": "general_knowledge_0049",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What is the largest internal organ in the human body?",
+    "answers": [
+      "Liver",
+      "Heart",
+      "Lung",
+      "Kidney"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The liver produces bile, which helps digest fats."
+  },
+  {
+    "id": "general_knowledge_0050",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is a traditional Middle Eastern sweet pastry with layers of filo and nuts?",
+    "answers": [
+      "Churros",
+      "Macaron",
+      "Baklava",
+      "Tiramisu"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Syrup or honey sweetens the baked layers."
+  },
+  {
+    "id": "general_knowledge_0051",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fruit is traditionally associated with the story of William Tell?",
+    "answers": [
+      "Orange",
+      "Peach",
+      "Apple",
+      "Pear"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "In the legend, Tell shoots the fruit from his son's head."
+  },
+  {
+    "id": "general_knowledge_0052",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which popular drink was originally created by pharmacist John Pemberton?",
+    "answers": [
+      "Pepsi",
+      "Coca-Cola",
+      "Sprite",
+      "Fanta"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Coca-Cola was first sold in Atlanta in 1886."
+  },
+  {
+    "id": "general_knowledge_0053",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is the largest living bird?",
+    "answers": [
+      "Emu",
+      "Cassowary",
+      "Ostrich",
+      "Albatross"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ostriches cannot fly but are adapted for fast running."
+  },
+  {
+    "id": "general_knowledge_0054",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which ancient civilisation built the pyramids at Giza?",
+    "answers": [
+      "Romans",
+      "Ancient Egyptians",
+      "Aztecs",
+      "Vikings"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The pyramids at Giza were built as royal tombs."
+  },
+  {
+    "id": "general_knowledge_0055",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally wrapped in seaweed in Japanese maki rolls?",
+    "answers": [
+      "Polenta",
+      "Sushi rice",
+      "Mashed potato",
+      "Couscous"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sushi rice is seasoned with vinegar, sugar and salt."
+  },
+  {
+    "id": "general_knowledge_0056",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which puzzle game features falling shapes made of four squares?",
+    "answers": [
+      "Bejeweled",
+      "Pac-Man",
+      "Minesweeper",
+      "Tetris"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tetris takes its name partly from the Greek prefix tetra, meaning four."
+  },
+  {
+    "id": "general_knowledge_0057",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which Nintendo game released in 2020 lets players develop a deserted island with animal residents?",
+    "answers": [
+      "Mario Kart 8 Deluxe",
+      "Splatoon 2",
+      "Luigi's Mansion 3",
+      "Animal Crossing: New Horizons"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Animal Crossing: New Horizons uses the console clock to reflect the time of day and season."
+  },
+  {
+    "id": "general_knowledge_0058",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for its black and white fur and a diet dominated by bamboo?",
+    "answers": [
+      "Brown bear",
+      "Polar bear",
+      "Giant panda",
+      "Koala"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Giant pandas have an enlarged wrist bone that works like a thumb when gripping bamboo."
+  },
+  {
+    "id": "general_knowledge_0059",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which reptile can detach its tail to escape a predator?",
+    "answers": [
+      "Crocodile",
+      "Gecko",
+      "Tortoise",
+      "Python"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Many geckos can regenerate a detached tail, although the replacement differs from the original."
+  },
+  {
+    "id": "general_knowledge_0060",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What is the traditional colour of a London double-decker bus?",
+    "answers": [
+      "Green",
+      "Purple",
+      "Red",
+      "Orange"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Red buses are an enduring symbol of London."
+  },
+  {
+    "id": "general_knowledge_0061",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features the character Princess Peach?",
+    "answers": [
+      "Sonic the Hedgehog",
+      "Super Mario Bros.",
+      "Metroid",
+      "Mega Man"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Princess Peach first appeared in Super Mario Bros. in 1985."
+  },
+  {
+    "id": "general_knowledge_0062",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company owns the video-sharing service YouTube?",
+    "answers": [
+      "Google",
+      "Microsoft",
+      "Apple",
+      "Amazon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Google acquired YouTube in 2006."
+  },
+  {
+    "id": "general_knowledge_0063",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which puzzle involves filling a grid with digits without repeating them in specified rows, columns and boxes?",
+    "answers": [
+      "Word search",
+      "Crossword",
+      "Sudoku",
+      "Jigsaw"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A standard version uses a nine-by-nine grid."
+  },
+  {
+    "id": "general_knowledge_0064",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally made by stuffing pasta parcels with cheese or meat?",
+    "answers": [
+      "Polenta",
+      "Ravioli",
+      "Risotto",
+      "Focaccia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ravioli are pasta parcels enclosing a filling between layers of dough."
+  },
+  {
+    "id": "general_knowledge_0065",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which internet service popularised the hashtag as a way to group public posts?",
+    "answers": [
+      "Skype",
+      "Twitter",
+      "Dropbox",
+      "Pinterest"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Twitter users began adopting hashtags in 2007, before the site officially supported them."
+  },
+  {
+    "id": "general_knowledge_0066",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal can regrow a lost arm?",
+    "answers": [
+      "Starfish",
+      "Penguin",
+      "Crocodile",
+      "Rabbit"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Many sea stars can regenerate lost arms over time."
+  },
+  {
+    "id": "general_knowledge_0067",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which ancient people built the Colosseum?",
+    "answers": [
+      "Vikings",
+      "Aztecs",
+      "Romans",
+      "Persians"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Colosseum opened in Rome in AD 80."
+  },
+  {
+    "id": "general_knowledge_0068",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which Nintendo character can inhale enemies and copy many of their abilities?",
+    "answers": [
+      "Yoshi",
+      "Kirby",
+      "Link",
+      "Donkey Kong"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kirby first appeared on the Game Boy in 1992."
+  },
+  {
+    "id": "general_knowledge_0069",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which word refers to the study of family ancestry?",
+    "answers": [
+      "Geology",
+      "Genealogy",
+      "Grammar",
+      "Geometry"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Records such as birth certificates help reconstruct family histories."
+  },
+  {
+    "id": "general_knowledge_0070",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which website is known for communities called subreddits?",
+    "answers": [
+      "Pinterest",
+      "Tumblr",
+      "LinkedIn",
+      "Reddit"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Subreddits organise Reddit discussions around particular topics."
+  },
+  {
+    "id": "general_knowledge_0071",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which planet is famous for its prominent rings?",
+    "answers": [
+      "Saturn",
+      "Mars",
+      "Mercury",
+      "Venus"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Saturn's rings consist largely of ice particles."
+  },
+  {
+    "id": "general_knowledge_0072",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has three hearts?",
+    "answers": [
+      "Dolphin",
+      "Shark",
+      "Turtle",
+      "Octopus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "An octopus uses two hearts to pump blood through its gills and another to circulate blood around its body."
+  },
+  {
+    "id": "general_knowledge_0073",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has a distinctive bill and lays eggs despite being a mammal?",
+    "answers": [
+      "Beaver",
+      "Platypus",
+      "Otter",
+      "Capybara"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Platypuses belong to a group of egg-laying mammals called monotremes."
+  },
+  {
+    "id": "general_knowledge_0074",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features the fictional world of Azeroth?",
+    "answers": [
+      "The Elder Scrolls",
+      "World of Warcraft",
+      "Guild Wars",
+      "Final Fantasy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "World of Warcraft launched in 2004."
+  },
+  {
+    "id": "general_knowledge_0075",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which bird is famous for stealing shiny objects in popular folklore?",
+    "answers": [
+      "Swan",
+      "Magpie",
+      "Eagle",
+      "Penguin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Research suggests that magpies are not inherently attracted to shiny objects despite the popular myth."
+  },
+  {
+    "id": "general_knowledge_0076",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game series features the fictional Umbrella Corporation?",
+    "answers": [
+      "Silent Hill",
+      "Metal Gear",
+      "Borderlands",
+      "Resident Evil"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Umbrella Corporation is central to the early Resident Evil games."
+  },
+  {
+    "id": "general_knowledge_0077",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which language uses the greeting ciao?",
+    "answers": [
+      "Finnish",
+      "Polish",
+      "Arabic",
+      "Italian"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Italian greeting ciao can mean either hello or goodbye."
+  },
+  {
+    "id": "general_knowledge_0078",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features falling blocks called tetrominoes?",
+    "answers": [
+      "Pac-Man",
+      "Tetris",
+      "Pong",
+      "Space Invaders"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Tetris uses shapes made from four connected squares."
+  },
+  {
+    "id": "general_knowledge_0079",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally prepared by deep-frying rings or balls of sweet dough?",
+    "answers": [
+      "Waffles",
+      "Crackers",
+      "Scones",
+      "Doughnuts"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Many varieties are coated with sugar or icing."
+  },
+  {
+    "id": "general_knowledge_0080",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fictional plumber has a brother named Luigi?",
+    "answers": [
+      "Sonic",
+      "Link",
+      "Mario",
+      "Kirby"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mario first appeared in the arcade game Donkey Kong."
+  },
+  {
+    "id": "general_knowledge_0081",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which word describes someone who is able to use both hands skilfully?",
+    "answers": [
+      "Ambidextrous",
+      "Introverted",
+      "Anonymous",
+      "Bilingual"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ambidextrous people can use both hands with comparable skill."
+  },
+  {
+    "id": "general_knowledge_0082",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company introduced the Xbox console?",
+    "answers": [
+      "Microsoft",
+      "Sony",
+      "Sega",
+      "Nintendo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Microsoft launched its original Xbox console in 2001."
+  },
+  {
+    "id": "general_knowledge_0083",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which language uses the word gracias to say thank you?",
+    "answers": [
+      "Swedish",
+      "Dutch",
+      "Spanish",
+      "French"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Gracias is the common Spanish expression for thanks."
+  },
+  {
+    "id": "general_knowledge_0084",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which tradition is associated with coloured powder at a spring festival in India?",
+    "answers": [
+      "Ramadan",
+      "Hanukkah",
+      "Holi",
+      "Diwali"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Participants often throw coloured powders during celebrations."
+  },
+  {
+    "id": "general_knowledge_0085",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company produces the Vespa scooter?",
+    "answers": [
+      "Ferrari",
+      "Fiat",
+      "Piaggio",
+      "Ducati"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Piaggio launched the Vespa scooter in 1946."
+  },
+  {
+    "id": "general_knowledge_0086",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which gas makes up most of the air we breathe?",
+    "answers": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Helium"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nitrogen accounts for about 78 percent of dry air by volume."
+  },
+  {
+    "id": "general_knowledge_0087",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has a reputation for moving very slowly and hanging from trees?",
+    "answers": [
+      "Sloth",
+      "Squirrel",
+      "Leopard",
+      "Baboon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sloths have a slow metabolism that helps them survive on a low-energy diet."
+  },
+  {
+    "id": "general_knowledge_0088",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally served as a Japanese soup made with fermented soybean paste?",
+    "answers": [
+      "Minestrone",
+      "Miso soup",
+      "Gazpacho",
+      "Borscht"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Miso soup gets its savoury flavour from fermented soybean paste."
+  },
+  {
+    "id": "general_knowledge_0089",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is distinguished by a black mask-like marking and a ringed tail?",
+    "answers": [
+      "Hedgehog",
+      "Mole",
+      "Raccoon",
+      "Koala"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Raccoons use their highly sensitive front paws to explore their surroundings."
+  },
+  {
+    "id": "general_knowledge_0090",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company is famous for making the Barbie doll?",
+    "answers": [
+      "Tomy",
+      "Bandai",
+      "Mattel",
+      "Hasbro"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Barbie, introduced by Mattel in 1959, has the full name Barbara Millicent Roberts."
+  },
+  {
+    "id": "general_knowledge_0091",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game is played with numbered tiles and matching ends?",
+    "answers": [
+      "Cluedo",
+      "Chess",
+      "Twister",
+      "Dominoes"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Players connect tiles by matching their markings."
+  },
+  {
+    "id": "general_knowledge_0092",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which day is named after the Norse god Thor in English?",
+    "answers": [
+      "Thursday",
+      "Monday",
+      "Saturday",
+      "Sunday"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Several English weekday names preserve references to Germanic deities."
+  },
+  {
+    "id": "general_knowledge_0093",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal communicates food locations using a waggle dance?",
+    "answers": [
+      "Honeybee",
+      "Ant",
+      "Butterfly",
+      "Dragonfly"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The waggle dance conveys information about the direction and distance of food."
+  },
+  {
+    "id": "general_knowledge_0094",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which holiday marks the end of Ramadan?",
+    "answers": [
+      "Hanukkah",
+      "Diwali",
+      "Eid al-Fitr",
+      "Vesak"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Eid al-Fitr marks the end of Ramadan and is often celebrated with communal meals."
+  },
+  {
+    "id": "general_knowledge_0095",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company created the Chrome web browser?",
+    "answers": [
+      "Google",
+      "Mozilla",
+      "Apple",
+      "IBM"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Chrome was first released in 2008."
+  },
+  {
+    "id": "general_knowledge_0096",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is the largest living rodent?",
+    "answers": [
+      "Beaver",
+      "Porcupine",
+      "Capybara",
+      "Guinea pig"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Capybaras are semi-aquatic mammals native to South America."
+  },
+  {
+    "id": "general_knowledge_0097",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal is known for a powerful punch delivered by its specialised front limbs?",
+    "answers": [
+      "Lobster",
+      "Mantis shrimp",
+      "Hermit crab",
+      "Sea cucumber"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Some mantis shrimp strike prey with club-like appendages."
+  },
+  {
+    "id": "general_knowledge_0098",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company introduced the iPhone in 2007?",
+    "answers": [
+      "Nokia",
+      "Sony",
+      "Apple",
+      "Samsung"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Apple introduced the iPhone in 2007, combining a phone and touchscreen media player."
+  },
+  {
+    "id": "general_knowledge_0099",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally served as a Spanish cold tomato soup?",
+    "answers": [
+      "Pho",
+      "Gazpacho",
+      "Goulash",
+      "Miso soup"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gazpacho is particularly associated with Andalusia in southern Spain."
+  },
+  {
+    "id": "general_knowledge_0100",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features a fictional adventurer called Nathan Drake?",
+    "answers": [
+      "Uncharted",
+      "Tomb Raider",
+      "Hitman",
+      "Just Cause"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Nathan Drake debuted in Uncharted: Drake’s Fortune in 2007."
+  },
+  {
+    "id": "general_knowledge_0101",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fruit traditionally forms the base of marmalade in Britain?",
+    "answers": [
+      "Melon",
+      "Strawberry",
+      "Orange",
+      "Grape"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Seville oranges are often used for their bitter flavour."
+  },
+  {
+    "id": "general_knowledge_0102",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which board game features armies and territories on a world map?",
+    "answers": [
+      "Jenga",
+      "Cluedo",
+      "Scrabble",
+      "Risk"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Players compete to control territories."
+  },
+  {
+    "id": "general_knowledge_0103",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What does RSVP ask a guest to do?",
+    "answers": [
+      "Bring a gift",
+      "Reply to an invitation",
+      "Arrive early",
+      "Wear formal clothes"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hosts use the requested response to plan attendance."
+  },
+  {
+    "id": "general_knowledge_0104",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for its ability to squirt ink when threatened?",
+    "answers": [
+      "Lobster",
+      "Clam",
+      "Jellyfish",
+      "Squid"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Squid ink can help obscure the animal as it escapes predators."
+  },
+  {
+    "id": "general_knowledge_0105",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game uses a spinner directing players to place hands and feet on coloured circles?",
+    "answers": [
+      "Risk",
+      "Monopoly",
+      "Jenga",
+      "Twister"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Twister uses a spinner to assign hands and feet to coloured circles."
+  },
+  {
+    "id": "general_knowledge_0106",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which part of the body contains the patella?",
+    "answers": [
+      "Elbow",
+      "Wrist",
+      "Knee",
+      "Shoulder"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The patella helps protect the knee joint and improves leverage for leg muscles."
+  },
+  {
+    "id": "general_knowledge_0107",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game series includes a character called Pikachu?",
+    "answers": [
+      "Digimon World",
+      "Super Mario",
+      "Pokémon",
+      "Final Fantasy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pikachu stores electricity in its cheek pouches in the fictional Pokémon world."
+  },
+  {
+    "id": "general_knowledge_0108",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has a distinctive long trunk?",
+    "answers": [
+      "Hippopotamus",
+      "Rhinoceros",
+      "Giraffe",
+      "Elephant"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "An elephant’s trunk contains thousands of muscle units and can grasp objects as small as a single piece of fruit."
+  },
+  {
+    "id": "general_knowledge_0109",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which purple dragon debuted on the original PlayStation in 1998?",
+    "answers": [
+      "Yoshi",
+      "Spyro",
+      "Bowser",
+      "Toothless"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Spyro was originally developed by Insomniac Games."
+  },
+  {
+    "id": "general_knowledge_0110",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally shaped into a ring and boiled before baking?",
+    "answers": [
+      "Bagel",
+      "Waffle",
+      "Muffin",
+      "Scone"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Boiling the dough helps create its chewy crust."
+  },
+  {
+    "id": "general_knowledge_0111",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which social network was founded by Mark Zuckerberg and fellow students in 2004?",
+    "answers": [
+      "LinkedIn",
+      "Facebook",
+      "Pinterest",
+      "Reddit"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Facebook began as a network for university students."
+  },
+  {
+    "id": "general_knowledge_0112",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for its distinctive laugh-like call?",
+    "answers": [
+      "Polar bear",
+      "Spotted hyena",
+      "Red fox",
+      "Giant panda"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Spotted hyenas use their laughter-like calls in social interactions."
+  },
+  {
+    "id": "general_knowledge_0113",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which board game uses a piece called a rook?",
+    "answers": [
+      "Backgammon",
+      "Checkers",
+      "Go",
+      "Chess"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A rook moves along ranks and files."
+  },
+  {
+    "id": "general_knowledge_0114",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company makes the Corolla car?",
+    "answers": [
+      "Ford",
+      "Volkswagen",
+      "Honda",
+      "Toyota"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Toyota introduced the Corolla in 1966."
+  },
+  {
+    "id": "general_knowledge_0115",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company created the first PlayStation's rival console called the Saturn?",
+    "answers": [
+      "Sega",
+      "Nintendo",
+      "Microsoft",
+      "Atari"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Sega Saturn launched in Japan in 1994."
+  },
+  {
+    "id": "general_knowledge_0116",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which organisation is associated with the Firefox web browser?",
+    "answers": [
+      "Oracle",
+      "Mozilla",
+      "Adobe",
+      "Nvidia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mozilla released Firefox 1.0 in 2004."
+  },
+  {
+    "id": "general_knowledge_0117",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which marine mammal has visible external ear flaps and is often trained to balance a ball?",
+    "answers": [
+      "Sea lion",
+      "Flamingo",
+      "Bison",
+      "Wolf"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Trained sea lions can balance objects using their snouts."
+  },
+  {
+    "id": "general_knowledge_0118",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company produces the Kindle e-reader?",
+    "answers": [
+      "Apple",
+      "Google",
+      "Dell",
+      "Amazon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Amazon launched the first Kindle in 2007."
+  },
+  {
+    "id": "general_knowledge_0119",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which social media platform originally limited posts to 140 characters?",
+    "answers": [
+      "Instagram",
+      "Facebook",
+      "Twitter",
+      "Snapchat"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Twitter launched in 2006 and was renamed X in 2023."
+  },
+  {
+    "id": "general_knowledge_0120",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which brand is associated with the slogan Just Do It?",
+    "answers": [
+      "Puma",
+      "Adidas",
+      "Nike",
+      "Fila"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nike introduced its Just Do It advertising slogan in 1988."
+  },
+  {
+    "id": "general_knowledge_0121",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for using a sponge as a tool while searching for food on the seabed?",
+    "answers": [
+      "Bottlenose dolphin",
+      "Blue whale",
+      "Harbour seal",
+      "Manatee"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Some bottlenose dolphins in Shark Bay protect their snouts with marine sponges."
+  },
+  {
+    "id": "general_knowledge_0122",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally cooked in a shell and served with garlic butter in French cuisine?",
+    "answers": [
+      "Mussels",
+      "Quail eggs",
+      "Oysters",
+      "Escargots"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Escargots are commonly prepared with edible land snails, often served with garlic butter."
+  },
+  {
+    "id": "general_knowledge_0123",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has a long spiral tusk that inspired comparisons with unicorns?",
+    "answers": [
+      "Narwhal",
+      "Beluga",
+      "Orca",
+      "Dugong"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A narwhal's tusk is an elongated tooth."
+  },
+  {
+    "id": "general_knowledge_0124",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which nut is used to make traditional pralines in many recipes from the southern United States?",
+    "answers": [
+      "Pistachio",
+      "Cashew",
+      "Pecan",
+      "Macadamia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pecan pralines are closely associated with New Orleans."
+  },
+  {
+    "id": "general_knowledge_0125",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally made by soaking bread in egg and frying it?",
+    "answers": [
+      "Porridge",
+      "Oatcake",
+      "Croissant",
+      "French toast"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "French toast is made by soaking bread in an egg mixture before frying it."
+  },
+  {
+    "id": "general_knowledge_0126",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which insect is known for migrating between Canada and Mexico?",
+    "answers": [
+      "Ladybird",
+      "Honeybee",
+      "Monarch butterfly",
+      "Praying mantis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Monarch butterflies travel long distances to overwinter in Mexico."
+  },
+  {
+    "id": "general_knowledge_0127",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for carrying a pouch of skin on its throat to display during courtship?",
+    "answers": [
+      "Penguin",
+      "Puffin",
+      "Albatross",
+      "Frigatebird"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Male frigatebirds inflate a red throat pouch during courtship."
+  },
+  {
+    "id": "general_knowledge_0128",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally made from layers of coffee-soaked biscuits and mascarpone?",
+    "answers": [
+      "Tiramisu",
+      "Gelato",
+      "Cannoli",
+      "Panna cotta"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tiramisu is an Italian dessert whose name roughly means pick me up."
+  },
+  {
+    "id": "general_knowledge_0129",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which metal gives the Statue of Liberty its green surface as it weathers?",
+    "answers": [
+      "Iron",
+      "Copper",
+      "Silver",
+      "Aluminium"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Copper develops a protective patina through reactions with the environment."
+  },
+  {
+    "id": "general_knowledge_0130",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which organ produces insulin in the human body?",
+    "answers": [
+      "Pancreas",
+      "Liver",
+      "Stomach",
+      "Spleen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Insulin is produced by beta cells in the pancreas."
+  },
+  {
+    "id": "general_knowledge_0131",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which puzzle game features an artificial intelligence named GLaDOS?",
+    "answers": [
+      "Half-Life",
+      "Portal",
+      "Doom",
+      "Quake"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Portal uses paired openings that allow players to travel between distant surfaces."
+  },
+  {
+    "id": "general_knowledge_0132",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What is the main ingredient in traditional hummus?",
+    "answers": [
+      "Chickpeas",
+      "Potatoes",
+      "Sweetcorn",
+      "Rice"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tahini and lemon juice are common additional ingredients."
+  },
+  {
+    "id": "general_knowledge_0133",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which confection is traditionally toasted over a campfire to make s'mores?",
+    "answers": [
+      "Toffee",
+      "Marzipan",
+      "Marshmallow",
+      "Fudge"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Marshmallows are toasted and paired with chocolate and crackers in a traditional s’more."
+  },
+  {
+    "id": "general_knowledge_0134",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company created the original Macintosh computer?",
+    "answers": [
+      "IBM",
+      "Dell",
+      "Apple",
+      "HP"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Macintosh was introduced in 1984 with a graphical user interface."
+  },
+  {
+    "id": "general_knowledge_0135",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for having an exceptionally long lifespan and a domed shell?",
+    "answers": [
+      "Iguana",
+      "Giant tortoise",
+      "Crocodile",
+      "Komodo dragon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Some giant tortoises have lived for more than a century."
+  },
+  {
+    "id": "general_knowledge_0136",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which North American marsupial is known for playing dead when threatened?",
+    "answers": [
+      "Gorilla",
+      "Moose",
+      "Cheetah",
+      "Opossum"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Opossums can enter an involuntary state resembling death when threatened."
+  },
+  {
+    "id": "general_knowledge_0137",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game character is known for spinning through crates and collecting Wumpa fruit?",
+    "answers": [
+      "Sonic",
+      "Rayman",
+      "Crash Bandicoot",
+      "Donkey Kong"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Crash Bandicoot made his debut on the original PlayStation in 1996."
+  },
+  {
+    "id": "general_knowledge_0138",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is a Greek dip made with yogurt and cucumber?",
+    "answers": [
+      "Guacamole",
+      "Salsa",
+      "Hummus",
+      "Tzatziki"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Garlic and herbs are common additions."
+  },
+  {
+    "id": "general_knowledge_0139",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which Roman festival is associated with December feasting and gift-giving?",
+    "answers": [
+      "Lupercalia",
+      "Floralia",
+      "Vestalia",
+      "Saturnalia"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Saturnalia honoured the Roman god Saturn."
+  },
+  {
+    "id": "general_knowledge_0140",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game series features a vault dweller in a post-apocalyptic world?",
+    "answers": [
+      "Assassin's Creed",
+      "Far Cry",
+      "Civilization",
+      "Fallout"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Fallout combines retro-futuristic design with alternate history."
+  },
+  {
+    "id": "general_knowledge_0141",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which body part contains the smallest bones in humans?",
+    "answers": [
+      "Hand",
+      "Foot",
+      "Ear",
+      "Nose"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The middle ear contains three tiny bones that transmit sound vibrations."
+  },
+  {
+    "id": "general_knowledge_0142",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which religious celebration traditionally uses a nine-branched lamp called a hanukkiah?",
+    "answers": [
+      "Hanukkah",
+      "Easter",
+      "Diwali",
+      "Passover"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "One branch holds the helper candle used to light the others."
+  },
+  {
+    "id": "general_knowledge_0143",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "What is the main ingredient in guacamole?",
+    "answers": [
+      "Avocado",
+      "Courgette",
+      "Pea",
+      "Cucumber"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Guacamole originated in Mexico."
+  },
+  {
+    "id": "general_knowledge_0144",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company is known for its Golden Arches logo?",
+    "answers": [
+      "Subway",
+      "McDonald's",
+      "KFC",
+      "Burger King"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The golden arches of McDonald’s originated in the architecture of its early restaurants."
+  },
+  {
+    "id": "general_knowledge_0145",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is a traditional accompaniment to fish and chips in Britain?",
+    "answers": [
+      "Chocolate sauce",
+      "Peanut butter",
+      "Mushy peas",
+      "Maple syrup"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dried marrowfat peas are commonly used to prepare it."
+  },
+  {
+    "id": "general_knowledge_0146",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for its ability to sleep while hanging upside down?",
+    "answers": [
+      "Owl",
+      "Squirrel",
+      "Sloth",
+      "Bat"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Many bats roost upside down using specialised feet."
+  },
+  {
+    "id": "general_knowledge_0147",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game involves placing letters on a board to form words?",
+    "answers": [
+      "Risk",
+      "Scrabble",
+      "Backgammon",
+      "Battleship"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Letter tiles have different point values."
+  },
+  {
+    "id": "general_knowledge_0148",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is a flat, round bread often used to wrap Mexican fillings?",
+    "answers": [
+      "Baguette",
+      "Brioche",
+      "Scone",
+      "Tortilla"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tortillas may be made from corn or wheat flour."
+  },
+  {
+    "id": "general_knowledge_0149",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game involves removing wooden blocks from a tower?",
+    "answers": [
+      "Mahjong",
+      "Sudoku",
+      "Dominoes",
+      "Jenga"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Players lose when their move causes the tower to collapse."
+  },
+  {
+    "id": "general_knowledge_0150",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "On which occasion do people traditionally count down to midnight on 31 December?",
+    "answers": [
+      "Thanksgiving",
+      "New Year's Eve",
+      "Halloween",
+      "Easter Sunday"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "New Year's Eve celebrations often include fireworks and public gatherings."
+  },
+  {
+    "id": "general_knowledge_0151",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which part of the human eye controls how much light enters?",
+    "answers": [
+      "Retina",
+      "Cornea",
+      "Iris",
+      "Optic nerve"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The iris changes pupil size in response to light."
+  },
+  {
+    "id": "general_knowledge_0152",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has a tongue that is often dark blue or purple?",
+    "answers": [
+      "Horse",
+      "Pig",
+      "Elephant",
+      "Giraffe"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A giraffe uses its long tongue to grasp leaves and shoots."
+  },
+  {
+    "id": "general_knowledge_0153",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which festival is commonly called the Festival of Lights in Hindu traditions?",
+    "answers": [
+      "Eid al-Adha",
+      "Diwali",
+      "Holi",
+      "Passover"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Oil lamps and decorative lights are common features."
+  },
+  {
+    "id": "general_knowledge_0154",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which plant produces the beans used to make chocolate?",
+    "answers": [
+      "Coffee",
+      "Cacao",
+      "Vanilla",
+      "Cinnamon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Cacao seeds are fermented and dried before chocolate production."
+  },
+  {
+    "id": "general_knowledge_0155",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is traditionally used to guard flocks against predators?",
+    "answers": [
+      "Llama",
+      "Zebra",
+      "Hippo",
+      "Giraffe"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Some farmers use llamas to protect sheep from smaller predators."
+  },
+  {
+    "id": "general_knowledge_0156",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is known for carrying its young in a pouch?",
+    "answers": [
+      "Elephant",
+      "Wolf",
+      "Horse",
+      "Kangaroo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kangaroo joeys continue developing inside their mother’s pouch."
+  },
+  {
+    "id": "general_knowledge_0157",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game is set in the fictional city of Los Santos?",
+    "answers": [
+      "Red Dead Redemption 2",
+      "Cyberpunk 2077",
+      "Watch Dogs",
+      "Grand Theft Auto V"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Los Santos draws inspiration from Los Angeles."
+  },
+  {
+    "id": "general_knowledge_0158",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game series features the fictional city of Rapture?",
+    "answers": [
+      "Fallout",
+      "Mass Effect",
+      "Borderlands",
+      "BioShock"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Rapture is an underwater city in the original BioShock."
+  },
+  {
+    "id": "general_knowledge_0159",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game series features the fictional kingdom of Hyrule?",
+    "answers": [
+      "The Legend of Zelda",
+      "Final Fantasy",
+      "Animal Crossing",
+      "Kingdom Hearts"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hyrule is the setting for many adventures starring Link."
+  },
+  {
+    "id": "general_knowledge_0160",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which holiday is associated with a carved pumpkin called a jack-o'-lantern?",
+    "answers": [
+      "Easter",
+      "Thanksgiving",
+      "Halloween",
+      "Valentine's Day"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Early jack-o'-lantern traditions in Ireland used carved turnips."
+  },
+  {
+    "id": "general_knowledge_0161",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features a murder mystery involving suspects, rooms and weapons?",
+    "answers": [
+      "Cluedo",
+      "Risk",
+      "Scrabble",
+      "Monopoly"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Players use deduction to identify the solution."
+  },
+  {
+    "id": "general_knowledge_0162",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal builds dams in rivers and streams?",
+    "answers": [
+      "Beaver",
+      "Otter",
+      "Hare",
+      "Badger"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Beaver dams can create wetlands that provide habitats for other species."
+  },
+  {
+    "id": "general_knowledge_0163",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game franchise features the character Scorpion?",
+    "answers": [
+      "Tekken",
+      "Street Fighter",
+      "Soulcalibur",
+      "Mortal Kombat"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Scorpion appeared in the first Mortal Kombat arcade game in 1992."
+  },
+  {
+    "id": "general_knowledge_0164",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal can change its skin texture to blend into its surroundings?",
+    "answers": [
+      "Dolphin",
+      "Octopus",
+      "Seal",
+      "Penguin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Octopuses use specialised skin structures to alter their appearance."
+  },
+  {
+    "id": "general_knowledge_0165",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which bird is capable of hovering and flying backwards?",
+    "answers": [
+      "Hummingbird",
+      "Owl",
+      "Eagle",
+      "Penguin"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hummingbirds use rapid wing movements to hover and manoeuvre."
+  },
+  {
+    "id": "general_knowledge_0166",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fictional detective lives at 221B Baker Street?",
+    "answers": [
+      "Miss Marple",
+      "Sherlock Holmes",
+      "Nancy Drew",
+      "Hercule Poirot"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sherlock Holmes lives at the fictional address 221B Baker Street."
+  },
+  {
+    "id": "general_knowledge_0167",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which invention is associated with the Wright brothers' flight at Kitty Hawk in 1903?",
+    "answers": [
+      "Powered aeroplane",
+      "Helicopter",
+      "Hot-air balloon",
+      "Glider parachute"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Wright Flyer made controlled powered flights in December 1903."
+  },
+  {
+    "id": "general_knowledge_0168",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fruit is dried to make a prune?",
+    "answers": [
+      "Pear",
+      "Apricot",
+      "Plum",
+      "Apple"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Prunes are usually made from varieties suitable for drying."
+  },
+  {
+    "id": "general_knowledge_0169",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game uses a grid with ships that players try to locate?",
+    "answers": [
+      "Twister",
+      "Battleship",
+      "Checkers",
+      "Cluedo"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Players call coordinates to identify their opponent's hidden vessels."
+  },
+  {
+    "id": "general_knowledge_0170",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company makes the PlayStation console?",
+    "answers": [
+      "Sony",
+      "Panasonic",
+      "Microsoft",
+      "Nintendo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The original PlayStation launched in Japan in December 1994."
+  },
+  {
+    "id": "general_knowledge_0171",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "What was eBay originally called when it launched in 1995?",
+    "answers": [
+      "TradeNet",
+      "MarketPlace",
+      "AuctionWeb",
+      "BuyWeb"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "AuctionWeb was renamed eBay in 1997."
+  },
+  {
+    "id": "general_knowledge_0172",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which part of the body contains the femur?",
+    "answers": [
+      "Thigh",
+      "Forearm",
+      "Neck",
+      "Chest"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The femur is the longest bone in the human body."
+  },
+  {
+    "id": "general_knowledge_0173",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which video game franchise features the character Kratos?",
+    "answers": [
+      "God of War",
+      "Dark Souls",
+      "Devil May Cry",
+      "Diablo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kratos was introduced in God of War in 2005."
+  },
+  {
+    "id": "general_knowledge_0174",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is noted for its large, fan-shaped tail display?",
+    "answers": [
+      "Pigeon",
+      "Crow",
+      "Sparrow",
+      "Peacock"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Male peafowl fan out their elaborate tail coverts during courtship."
+  },
+  {
+    "id": "general_knowledge_0175",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game series features a vault-dwelling mascot called Vault Boy?",
+    "answers": [
+      "Fallout",
+      "Mass Effect",
+      "Borderlands",
+      "BioShock"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Fallout uses a retrofuturistic style inspired by mid-twentieth-century visions of the future."
+  },
+  {
+    "id": "general_knowledge_0176",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which planet is closest to the Sun?",
+    "answers": [
+      "Venus",
+      "Earth",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mercury completes an orbit around the Sun in about 88 Earth days."
+  },
+  {
+    "id": "general_knowledge_0177",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company created the original Game Boy handheld console?",
+    "answers": [
+      "Nintendo",
+      "Sony",
+      "Atari",
+      "Sega"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Game Boy used a monochrome LCD and interchangeable game cartridges."
+  },
+  {
+    "id": "general_knowledge_0178",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for inflating itself when threatened?",
+    "answers": [
+      "Tuna",
+      "Pufferfish",
+      "Sardine",
+      "Salmon"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pufferfish can rapidly swallow water to inflate their bodies."
+  },
+  {
+    "id": "general_knowledge_0179",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which holiday is traditionally associated with the three-leaved shamrock?",
+    "answers": [
+      "Halloween",
+      "St Patrick’s Day",
+      "Easter",
+      "Boxing Day"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The shamrock is traditionally associated with Ireland and St Patrick."
+  },
+  {
+    "id": "general_knowledge_0180",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for its ability to walk on water using surface tension?",
+    "answers": [
+      "Water strider",
+      "Dragonfly",
+      "Ant",
+      "Butterfly"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Water striders have water-repellent hairs on their legs."
+  },
+  {
+    "id": "general_knowledge_0181",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fruit is covered with small structures called achenes?",
+    "answers": [
+      "Peach",
+      "Plum",
+      "Strawberry",
+      "Cherry"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Each achene on a strawberry’s surface contains a seed."
+  },
+  {
+    "id": "general_knowledge_0182",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which date is traditionally called Boxing Day in Britain?",
+    "answers": [
+      "26 December",
+      "1 January",
+      "24 December",
+      "31 October"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Boxing Day falls on 26 December and is associated with the tradition of giving Christmas boxes."
+  },
+  {
+    "id": "general_knowledge_0183",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which bird is known for imitating sounds such as camera shutters and other birds?",
+    "answers": [
+      "Puffin",
+      "Pelican",
+      "Stork",
+      "Lyrebird"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lyrebirds are remarkable vocal mimics native to Australia."
+  },
+  {
+    "id": "general_knowledge_0184",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features a battle royale mode on a shrinking island?",
+    "answers": [
+      "The Sims",
+      "Minecraft",
+      "Tetris",
+      "Fortnite"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Fortnite Battle Royale was launched in 2017."
+  },
+  {
+    "id": "general_knowledge_0185",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for spraying a strong-smelling defensive liquid?",
+    "answers": [
+      "Deer",
+      "Rabbit",
+      "Squirrel",
+      "Skunk"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Skunks can release a strong-smelling liquid from glands near the base of their tail."
+  },
+  {
+    "id": "general_knowledge_0186",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally made with layers of pasta sheets?",
+    "answers": [
+      "Paella",
+      "Risotto",
+      "Lasagne",
+      "Gnocchi"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lasagne is made by layering pasta sheets with sauces and other fillings."
+  },
+  {
+    "id": "general_knowledge_0187",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which annual celebration in the United States falls on the fourth Thursday of November?",
+    "answers": [
+      "Thanksgiving",
+      "Memorial Day",
+      "Labor Day",
+      "Independence Day"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Thanksgiving in the United States is celebrated on the fourth Thursday of November."
+  },
+  {
+    "id": "general_knowledge_0188",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has a shell made from fused ribs and other bones?",
+    "answers": [
+      "Crab",
+      "Turtle",
+      "Snail",
+      "Lobster"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A turtle's shell is an integral part of its skeleton."
+  },
+  {
+    "id": "general_knowledge_0189",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which fictional character is the mascot of the Linux kernel?",
+    "answers": [
+      "A fox",
+      "Tux the penguin",
+      "A blue hedgehog",
+      "A green robot"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Tux was designed by Larry Ewing in 1996."
+  },
+  {
+    "id": "general_knowledge_0190",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features properties named Boardwalk and Park Place in its classic US edition?",
+    "answers": [
+      "Cluedo",
+      "Monopoly",
+      "Scrabble",
+      "Risk"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Players collect rent from opponents who land on their properties."
+  },
+  {
+    "id": "general_knowledge_0191",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game franchise lets players manage virtual people and their homes?",
+    "answers": [
+      "Age of Empires",
+      "Doom",
+      "Need for Speed",
+      "The Sims"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The original Sims game was released in 2000."
+  },
+  {
+    "id": "general_knowledge_0192",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which language is traditionally written with the Cyrillic alphabet among these options?",
+    "answers": [
+      "English",
+      "Italian",
+      "Spanish",
+      "Russian"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cyrillic is also used by several other languages."
+  },
+  {
+    "id": "general_knowledge_0193",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which spice gives many curry blends a distinctive yellow colour?",
+    "answers": [
+      "Cloves",
+      "Cumin",
+      "Turmeric",
+      "Cardamom"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Turmeric contains curcumin, a yellow pigment."
+  },
+  {
+    "id": "general_knowledge_0194",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which human body part is covered by enamel?",
+    "answers": [
+      "Fingernails",
+      "Hair",
+      "Teeth",
+      "Skin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tooth enamel is the hardest tissue in the human body."
+  },
+  {
+    "id": "general_knowledge_0195",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally made from cooked cornmeal in Italy?",
+    "answers": [
+      "Quinoa",
+      "Couscous",
+      "Porridge made from oats",
+      "Polenta"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Polenta can be served as a soft porridge or cooled and cut into slices."
+  },
+  {
+    "id": "general_knowledge_0196",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is traditionally made from mashed sesame seeds?",
+    "answers": [
+      "Tahini",
+      "Pesto",
+      "Mayonnaise",
+      "Ketchup"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tahini is made from ground sesame seeds and is used in both savoury dishes and sweets."
+  },
+  {
+    "id": "general_knowledge_0197",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal is famous for using stones to open shellfish while floating on its back?",
+    "answers": [
+      "Harbour seal",
+      "Manatee",
+      "Sea otter",
+      "Walrus"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Some individuals use stones as anvils while feeding."
+  },
+  {
+    "id": "general_knowledge_0198",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which animal has a long sticky tongue used to catch ants and termites?",
+    "answers": [
+      "Giraffe",
+      "Zebra",
+      "Hippo",
+      "Anteater"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Anteaters use their elongated snouts and long tongues to feed on insects."
+  },
+  {
+    "id": "general_knowledge_0199",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which food is made by cooking rice slowly in stock in Italian cuisine?",
+    "answers": [
+      "Polenta",
+      "Ravioli",
+      "Focaccia",
+      "Risotto"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Stirring helps release starch and create a creamy texture."
+  },
+  {
+    "id": "general_knowledge_0200",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which game features a character named Ezio Auditore?",
+    "answers": [
+      "Hitman",
+      "Assassin's Creed",
+      "Uncharted",
+      "Prince of Persia"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ezio was introduced in Assassin's Creed II in 2009."
+  },
+  {
+    "id": "general_knowledge_0201",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which leader is associated with the Salt March of 1930?",
+    "answers": [
+      "Nelson Mandela",
+      "Jawaharlal Nehru",
+      "Martin Luther King Jr.",
+      "Mahatma Gandhi"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mahatma Gandhi led a protest against British colonial control over salt production."
+  },
+  {
+    "id": "general_knowledge_0202",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist painted The Persistence of Memory?",
+    "answers": [
+      "René Magritte",
+      "Henri Matisse",
+      "Pablo Picasso",
+      "Salvador Dalí"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Salvador Dalí painted the famously limp clocks in The Persistence of Memory in 1931."
+  },
+  {
+    "id": "general_knowledge_0203",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist created the mural The Last Supper in Milan?",
+    "answers": [
+      "Raphael",
+      "Titian",
+      "Michelangelo",
+      "Leonardo da Vinci"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Leonardo da Vinci’s Last Supper depicts the moment Jesus announces a betrayal."
+  },
+  {
+    "id": "general_knowledge_0204",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historic wall was constructed across northern England during Roman rule beginning in AD 122?",
+    "answers": [
+      "Hadrian's Wall",
+      "Great Wall of China",
+      "Antonine Wall",
+      "Berlin Wall"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hadrian’s Wall marked a frontier of the Roman province of Britain."
+  },
+  {
+    "id": "general_knowledge_0205",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal traditionally supplies the milk for a protected type of mozzarella from Campania?",
+    "answers": [
+      "Camel",
+      "Sheep",
+      "Water buffalo",
+      "Goat"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Water buffalo milk is used to make Mozzarella di Bufala Campana, a protected Italian cheese."
+  },
+  {
+    "id": "general_knowledge_0206",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historic agreement established the European Economic Community in 1957?",
+    "answers": [
+      "Treaty of Rome",
+      "Treaty of Nice",
+      "Treaty of Maastricht",
+      "Treaty of Lisbon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Six countries signed the founding agreement."
+  },
+  {
+    "id": "general_knowledge_0207",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which everyday object was invented by Walter Hunt in 1849 to help pay a debt?",
+    "answers": [
+      "Safety pin",
+      "Paper clip",
+      "Zipper",
+      "Stapler"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Walter Hunt sold the patent rights to his safety pin for 400 dollars."
+  },
+  {
+    "id": "general_knowledge_0208",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company introduced the ThinkPad laptop brand in 1992?",
+    "answers": [
+      "IBM",
+      "Compaq",
+      "Dell",
+      "Apple"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Early models were recognised by their black cases and red pointing sticks."
+  },
+  {
+    "id": "general_knowledge_0209",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which condiment is traditionally prepared by grating the stem of a Japanese plant related to mustard?",
+    "answers": [
+      "Sriracha",
+      "Tahini",
+      "Wasabi",
+      "Harissa"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Fresh wasabi loses much of its pungency after grating, so it is often prepared just before serving."
+  },
+  {
+    "id": "general_knowledge_0210",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which painter created The Birth of Venus?",
+    "answers": [
+      "Sandro Botticelli",
+      "Raphael",
+      "Titian",
+      "Caravaggio"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sandro Botticelli depicted Venus arriving on a shell in his famous Renaissance painting."
+  },
+  {
+    "id": "general_knowledge_0211",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which treaty formally ended the state of war between Germany and the principal Allied powers after the First World War?",
+    "answers": [
+      "Treaty of Versailles",
+      "Treaty of Brest-Litovsk",
+      "Treaty of Tordesillas",
+      "Treaty of Utrecht"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Treaty of Versailles was signed in 1919 at a palace near Paris."
+  },
+  {
+    "id": "general_knowledge_0212",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which bean is fermented to make the Japanese food natto?",
+    "answers": [
+      "Soybean",
+      "Kidney bean",
+      "Black bean",
+      "Lima bean"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Fermented soybeans give natto its characteristic sticky texture."
+  },
+  {
+    "id": "general_knowledge_0213",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which dessert is made by baking a custard and caramelising sugar on its surface?",
+    "answers": [
+      "Tiramisu",
+      "Panna cotta",
+      "Crème brûlée",
+      "Pavlova"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Crème brûlée combines a soft custard with a brittle caramelised sugar topping."
+  },
+  {
+    "id": "general_knowledge_0214",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist painted American Gothic?",
+    "answers": [
+      "Grant Wood",
+      "Jackson Pollock",
+      "Norman Rockwell",
+      "Edward Hopper"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Grant Wood’s American Gothic depicts two figures in front of a Gothic-style window."
+  },
+  {
+    "id": "general_knowledge_0215",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which game studio created the original Angry Birds?",
+    "answers": [
+      "Supercell",
+      "King",
+      "Ubisoft",
+      "Rovio"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Angry Birds was first released in 2009 by the Finnish studio Rovio."
+  },
+  {
+    "id": "general_knowledge_0216",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ancient Greek philosopher taught Alexander the Great?",
+    "answers": [
+      "Epicurus",
+      "Socrates",
+      "Plato",
+      "Aristotle"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Aristotle founded a school in Athens known as the Lyceum."
+  },
+  {
+    "id": "general_knowledge_0217",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which country is associated with the traditional craft of making Delftware?",
+    "answers": [
+      "Portugal",
+      "Netherlands",
+      "Sweden",
+      "Austria"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Delftware from the Netherlands is especially known for its blue and white decoration."
+  },
+  {
+    "id": "general_knowledge_0218",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "What is the main ingredient in traditional marzipan?",
+    "answers": [
+      "Cashews",
+      "Walnuts",
+      "Almonds",
+      "Hazelnuts"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ground nuts are combined with sugar to form a pliable paste."
+  },
+  {
+    "id": "general_knowledge_0219",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist painted Guernica?",
+    "answers": [
+      "Salvador Dalí",
+      "Pablo Picasso",
+      "Diego Rivera",
+      "Joan Miró"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pablo Picasso created the large monochrome painting Guernica in 1937."
+  },
+  {
+    "id": "general_knowledge_0220",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which explorer's expedition completed the first circumnavigation of the world after his death?",
+    "answers": [
+      "Vasco da Gama",
+      "Ferdinand Magellan",
+      "Christopher Columbus",
+      "James Cook"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Juan Sebastián Elcano commanded the surviving ship on its return."
+  },
+  {
+    "id": "general_knowledge_0221",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the novel The Picture of Dorian Gray?",
+    "answers": [
+      "Robert Louis Stevenson",
+      "Charles Dickens",
+      "Thomas Hardy",
+      "Oscar Wilde"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Oscar Wilde explored vanity and moral corruption through a mysterious portrait in The Picture of Dorian Gray."
+  },
+  {
+    "id": "general_knowledge_0222",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ancient civilisation is associated with cuneiform writing's earliest development?",
+    "answers": [
+      "Romans",
+      "Sumerians",
+      "Phoenicians",
+      "Vikings"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Wedge-shaped signs were impressed into clay tablets."
+  },
+  {
+    "id": "general_knowledge_0223",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "What is the coarse product of milling durum wheat that is commonly used in pasta?",
+    "answers": [
+      "Rice flour",
+      "Cornmeal",
+      "Semolina",
+      "Tapioca"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Semolina is made from the endosperm of durum wheat."
+  },
+  {
+    "id": "general_knowledge_0224",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ancient city was buried by the eruption of Mount Vesuvius in AD 79 alongside Herculaneum?",
+    "answers": [
+      "Carthage",
+      "Pompeii",
+      "Sparta",
+      "Athens"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Volcanic deposits preserved many buildings and objects."
+  },
+  {
+    "id": "general_knowledge_0225",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ingredient is the base of traditional falafel in many Levantine recipes?",
+    "answers": [
+      "Rice",
+      "Potatoes",
+      "Chickpeas",
+      "Lentils"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Egyptian versions are often made with fava beans instead."
+  },
+  {
+    "id": "general_knowledge_0226",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which civilisation famously used the Long Count calendar in its monumental inscriptions?",
+    "answers": [
+      "Vikings",
+      "Maya",
+      "Romans",
+      "Persians"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Maya Long Count calendar records dates across extended periods."
+  },
+  {
+    "id": "general_knowledge_0227",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which region is traditionally associated with the embroidery-rich garment called a sari?",
+    "answers": [
+      "South Asia",
+      "Polynesia",
+      "Scandinavia",
+      "Central America"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The sari is a traditional South Asian garment made from a length of draped fabric."
+  },
+  {
+    "id": "general_knowledge_0228",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which short-video app absorbed Musical.ly in 2018?",
+    "answers": [
+      "TikTok",
+      "Instagram",
+      "Snapchat",
+      "Pinterest"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Musical.ly accounts were merged into TikTok in 2018."
+  },
+  {
+    "id": "general_knowledge_0229",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which spacecraft carried the first humans to land on the Moon?",
+    "answers": [
+      "Apollo 11",
+      "Apollo 8",
+      "Gemini 4",
+      "Apollo 13"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Apollo 11 landed its lunar module in July 1969."
+  },
+  {
+    "id": "general_knowledge_0230",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which human body structure connects muscle to bone?",
+    "answers": [
+      "Ligament",
+      "Cartilage",
+      "Tendon",
+      "Artery"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tendons transmit the force generated by muscles to bones."
+  },
+  {
+    "id": "general_knowledge_0231",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which measurement unit is commonly used in advertising to express a television screen’s diagonal size?",
+    "answers": [
+      "Litres",
+      "Watts",
+      "Inches",
+      "Hertz"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Television screen size is measured diagonally rather than across its width."
+  },
+  {
+    "id": "general_knowledge_0232",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which country is the traditional origin of the dish pho?",
+    "answers": [
+      "India",
+      "Vietnam",
+      "Thailand",
+      "Japan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Vietnamese pho typically features aromatic broth, rice noodles and herbs."
+  },
+  {
+    "id": "general_knowledge_0233",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "What was the first animal to orbit Earth?",
+    "answers": [
+      "A dog",
+      "A cat",
+      "A monkey",
+      "A rabbit"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Laika orbited Earth aboard Sputnik 2 in 1957."
+  },
+  {
+    "id": "general_knowledge_0234",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which pastry is traditionally filled with sweetened ricotta in Sicily?",
+    "answers": [
+      "Éclair",
+      "Croissant",
+      "Churro",
+      "Cannoli"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cannoli are crisp fried pastry tubes filled with sweetened ricotta."
+  },
+  {
+    "id": "general_knowledge_0235",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which game company developed the original Half-Life?",
+    "answers": [
+      "id Software",
+      "Ubisoft",
+      "Bethesda",
+      "Valve"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Half-Life was released in 1998."
+  },
+  {
+    "id": "general_knowledge_0236",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which leader was imprisoned on Robben Island before becoming president of South Africa?",
+    "answers": [
+      "Julius Nyerere",
+      "Nelson Mandela",
+      "F. W. de Klerk",
+      "Desmond Tutu"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Nelson Mandela spent 27 years in prison for his opposition to apartheid."
+  },
+  {
+    "id": "general_knowledge_0237",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which spice is obtained from the seed of the fruit of a tropical tree and is often grated into desserts?",
+    "answers": [
+      "Nutmeg",
+      "Saffron",
+      "Paprika",
+      "Cinnamon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Nutmeg is grated into both sweet and savoury dishes."
+  },
+  {
+    "id": "general_knowledge_0238",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which ancient ruler is traditionally credited with founding the Mauryan Empire?",
+    "answers": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Harsha",
+      "Akbar"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Chandragupta Maurya founded an empire in the late fourth century BC."
+  },
+  {
+    "id": "general_knowledge_0239",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which Dutch artist painted Girl with a Pearl Earring?",
+    "answers": [
+      "Frans Hals",
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Pieter Bruegel the Elder"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Johannes Vermeer’s Girl with a Pearl Earring is a tronie, a study of a character rather than a conventional commissioned portrait."
+  },
+  {
+    "id": "general_knowledge_0240",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company launched a DVD-by-mail rental service in 1998?",
+    "answers": [
+      "YouTube",
+      "Netflix",
+      "Spotify",
+      "Hulu"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Netflix was founded in 1997 and introduced its streaming service in 2007."
+  },
+  {
+    "id": "general_knowledge_0241",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which author created the fictional land of Narnia?",
+    "answers": [
+      "J. R. R. Tolkien",
+      "Lewis Carroll",
+      "C. S. Lewis",
+      "Roald Dahl"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "C. S. Lewis wrote seven novels in The Chronicles of Narnia."
+  },
+  {
+    "id": "general_knowledge_0242",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which spice is made from the dried inner bark of certain trees?",
+    "answers": [
+      "Nutmeg",
+      "Cardamom",
+      "Cumin",
+      "Cinnamon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cinnamon bark curls into rolls as it dries."
+  },
+  {
+    "id": "general_knowledge_0243",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historical figure crossed the Alps with an army that included elephants during the Second Punic War?",
+    "answers": [
+      "Alexander the Great",
+      "Spartacus",
+      "Julius Caesar",
+      "Hannibal"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hannibal led a Carthaginian army across the Alps into Roman territory."
+  },
+  {
+    "id": "general_knowledge_0244",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal is known to use a form of echolocation in dark caves?",
+    "answers": [
+      "Ostrich",
+      "Flamingo",
+      "Kiwi",
+      "Oilbird"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Oilbirds use clicks to navigate in darkness."
+  },
+  {
+    "id": "general_knowledge_0245",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which cheese is traditionally used in a Greek salad?",
+    "answers": [
+      "Feta",
+      "Cheddar",
+      "Gouda",
+      "Brie"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Feta is a brined cheese traditionally made from sheep’s milk or a mixture including goat’s milk."
+  },
+  {
+    "id": "general_knowledge_0246",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which country is associated with the traditional dance flamenco?",
+    "answers": [
+      "Argentina",
+      "Spain",
+      "Portugal",
+      "Italy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Flamenco developed in southern Spain and combines singing, dancing and guitar playing."
+  },
+  {
+    "id": "general_knowledge_0247",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which traditional sauce is made by emulsifying egg yolks with butter and lemon juice?",
+    "answers": [
+      "Béchamel",
+      "Marinara",
+      "Hollandaise",
+      "Pesto"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hollandaise is a classic component of eggs Benedict."
+  },
+  {
+    "id": "general_knowledge_0248",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which food is traditionally made from compressed soybean curds?",
+    "answers": [
+      "Falafel",
+      "Seitan",
+      "Tofu",
+      "Tempeh"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tofu is made by pressing soybean curds into blocks of varying firmness."
+  },
+  {
+    "id": "general_knowledge_0249",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which video game series features the character Geralt of Rivia?",
+    "answers": [
+      "Dark Souls",
+      "Dragon Age",
+      "The Witcher",
+      "Fable"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Witcher games are based on stories by Andrzej Sapkowski."
+  },
+  {
+    "id": "general_knowledge_0250",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote One Hundred Years of Solitude?",
+    "answers": [
+      "Mario Vargas Llosa",
+      "Isabel Allende",
+      "Gabriel García Márquez",
+      "Jorge Luis Borges"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Gabriel García Márquez followed generations of the Buendía family in One Hundred Years of Solitude."
+  },
+  {
+    "id": "general_knowledge_0251",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which part of the brain is particularly important for balance and coordination?",
+    "answers": [
+      "Hypothalamus",
+      "Cerebellum",
+      "Hippocampus",
+      "Medulla"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The cerebellum helps coordinate movements and maintain posture."
+  },
+  {
+    "id": "general_knowledge_0252",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which empire was ruled by Suleiman the Magnificent?",
+    "answers": [
+      "Roman Empire",
+      "Mongol Empire",
+      "Byzantine Empire",
+      "Ottoman Empire"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Suleiman the Magnificent ruled the Ottoman Empire from 1520 to 1566."
+  },
+  {
+    "id": "general_knowledge_0253",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the novel Frankenstein?",
+    "answers": [
+      "Bram Stoker",
+      "Emily Brontë",
+      "Mary Shelley",
+      "Virginia Woolf"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mary Shelley’s Frankenstein was first published anonymously in 1818."
+  },
+  {
+    "id": "general_knowledge_0254",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which abbreviation indicates a digital image format commonly used for photographs with lossy compression?",
+    "answers": [
+      "WAV",
+      "TXT",
+      "CSV",
+      "JPEG"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "JPEG takes its name from the Joint Photographic Experts Group."
+  },
+  {
+    "id": "general_knowledge_0255",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which planet has the Great Red Spot, a huge storm?",
+    "answers": [
+      "Jupiter",
+      "Saturn",
+      "Neptune",
+      "Mars"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Great Red Spot is a long-lived atmospheric storm."
+  },
+  {
+    "id": "general_knowledge_0256",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ancient civilisation built the city of Machu Picchu?",
+    "answers": [
+      "Olmec",
+      "Inca",
+      "Maya",
+      "Aztec"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Inca settlement of Machu Picchu dates primarily to the fifteenth century."
+  },
+  {
+    "id": "general_knowledge_0257",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company launched the first commercial Android smartphone in partnership with T-Mobile?",
+    "answers": [
+      "Samsung",
+      "Motorola",
+      "Nokia",
+      "HTC"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The HTC Dream was released in 2008."
+  },
+  {
+    "id": "general_knowledge_0258",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company commercially released Photoshop in 1990?",
+    "answers": [
+      "Microsoft",
+      "Apple",
+      "Corel",
+      "Adobe"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Adobe released the first version commercially in 1990."
+  },
+  {
+    "id": "general_knowledge_0259",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ingredient is commonly used to set traditional panna cotta?",
+    "answers": [
+      "Baking soda",
+      "Gelatine",
+      "Corn kernels",
+      "Yeast"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gelatine helps panna cotta hold its shape while remaining soft and creamy."
+  },
+  {
+    "id": "general_knowledge_0260",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the play A Doll's House?",
+    "answers": [
+      "Bertolt Brecht",
+      "August Strindberg",
+      "Henrik Ibsen",
+      "Anton Chekhov"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Henrik Ibsen’s A Doll’s House centres on Nora Helmer and her marriage."
+  },
+  {
+    "id": "general_knowledge_0261",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ruler commissioned the Taj Mahal as a mausoleum for his wife?",
+    "answers": [
+      "Babur",
+      "Akbar",
+      "Shah Jahan",
+      "Aurangzeb"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Shah Jahan commissioned the Taj Mahal in memory of Mumtaz Mahal."
+  },
+  {
+    "id": "general_knowledge_0262",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company developed the Steam digital gaming platform?",
+    "answers": [
+      "Ubisoft",
+      "Valve",
+      "Electronic Arts",
+      "Nintendo"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Steam launched in 2003 as a software distribution platform."
+  },
+  {
+    "id": "general_knowledge_0263",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which treaty divided overseas spheres of exploration between Spain and Portugal in 1494?",
+    "answers": [
+      "Treaty of Tordesillas",
+      "Treaty of Utrecht",
+      "Treaty of Versailles",
+      "Treaty of Paris of 1783"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Treaty of Tordesillas established a line of demarcation in the Atlantic."
+  },
+  {
+    "id": "general_knowledge_0264",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which country is traditionally associated with the tango's development alongside Uruguay?",
+    "answers": [
+      "Spain",
+      "Chile",
+      "Colombia",
+      "Argentina"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tango grew around the Río de la Plata region of Argentina and Uruguay."
+  },
+  {
+    "id": "general_knowledge_0265",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which country is traditionally associated with the martial art capoeira?",
+    "answers": [
+      "Mexico",
+      "Japan",
+      "China",
+      "Brazil"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Capoeira combines movement, music and martial techniques rooted in Afro-Brazilian history."
+  },
+  {
+    "id": "general_knowledge_0266",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which empire was founded by Genghis Khan in 1206?",
+    "answers": [
+      "Mongol Empire",
+      "Ottoman Empire",
+      "Roman Empire",
+      "Safavid Empire"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Genghis Khan united steppe peoples to establish the Mongol Empire."
+  },
+  {
+    "id": "general_knowledge_0267",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which brand is associated with the classic 501 jeans?",
+    "answers": [
+      "Lee",
+      "Wrangler",
+      "Diesel",
+      "Levi's"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Levi’s 501 jeans are known for their button fly."
+  },
+  {
+    "id": "general_knowledge_0268",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which author wrote Pride and Prejudice?",
+    "answers": [
+      "George Eliot",
+      "Charlotte Brontë",
+      "Jane Austen",
+      "Mary Shelley"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Jane Austen’s Pride and Prejudice was first published in 1813."
+  },
+  {
+    "id": "general_knowledge_0269",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which city was the capital of the Byzantine Empire for most of its existence?",
+    "answers": [
+      "Athens",
+      "Rome",
+      "Alexandria",
+      "Constantinople"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Constantinople occupied a strategic route between the Black Sea and Mediterranean."
+  },
+  {
+    "id": "general_knowledge_0270",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which food is made from fermented soybeans bound together by a fungal culture?",
+    "answers": [
+      "Seitan",
+      "Tofu",
+      "Edamame",
+      "Tempeh"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tempeh is a traditional Indonesian food made from fermented soybeans."
+  },
+  {
+    "id": "general_knowledge_0271",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which queen ruled England when the Spanish Armada sailed in 1588?",
+    "answers": [
+      "Anne",
+      "Victoria",
+      "Elizabeth I",
+      "Mary I"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Elizabeth I ruled during a period of major developments in English theatre and overseas exploration."
+  },
+  {
+    "id": "general_knowledge_0272",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which celebration involves lighting a kinara over seven days?",
+    "answers": [
+      "Diwali",
+      "Hanukkah",
+      "Vesak",
+      "Kwanzaa"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kwanzaa honours African heritage and community values."
+  },
+  {
+    "id": "general_knowledge_0273",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which architect designed the Sagrada Família's distinctive unfinished basilica project for most of his career?",
+    "answers": [
+      "Frank Lloyd Wright",
+      "Antoni Gaudí",
+      "Walter Gropius",
+      "Le Corbusier"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Antoni Gaudí worked on the Sagrada Família from 1883 until his death."
+  },
+  {
+    "id": "general_knowledge_0274",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company is associated with the Java programming language's original development?",
+    "answers": [
+      "Sun Microsystems",
+      "Microsoft",
+      "IBM",
+      "Oracle"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Java emerged from a project led by James Gosling at Sun Microsystems."
+  },
+  {
+    "id": "general_knowledge_0275",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which herb is the main leafy ingredient in classic Genoese pesto?",
+    "answers": [
+      "Coriander",
+      "Mint",
+      "Basil",
+      "Parsley"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Basil gives classic Genoese pesto its distinctive flavour alongside pine nuts, garlic and cheese."
+  },
+  {
+    "id": "general_knowledge_0276",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which traditional craft repairs broken pottery using lacquer often dusted with gold powder?",
+    "answers": [
+      "Origami",
+      "Macramé",
+      "Batik",
+      "Kintsugi"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kintsugi highlights the cracks in repaired pottery rather than hiding them."
+  },
+  {
+    "id": "general_knowledge_0277",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which part of a mechanical clock regulates its movement through a repeating swing in traditional longcase clocks?",
+    "answers": [
+      "Dial",
+      "Hand",
+      "Bell",
+      "Pendulum"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A pendulum’s regular oscillation helps regulate the rate of a mechanical clock."
+  },
+  {
+    "id": "general_knowledge_0278",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which brand began as a company making playing cards in Kyoto in 1889?",
+    "answers": [
+      "Sony",
+      "Sega",
+      "Nintendo",
+      "Bandai"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nintendo originally made Japanese playing cards before expanding into toys and video games."
+  },
+  {
+    "id": "general_knowledge_0279",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historical figure was the first emperor of a unified China?",
+    "answers": [
+      "Sun Yat-sen",
+      "Kublai Khan",
+      "Emperor Wu of Han",
+      "Qin Shi Huang"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Qin Shi Huang’s burial complex includes the famous Terracotta Army."
+  },
+  {
+    "id": "general_knowledge_0280",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which country is associated with the traditional garment called a kimono?",
+    "answers": [
+      "Japan",
+      "Thailand",
+      "Mongolia",
+      "India"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Japanese kimono is wrapped around the body and secured with a sash."
+  },
+  {
+    "id": "general_knowledge_0281",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which explorer led the first expedition confirmed to reach the South Pole?",
+    "answers": [
+      "Ernest Shackleton",
+      "Roald Amundsen",
+      "Robert Falcon Scott",
+      "Fridtjof Nansen"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Roald Amundsen’s expedition reached the South Pole in December 1911."
+  },
+  {
+    "id": "general_knowledge_0282",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist created the sculpture The Thinker?",
+    "answers": [
+      "Michelangelo",
+      "Donatello",
+      "Auguste Rodin",
+      "Gian Lorenzo Bernini"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Auguste Rodin originally conceived The Thinker as part of a larger sculptural project."
+  },
+  {
+    "id": "general_knowledge_0283",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which ingredient provides the characteristic green colour of matcha?",
+    "answers": [
+      "Basil",
+      "Powdered tea leaves",
+      "Spinach",
+      "Mint leaves"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Matcha is made from finely ground tea leaves whisked into water."
+  },
+  {
+    "id": "general_knowledge_0284",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which inventor is associated with the World Wide Web?",
+    "answers": [
+      "Thomas Edison",
+      "Steve Wozniak",
+      "Tim Berners-Lee",
+      "Alan Turing"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tim Berners-Lee proposed the World Wide Web while working at CERN."
+  },
+  {
+    "id": "general_knowledge_0285",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which grain is used in the traditional North African dish couscous in its most common form?",
+    "answers": [
+      "Oats",
+      "Durum wheat",
+      "Rye",
+      "Barley"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Semolina is rolled into small granules and usually steamed."
+  },
+  {
+    "id": "general_knowledge_0286",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historical figure was known as the Maid of Orléans?",
+    "answers": [
+      "Marie Antoinette",
+      "Joan of Arc",
+      "Catherine the Great",
+      "Eleanor of Aquitaine"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Joan of Arc helped rally French forces during the Hundred Years’ War."
+  },
+  {
+    "id": "general_knowledge_0287",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company created the video-sharing platform Twitch before Amazon acquired it?",
+    "answers": [
+      "Justin.tv",
+      "Google",
+      "Meta",
+      "Microsoft"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Twitch began in 2011 as a gaming-focused spinoff of Justin.tv."
+  },
+  {
+    "id": "general_knowledge_0288",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+    "answers": [
+      "Bessie Coleman",
+      "Valentina Tereshkova",
+      "Amy Johnson",
+      "Amelia Earhart"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Amelia Earhart completed her solo transatlantic flight in 1932."
+  },
+  {
+    "id": "general_knowledge_0289",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historical event is commemorated by Bastille Day in France?",
+    "answers": [
+      "Storming of the Bastille",
+      "Battle of Waterloo",
+      "Signing of the Treaty of Rome",
+      "Coronation of Napoleon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The storming of the Bastille in 1789 became a symbol of the French Revolution."
+  },
+  {
+    "id": "general_knowledge_0290",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which dynasty ruled China when the Forbidden City was originally built?",
+    "answers": [
+      "Song",
+      "Ming",
+      "Qing",
+      "Tang"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Ming dynasty completed the Forbidden City in the early fifteenth century."
+  },
+  {
+    "id": "general_knowledge_0291",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which dish consists of layers of aubergine and often minced meat in its Greek version?",
+    "answers": [
+      "Moussaka",
+      "Paella",
+      "Ratatouille",
+      "Goulash"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A creamy béchamel topping is common in the Greek preparation."
+  },
+  {
+    "id": "general_knowledge_0292",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which Italian car manufacturer uses a prancing horse as its emblem?",
+    "answers": [
+      "Ferrari",
+      "Maserati",
+      "Lamborghini",
+      "Alfa Romeo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ferrari's prancing horse emblem was originally associated with Italian aviator Francesco Baracca."
+  },
+  {
+    "id": "general_knowledge_0293",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which spice is traditionally made from dried flower buds?",
+    "answers": [
+      "Coriander",
+      "Cloves",
+      "Cumin",
+      "Paprika"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Cloves are dried flower buds from an evergreen tree native to the Maluku Islands."
+  },
+  {
+    "id": "general_knowledge_0294",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which company introduced the first version of the Java Edition of Minecraft under its original independent development team?",
+    "answers": [
+      "Ubisoft",
+      "Epic Games",
+      "Mojang",
+      "Valve"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mojang was founded in Sweden and was acquired by Microsoft in 2014."
+  },
+  {
+    "id": "general_knowledge_0295",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which fish is commonly included in modern Caesar salad dressing?",
+    "answers": [
+      "Cinnamon",
+      "Strawberry",
+      "Coconut",
+      "Anchovy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Anchovies add saltiness and umami to many versions of Caesar salad dressing."
+  },
+  {
+    "id": "general_knowledge_0296",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which brand is associated with the crocodile logo inspired by a tennis player's nickname?",
+    "answers": [
+      "Fred Perry",
+      "Polo Ralph Lauren",
+      "Hugo Boss",
+      "Lacoste"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lacoste was founded by a French tennis champion whose nickname inspired its crocodile logo."
+  },
+  {
+    "id": "general_knowledge_0297",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the novel The Great Gatsby?",
+    "answers": [
+      "F. Scott Fitzgerald",
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "William Faulkner"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "F. Scott Fitzgerald set The Great Gatsby during the Jazz Age in the United States."
+  },
+  {
+    "id": "general_knowledge_0298",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the children's book The Little Prince?",
+    "answers": [
+      "Victor Hugo",
+      "Jules Verne",
+      "Antoine de Saint-Exupéry",
+      "Alexandre Dumas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Antoine de Saint-Exupéry was an aviator as well as a writer."
+  },
+  {
+    "id": "general_knowledge_0299",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which game uses the fictional currency called V-Bucks?",
+    "answers": [
+      "Fortnite",
+      "Roblox",
+      "Minecraft",
+      "Overwatch"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Fortnite was developed by Epic Games and debuted in 2017."
+  },
+  {
+    "id": "general_knowledge_0300",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which city hosted the signing of the United Nations Charter in 1945?",
+    "answers": [
+      "New York",
+      "San Francisco",
+      "Paris",
+      "Geneva"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Delegates met at a conference to establish the organisation's founding document."
+  },
+  {
+    "id": "general_knowledge_0301",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal is known for creating elaborate underwater circular patterns in sand during courtship?",
+    "answers": [
+      "Seahorse",
+      "Clownfish",
+      "Eel",
+      "Pufferfish"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Male white-spotted pufferfish create intricate sand circles to attract mates."
+  },
+  {
+    "id": "general_knowledge_0302",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which part of a human cell contains most of its DNA?",
+    "answers": [
+      "Nucleus",
+      "Ribosome",
+      "Cell membrane",
+      "Golgi apparatus"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The nucleus houses chromosomes in most human cells."
+  },
+  {
+    "id": "general_knowledge_0303",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company introduced the commercial Nespresso system?",
+    "answers": [
+      "Danone",
+      "Kraft Heinz",
+      "Nestlé",
+      "Unilever"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nestlé’s Nespresso system uses pre-portioned coffee capsules."
+  },
+  {
+    "id": "general_knowledge_0304",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company developed the original Post-it Notes product?",
+    "answers": [
+      "3M",
+      "Staedtler",
+      "Faber-Castell",
+      "Bic"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The adhesive behind 3M’s Post-it Notes was developed by Spencer Silver."
+  },
+  {
+    "id": "general_knowledge_0305",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which fermented tea drink is made using a culture commonly called a SCOBY?",
+    "answers": [
+      "Rooibos",
+      "Kombucha",
+      "Matcha",
+      "Chai"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kombucha is fermented using a culture containing bacteria and yeasts."
+  },
+  {
+    "id": "general_knowledge_0306",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company was founded by the brothers Walt and Roy in 1923?",
+    "answers": [
+      "Sony",
+      "Paramount",
+      "Universal",
+      "Disney"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Disney began in 1923 as an animation studio."
+  },
+  {
+    "id": "general_knowledge_0307",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historical document was sealed by King John in 1215?",
+    "answers": [
+      "Bill of Rights of 1689",
+      "Magna Carta",
+      "Declaration of Independence",
+      "Treaty of Versailles"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Magna Carta sought to limit certain abuses of royal authority."
+  },
+  {
+    "id": "general_knowledge_0308",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which novel begins with the words Call me Ishmael?",
+    "answers": [
+      "Treasure Island",
+      "The Old Man and the Sea",
+      "Robinson Crusoe",
+      "Moby-Dick"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Moby-Dick follows a whaling voyage led by Captain Ahab."
+  },
+  {
+    "id": "general_knowledge_0309",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company developed the original game Candy Crush Saga?",
+    "answers": [
+      "King",
+      "Rovio",
+      "Supercell",
+      "Zynga"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Candy Crush Saga launched in 2012."
+  },
+  {
+    "id": "general_knowledge_0310",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which painter is associated with the series of paintings called Water Lilies?",
+    "answers": [
+      "Paul Gauguin",
+      "Henri Rousseau",
+      "Claude Monet",
+      "Edgar Degas"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Claude Monet’s Water Lilies were inspired by his garden at Giverny."
+  },
+  {
+    "id": "general_knowledge_0311",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the novel To Kill a Mockingbird?",
+    "answers": [
+      "John Steinbeck",
+      "Harper Lee",
+      "Flannery O'Connor",
+      "Toni Morrison"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Harper Lee’s To Kill a Mockingbird is narrated by Scout Finch."
+  },
+  {
+    "id": "general_knowledge_0312",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which author wrote the novel The Old Man and the Sea?",
+    "answers": [
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "Mark Twain",
+      "Jack London"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ernest Hemingway’s The Old Man and the Sea follows an ageing Cuban fisherman."
+  },
+  {
+    "id": "general_knowledge_0313",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company introduced the first commercial Walkman portable cassette player?",
+    "answers": [
+      "Philips",
+      "JVC",
+      "Sony",
+      "Panasonic"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sony launched the original Walkman in Japan in 1979."
+  },
+  {
+    "id": "general_knowledge_0314",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which system uses a series of raised dots to represent written characters by touch?",
+    "answers": [
+      "Semaphore",
+      "Morse code",
+      "Shorthand",
+      "Braille"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The standard Braille cell contains six dot positions."
+  },
+  {
+    "id": "general_knowledge_0315",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which food is traditionally prepared by fermenting cabbage in a Korean style with seasonings?",
+    "answers": [
+      "Chutney",
+      "Sauerkraut",
+      "Kimchi",
+      "Coleslaw"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Many regional varieties use different vegetables and spices."
+  },
+  {
+    "id": "general_knowledge_0316",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which cultural tradition involves a decorated object broken to release sweets or treats?",
+    "answers": [
+      "Maypole dance",
+      "Piñata",
+      "Tea ceremony",
+      "Lantern parade"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Piñatas are especially associated with Mexican celebrations."
+  },
+  {
+    "id": "general_knowledge_0317",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which textile technique uses wax to resist dye and create patterns?",
+    "answers": [
+      "Knitting",
+      "Crochet",
+      "Batik",
+      "Felting"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Batik has a particularly rich tradition in Indonesia, where wax is used to resist dye."
+  },
+  {
+    "id": "general_knowledge_0318",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which space telescope was launched aboard the shuttle Discovery in 1990?",
+    "answers": [
+      "James Webb",
+      "Hubble",
+      "Kepler",
+      "Spitzer"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hubble observes the universe from orbit around Earth."
+  },
+  {
+    "id": "general_knowledge_0319",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "During which war did the armistice of 11 November 1918 halt fighting on the Western Front?",
+    "answers": [
+      "Seven Years' War",
+      "Second World War",
+      "First World War",
+      "Crimean War"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The First World War armistice took effect at 11 a.m. on 11 November 1918."
+  },
+  {
+    "id": "general_knowledge_0320",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote The Handmaid's Tale?",
+    "answers": [
+      "Margaret Atwood",
+      "Ursula K. Le Guin",
+      "Doris Lessing",
+      "Alice Munro"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Margaret Atwood published The Handmaid’s Tale in 1985."
+  },
+  {
+    "id": "general_knowledge_0321",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal is capable of surviving being frozen during winter using glucose as a cryoprotectant?",
+    "answers": [
+      "Wood frog",
+      "Green iguana",
+      "Desert tortoise",
+      "Poison dart frog"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wood frogs tolerate partial freezing during winter dormancy."
+  },
+  {
+    "id": "general_knowledge_0322",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company acquired a mobile operating system startup in 2005 and later led the development of Android?",
+    "answers": [
+      "Microsoft",
+      "Nokia",
+      "Google",
+      "IBM"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Google acquired the startup behind Android before the first commercial Android phone appeared in 2008."
+  },
+  {
+    "id": "general_knowledge_0323",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which game introduced the fictional region of Kanto?",
+    "answers": [
+      "Pokémon Ruby and Sapphire",
+      "Pokémon Diamond and Pearl",
+      "Pokémon Red and Green",
+      "Pokémon Black and White"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Kanto was the setting of the first generation of Pokémon games."
+  },
+  {
+    "id": "general_knowledge_0324",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist is known for the painting The Kiss featuring gold leaf and decorative patterns?",
+    "answers": [
+      "Alphonse Mucha",
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Paul Klee"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gustav Klimt’s The Kiss belongs to his Golden Period."
+  },
+  {
+    "id": "general_knowledge_0325",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the play The Importance of Being Earnest?",
+    "answers": [
+      "Arthur Miller",
+      "George Bernard Shaw",
+      "Samuel Beckett",
+      "Oscar Wilde"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Oscar Wilde satirised Victorian social conventions in The Importance of Being Earnest."
+  },
+  {
+    "id": "general_knowledge_0326",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the novel 1984?",
+    "answers": [
+      "H. G. Wells",
+      "George Orwell",
+      "Aldous Huxley",
+      "Ray Bradbury"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "George Orwell introduced the fictional figure Big Brother in his novel 1984."
+  },
+  {
+    "id": "general_knowledge_0327",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which spice gives many traditional paellas their characteristic golden colour?",
+    "answers": [
+      "Clove",
+      "Nutmeg",
+      "Saffron",
+      "Cinnamon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Saffron is harvested from the stigmas of a crocus flower."
+  },
+  {
+    "id": "general_knowledge_0328",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist painted The Scream in its famous 1893 version?",
+    "answers": [
+      "Gustav Klimt",
+      "Henri Matisse",
+      "Paul Klee",
+      "Edvard Munch"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Edvard Munch portrayed an anguished figure against a dramatic sky in The Scream."
+  },
+  {
+    "id": "general_knowledge_0329",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who painted The Starry Night in 1889?",
+    "answers": [
+      "Vincent van Gogh",
+      "Edvard Munch",
+      "Paul Cézanne",
+      "Claude Monet"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Vincent van Gogh painted The Starry Night during his stay at Saint-Rémy."
+  },
+  {
+    "id": "general_knowledge_0330",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "At which company did Brendan Eich create JavaScript in 1995?",
+    "answers": [
+      "IBM",
+      "Oracle",
+      "Netscape",
+      "Microsoft"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "JavaScript was initially developed for use in web browsers."
+  },
+  {
+    "id": "general_knowledge_0331",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which country is associated with the traditional art of folding paper called origami?",
+    "answers": [
+      "Peru",
+      "Japan",
+      "Greece",
+      "Egypt"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Origami takes its name from Japanese words for folding and paper."
+  },
+  {
+    "id": "general_knowledge_0332",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which artist created the ceiling frescoes of the Sistine Chapel under Pope Julius II?",
+    "answers": [
+      "Michelangelo",
+      "Raphael",
+      "Leonardo da Vinci",
+      "Botticelli"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Michelangelo’s Sistine Chapel ceiling includes the famous Creation of Adam."
+  },
+  {
+    "id": "general_knowledge_0333",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company created the first commercially available mobile phone with a built-in camera in Japan in 1999?",
+    "answers": [
+      "Nokia",
+      "Kyocera",
+      "Motorola",
+      "Ericsson"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kyocera's VP-210 was designed as a mobile video phone."
+  },
+  {
+    "id": "general_knowledge_0334",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which dish is a traditional Hungarian stew or soup seasoned with paprika?",
+    "answers": [
+      "Minestrone",
+      "Borscht",
+      "Ratatouille",
+      "Goulash"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Goulash takes its name from a Hungarian word connected with herdsmen."
+  },
+  {
+    "id": "general_knowledge_0335",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which organ contains the alveoli?",
+    "answers": [
+      "Kidneys",
+      "Heart",
+      "Liver",
+      "Lungs"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Alveoli are tiny air sacs where oxygen and carbon dioxide are exchanged."
+  },
+  {
+    "id": "general_knowledge_0336",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Who wrote the novel Things Fall Apart?",
+    "answers": [
+      "Ngũgĩ wa Thiong'o",
+      "Chinua Achebe",
+      "Wole Soyinka",
+      "Toni Morrison"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Chinua Achebe’s Things Fall Apart portrays an Igbo community facing major social changes."
+  },
+  {
+    "id": "general_knowledge_0337",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which painter created The Night Watch?",
+    "answers": [
+      "Rembrandt",
+      "Vermeer",
+      "Van Dyck",
+      "Rubens"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Rembrandt’s Night Watch depicts members of an Amsterdam civic guard."
+  },
+  {
+    "id": "general_knowledge_0338",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which knot is also known as a square knot?",
+    "answers": [
+      "Clove hitch",
+      "Reef knot",
+      "Figure-eight stopper",
+      "Bowline"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A reef knot can bind objects together but is unsuitable for critical load-bearing use."
+  },
+  {
+    "id": "general_knowledge_0339",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which company created the first commercially released compact disc player, the CDP-101?",
+    "answers": [
+      "Philips",
+      "Sony",
+      "Pioneer",
+      "Technics"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sony launched its CDP-101 compact disc player in Japan in 1982."
+  },
+  {
+    "id": "general_knowledge_0340",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which animal has the ability to shoot jets of water at insects above the surface?",
+    "answers": [
+      "Archerfish",
+      "Clownfish",
+      "Pufferfish",
+      "Seahorse"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Archerfish use water jets to knock prey into the water."
+  },
+  {
+    "id": "general_knowledge_0341",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which artist designed the distinctive Art Nouveau posters featuring actress Sarah Bernhardt in the 1890s?",
+    "answers": [
+      "Gustav Klimt",
+      "Aubrey Beardsley",
+      "Henri de Toulouse-Lautrec",
+      "Alphonse Mucha"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Alphonse Mucha gained international recognition with his poster for Gismonda."
+  },
+  {
+    "id": "general_knowledge_0342",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which author wrote the epic poem Paradise Lost?",
+    "answers": [
+      "Geoffrey Chaucer",
+      "Edmund Spenser",
+      "William Blake",
+      "John Milton"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "John Milton explored the biblical story of humanity’s fall in Paradise Lost."
+  },
+  {
+    "id": "general_knowledge_0343",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which historical conference in 1884–85 established rules for European colonial claims in Africa?",
+    "answers": [
+      "Congress of Vienna",
+      "Yalta Conference",
+      "Berlin Conference",
+      "Paris Peace Conference"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "African representatives were not invited to participate in the negotiations."
+  },
+  {
+    "id": "general_knowledge_0344",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which battle in 1066 preceded William the Conqueror's coronation as king of England?",
+    "answers": [
+      "Battle of Agincourt",
+      "Battle of Bannockburn",
+      "Battle of Hastings",
+      "Battle of Bosworth Field"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Battle of Hastings ended Harold Godwinson’s short reign in 1066."
+  },
+  {
+    "id": "general_knowledge_0345",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which planet has a rotation period longer than its orbital period?",
+    "answers": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Neptune"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Venus takes about 243 Earth days to rotate once and about 225 to orbit the Sun."
+  },
+  {
+    "id": "general_knowledge_0346",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which engineer is associated with the first successful large-scale suspension bridge across the Niagara River?",
+    "answers": [
+      "John A. Roebling",
+      "Isambard Kingdom Brunel",
+      "Gustave Eiffel",
+      "Thomas Telford"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "John A. Roebling later designed the Brooklyn Bridge, which opened in 1883."
+  },
+  {
+    "id": "general_knowledge_0347",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which designer created the London Underground diagram first issued to the public in 1933?",
+    "answers": [
+      "Harry Beck",
+      "Frank Pick",
+      "Charles Holden",
+      "Edward Johnston"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Harry Beck designed a London Underground diagram that prioritised connections over geographical accuracy."
+  },
+  {
+    "id": "general_knowledge_0348",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which architect designed the house known as Fallingwater?",
+    "answers": [
+      "Mies van der Rohe",
+      "Walter Gropius",
+      "Frank Lloyd Wright",
+      "Louis Sullivan"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Frank Lloyd Wright’s Fallingwater extends over a waterfall using cantilevered terraces."
+  },
+  {
+    "id": "general_knowledge_0349",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which emperor was defeated at the Battle of Waterloo?",
+    "answers": [
+      "Julius Caesar",
+      "Charlemagne",
+      "Frederick the Great",
+      "Napoleon Bonaparte"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Napoleon abdicated after his defeat in 1815."
+  },
+  {
+    "id": "general_knowledge_0350",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which author wrote the novel The Name of the Rose?",
+    "answers": [
+      "Umberto Eco",
+      "Primo Levi",
+      "Alberto Moravia",
+      "Italo Calvino"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Umberto Eco set The Name of the Rose in a medieval monastery."
+  },
+  {
+    "id": "general_knowledge_0351",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which ancient ruler is associated with a famous Babylonian law code carved on a stone stele?",
+    "answers": [
+      "Sargon of Akkad",
+      "Nebuchadnezzar II",
+      "Hammurabi",
+      "Cyrus the Great"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The surviving stone monument bearing Hammurabi’s law code is displayed in the Louvre."
+  },
+  {
+    "id": "general_knowledge_0352",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which uprising led to the end of East India Company rule in India?",
+    "answers": [
+      "Indian Rebellion of 1857",
+      "Swadeshi Movement",
+      "Bardoli Satyagraha",
+      "Quit India Movement"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Indian Rebellion of 1857 led to direct British Crown rule in India in 1858."
+  },
+  {
+    "id": "general_knowledge_0353",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which entrepreneur founded the Eastman Kodak Company?",
+    "answers": [
+      "Carl Zeiss",
+      "George Eastman",
+      "Joseph Nicéphore Niépce",
+      "Edwin Land"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "George Eastman helped popularise photography using roll film."
+  },
+  {
+    "id": "general_knowledge_0354",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which letter does not appear in the name of any US state?",
+    "answers": [
+      "X",
+      "Z",
+      "Q",
+      "J"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Every other letter appears in at least one of the fifty state names."
+  },
+  {
+    "id": "general_knowledge_0355",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which empire was governed by Mansa Musa in the fourteenth century?",
+    "answers": [
+      "Mali Empire",
+      "Kingdom of Aksum",
+      "Songhai Empire",
+      "Benin Empire"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Mali Empire’s ruler Mansa Musa became renowned for the wealth displayed during his pilgrimage to Mecca."
+  },
+  {
+    "id": "general_knowledge_0356",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which spice is produced from the dried outer covering of the nutmeg seed?",
+    "answers": [
+      "Fenugreek",
+      "Sumac",
+      "Anise",
+      "Mace"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mace is made from the outer covering of the nutmeg seed."
+  },
+  {
+    "id": "general_knowledge_0357",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which French culinary term means cooking food slowly in fat, as in traditional preserved duck?",
+    "answers": [
+      "Gratin",
+      "Flambé",
+      "Sauté",
+      "Confit"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Confit historically helped preserve meat beneath a layer of fat."
+  },
+  {
+    "id": "general_knowledge_0358",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which traditional bread from Georgia is filled with cheese and in its Adjarian form topped with an egg?",
+    "answers": [
+      "Naan",
+      "Khachapuri",
+      "Pide",
+      "Lavash"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Khachapuri from Georgia’s Adjara region is shaped like a boat and often topped with an egg."
+  },
+  {
+    "id": "general_knowledge_0359",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which scientist proposed the continental drift hypothesis in 1912?",
+    "answers": [
+      "James Hutton",
+      "Alfred Wegener",
+      "Charles Lyell",
+      "Gregor Mendel"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Alfred Wegener noted similarities in fossils and rock formations on continents separated by oceans."
+  },
+  {
+    "id": "general_knowledge_0360",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which author wrote The Tale of Genji?",
+    "answers": [
+      "Higuchi Ichiyō",
+      "Yosano Akiko",
+      "Murasaki Shikibu",
+      "Sei Shōnagon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Murasaki Shikibu wrote The Tale of Genji during Japan’s Heian period."
+  },
+  {
+    "id": "general_knowledge_0361",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which inventor developed the first commercially successful ballpoint pen with his brother György?",
+    "answers": [
+      "Lewis Waterman",
+      "László Bíró",
+      "John Loud",
+      "George Parker"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "László Bíró was a Hungarian journalist who later settled in Argentina."
+  },
+  {
+    "id": "general_knowledge_0362",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which spacecraft made the first successful soft landing on the Moon?",
+    "answers": [
+      "Apollo 11",
+      "Luna 9",
+      "Surveyor 3",
+      "Luna 2"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Luna 9 landed in 1966 and transmitted photographs from the lunar surface."
+  },
+  {
+    "id": "general_knowledge_0363",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which video game designer created both the Mario and Zelda series?",
+    "answers": [
+      "Shigeru Miyamoto",
+      "Hideo Kojima",
+      "Sid Meier",
+      "Will Wright"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Miyamoto joined Nintendo in 1977."
+  },
+  {
+    "id": "general_knowledge_0364",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which animal is famous for building nests made largely of saliva used in bird's nest soup?",
+    "answers": [
+      "Barn swallow",
+      "House sparrow",
+      "Edible-nest swiftlet",
+      "European robin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Edible-nest swiftlets build nests using hardened saliva."
+  },
+  {
+    "id": "general_knowledge_0365",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which ancient city was the capital of the Nabataean Kingdom?",
+    "answers": [
+      "Byblos",
+      "Nineveh",
+      "Palmyra",
+      "Petra"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Petra is renowned for monumental façades carved into rock."
+  },
+  {
+    "id": "general_knowledge_0366",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which modern knife brand traces its origins to Karl Elsener’s workshop, which supplied the Swiss army in 1891?",
+    "answers": [
+      "Victorinox",
+      "Wüsthof",
+      "Opinel",
+      "Zwilling"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Victorinox combines the name Victoria, the founder’s mother, with a reference to stainless steel."
+  },
+  {
+    "id": "general_knowledge_0367",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which computer scientist is associated with the first public demonstration of a computer mouse in 1968?",
+    "answers": [
+      "Alan Turing",
+      "Steve Wozniak",
+      "Douglas Engelbart",
+      "Tim Berners-Lee"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Engelbart demonstrated the mouse alongside interactive computing features in 1968."
+  },
+  {
+    "id": "general_knowledge_0368",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which early computer was developed at Bletchley Park to help decipher encrypted German communications?",
+    "answers": [
+      "ENIAC",
+      "UNIVAC I",
+      "Altair 8800",
+      "Colossus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Colossus used thousands of vacuum tubes and began operating during the Second World War."
+  },
+  {
+    "id": "general_knowledge_0369",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which company developed the original Ethernet technology at its Palo Alto Research Center?",
+    "answers": [
+      "Motorola",
+      "IBM",
+      "Intel",
+      "Xerox"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Robert Metcalfe and colleagues developed the networking technology in the 1970s."
+  },
+  {
+    "id": "general_knowledge_0370",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which author wrote the novel The Tin Drum?",
+    "answers": [
+      "Heinrich Böll",
+      "Günter Grass",
+      "Hermann Hesse",
+      "Thomas Mann"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Günter Grass’s The Tin Drum is narrated by Oskar Matzerath, who refuses to grow normally."
+  },
+  {
+    "id": "general_knowledge_0371",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which animal has the longest known lifespan among vertebrates?",
+    "answers": [
+      "Blue whale",
+      "Galápagos tortoise",
+      "Greenland shark",
+      "Koi carp"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Greenland sharks have estimated lifespans of several centuries, based on radiocarbon dating of their eye lenses."
+  },
+  {
+    "id": "general_knowledge_0372",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which writer published the novel Invisible Man in 1952?",
+    "answers": [
+      "James Baldwin",
+      "Langston Hughes",
+      "Ralph Ellison",
+      "Richard Wright"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ralph Ellison explored racial identity and social invisibility in Invisible Man."
+  },
+  {
+    "id": "general_knowledge_0373",
+    "category": "general-knowledge",
+    "difficulty": "easy",
+    "question": "Which classic arcade game features a spaceship defending Earth from rows of descending aliens?",
+    "answers": [
+      "Galaga",
+      "Space Invaders",
+      "Asteroids",
+      "Defender"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Space Invaders was released by Taito in 1978."
+  },
+  {
+    "id": "general_knowledge_0374",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which painter created Las Meninas?",
+    "answers": [
+      "El Greco",
+      "Diego Velázquez",
+      "Francisco Goya",
+      "Bartolomé Esteban Murillo"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Diego Velázquez depicted members of the Spanish royal household in Las Meninas."
+  },
+  {
+    "id": "general_knowledge_0375",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which French cheese is traditionally matured in the natural caves of Combalou?",
+    "answers": [
+      "Roquefort",
+      "Camembert",
+      "Comté",
+      "Reblochon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Roquefort is a blue-veined cheese made from sheep’s milk."
+  },
+  {
+    "id": "general_knowledge_0376",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which artist painted The Arnolfini Portrait in 1434?",
+    "answers": [
+      "Hans Holbein the Younger",
+      "Hieronymus Bosch",
+      "Jan van Eyck",
+      "Albrecht Dürer"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A convex mirror in the painting reflects figures in the room."
+  },
+  {
+    "id": "general_knowledge_0377",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which spacecraft returned the first samples from an asteroid to Earth?",
+    "answers": [
+      "Voyager 1",
+      "Cassini",
+      "Hayabusa",
+      "Galileo"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Japan's Hayabusa returned material from asteroid Itokawa in 2010."
+  },
+  {
+    "id": "general_knowledge_0378",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which writer introduced the word robot to a wide audience through his play R.U.R.?",
+    "answers": [
+      "Karel Čapek",
+      "H. G. Wells",
+      "Jules Verne",
+      "Isaac Asimov"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Karel Čapek credited his brother Josef with suggesting the word robot."
+  },
+  {
+    "id": "general_knowledge_0379",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which museum houses the Rosetta Stone?",
+    "answers": [
+      "Uffizi Gallery",
+      "Vatican Museums",
+      "Louvre",
+      "British Museum"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Rosetta Stone, housed in the British Museum, contains three versions of a decree issued in 196 BC."
+  },
+  {
+    "id": "general_knowledge_0380",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which author wrote the play Waiting for Godot?",
+    "answers": [
+      "Harold Pinter",
+      "Eugène Ionesco",
+      "Samuel Beckett",
+      "Tom Stoppard"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Samuel Beckett’s Waiting for Godot follows two characters waiting for someone who never arrives."
+  },
+  {
+    "id": "general_knowledge_0381",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which inventor patented the safety elevator mechanism demonstrated publicly in New York in the 1850s?",
+    "answers": [
+      "Elisha Otis",
+      "James Watt",
+      "Samuel Morse",
+      "George Westinghouse"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Elisha Otis developed a safety mechanism intended to stop a lift platform falling if its hoisting rope broke."
+  },
+  {
+    "id": "general_knowledge_0382",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which element is named after the creator of the periodic table?",
+    "answers": [
+      "Einsteinium",
+      "Mendelevium",
+      "Nobelium",
+      "Fermium"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mendelevium was first produced in 1955."
+  },
+  {
+    "id": "general_knowledge_0383",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which material was first synthesised by Roy Plunkett in 1938 and later marketed as Teflon?",
+    "answers": [
+      "Nylon",
+      "Bakelite",
+      "Polycarbonate",
+      "PTFE"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "PTFE was discovered accidentally while Plunkett was experimenting with refrigerant gases."
+  },
+  {
+    "id": "general_knowledge_0384",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which writer created the character of detective Auguste Dupin?",
+    "answers": [
+      "Edgar Allan Poe",
+      "Agatha Christie",
+      "Arthur Conan Doyle",
+      "Wilkie Collins"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Edgar Allan Poe introduced detective Auguste Dupin in The Murders in the Rue Morgue."
+  },
+  {
+    "id": "general_knowledge_0385",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which animal has a transparent head that allows its eyes to look upwards?",
+    "answers": [
+      "Barreleye fish",
+      "Anglerfish",
+      "Clownfish",
+      "Swordfish"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The barreleye's tubular eyes can rotate within its transparent head."
+  },
+  {
+    "id": "general_knowledge_0386",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which animal has the largest eyes of any living animal, according to known specimens?",
+    "answers": [
+      "Blue whale",
+      "Giant Pacific octopus",
+      "Ostrich",
+      "Colossal squid"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The colossal squid has enormous eyes that help it detect objects in the dim deep ocean."
+  },
+  {
+    "id": "general_knowledge_0387",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which traditional Mexican sauce is especially associated with Puebla and may contain chillies, spices and chocolate?",
+    "answers": [
+      "Pico de gallo",
+      "Salsa verde",
+      "Guacamole",
+      "Mole poblano"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mole poblano combines roasted and ground ingredients to create a complex flavour."
+  },
+  {
+    "id": "general_knowledge_0388",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which treaty of 1840 was signed between representatives of the British Crown and many Māori chiefs?",
+    "answers": [
+      "Treaty of Nanking",
+      "Treaty of Waitangi",
+      "Treaty of Paris",
+      "Treaty of Portsmouth"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The English and Māori texts of the Treaty of Waitangi differ in important respects."
+  },
+  {
+    "id": "general_knowledge_0389",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which artist painted A Sunday Afternoon on the Island of La Grande Jatte?",
+    "answers": [
+      "Georges Seurat",
+      "Paul Signac",
+      "Camille Pissarro",
+      "Claude Monet"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Georges Seurat used small dots of colour that interact visually at a distance."
+  },
+  {
+    "id": "general_knowledge_0390",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which event in 1618 helped trigger the Thirty Years' War?",
+    "answers": [
+      "Diet of Worms",
+      "Peace of Augsburg",
+      "Defenestration of Prague",
+      "Battle of Lepanto"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bohemian nobles threw royal officials from a castle window."
+  },
+  {
+    "id": "general_knowledge_0391",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which company originally developed the computer game The Sims?",
+    "answers": [
+      "Valve",
+      "Maxis",
+      "id Software",
+      "LucasArts"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Maxis developed The Sims under game designer Will Wright."
+  },
+  {
+    "id": "general_knowledge_0392",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which artist created The Garden of Earthly Delights triptych?",
+    "answers": [
+      "Albrecht Dürer",
+      "Hieronymus Bosch",
+      "Pieter Bruegel the Elder",
+      "Jan van Eyck"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hieronymus Bosch’s Garden of Earthly Delights is displayed at the Prado Museum in Madrid."
+  },
+  {
+    "id": "general_knowledge_0393",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which explorer led the expedition that discovered the wreck of the Titanic in 1985 alongside Jean-Louis Michel?",
+    "answers": [
+      "Jacques Cousteau",
+      "James Cameron",
+      "Thor Heyerdahl",
+      "Robert Ballard"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Robert Ballard and Jean-Louis Michel located the wreck using underwater imaging equipment."
+  },
+  {
+    "id": "general_knowledge_0394",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which inventor is credited with creating the first practical mechanical television system demonstrated publicly in 1926?",
+    "answers": [
+      "Philo Farnsworth",
+      "John Logie Baird",
+      "Guglielmo Marconi",
+      "Alexander Graham Bell"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "John Logie Baird demonstrated moving television images in London in 1926."
+  },
+  {
+    "id": "general_knowledge_0395",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which designer is credited with creating the original Coca-Cola script logo?",
+    "answers": [
+      "Frank M. Robinson",
+      "Paul Rand",
+      "Saul Bass",
+      "Raymond Loewy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Frank M. Robinson was a bookkeeper associated with the inventor of Coca-Cola."
+  },
+  {
+    "id": "general_knowledge_0396",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which video game company was founded by the creators of the original Doom?",
+    "answers": [
+      "Valve",
+      "id Software",
+      "Rockstar Games",
+      "Blizzard Entertainment"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Doom was released in 1993 and helped popularise first-person shooters."
+  },
+  {
+    "id": "general_knowledge_0397",
+    "category": "general-knowledge",
+    "difficulty": "medium",
+    "question": "Which historic object was the first artificial satellite to orbit Earth?",
+    "answers": [
+      "Explorer 1",
+      "Vostok 1",
+      "Luna 1",
+      "Sputnik 1"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Sputnik 1 was launched in October 1957."
+  },
+  {
+    "id": "general_knowledge_0398",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which treaty series ended the Thirty Years' War in 1648?",
+    "answers": [
+      "Treaty of Vienna",
+      "Treaty of Utrecht",
+      "Peace of Westphalia",
+      "Peace of Augsburg"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Peace of Westphalia involved agreements between several European powers."
+  },
+  {
+    "id": "general_knowledge_0399",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which Italian dessert consists of a frozen mixture often made with whipped cream, eggs and sugar, with a name meaning half cold?",
+    "answers": [
+      "Zabaglione",
+      "Semifreddo",
+      "Affogato",
+      "Granita"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Semifreddo is an Italian frozen dessert with a texture resembling frozen mousse."
+  },
+  {
+    "id": "general_knowledge_0400",
+    "category": "general-knowledge",
+    "difficulty": "hard",
+    "question": "Which inventor developed the diesel engine in the 1890s?",
+    "answers": [
+      "Nikolaus Otto",
+      "Karl Benz",
+      "Gottlieb Daimler",
+      "Rudolf Diesel"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Rudolf Diesel developed an engine that uses compression to initiate combustion."
+  }
+]

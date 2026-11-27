@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "weird_facts_0001",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal tastes leaves with receptors on its feet?",
+    "answers": [
+      "Gecko",
+      "Butterfly",
+      "Rabbit",
+      "Sparrow"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Butterflies use chemical receptors on their feet to assess potential egg-laying plants."
+  },
+  {
+    "id": "weird_facts_0002",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which bird can fly backwards under its own power?",
+    "answers": [
+      "Hummingbird",
+      "Penguin",
+      "Pelican",
+      "Owl"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Hummingbirds can reverse the direction of their wing thrust to fly backwards."
+  },
+  {
+    "id": "weird_facts_0003",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal has rectangular pupils that help it see across a wide field of view?",
+    "answers": [
+      "Owl",
+      "Lion",
+      "Goat",
+      "Rabbit"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Goats have horizontally elongated pupils that help them scan their surroundings while grazing."
+  },
+  {
+    "id": "weird_facts_0004",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which bird can sleep with one eye open while resting in a group?",
+    "answers": [
+      "Peacock",
+      "Kiwi",
+      "Duck",
+      "Ostrich"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mallard ducks can rest one half of the brain while keeping the opposite eye open."
+  },
+  {
+    "id": "weird_facts_0005",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal is famous for carrying developing embryos in the father's pouch?",
+    "answers": [
+      "Jellyfish",
+      "Lobster",
+      "Clownfish",
+      "Seahorse"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Male seahorses incubate developing embryos in a brood pouch."
+  },
+  {
+    "id": "weird_facts_0006",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal has a tongue that can extend far beyond its mouth to catch insects?",
+    "answers": [
+      "Iguana",
+      "Hedgehog",
+      "Tortoise",
+      "Chameleon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Chameleons launch their tongues rapidly using elastic energy stored in specialised tissues."
+  },
+  {
+    "id": "weird_facts_0007",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which bird produces a deep booming call using an inflatable air sac in its neck?",
+    "answers": [
+      "Ostrich",
+      "Penguin",
+      "Emu",
+      "Pelican"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Emus can produce low booming sounds that carry over long distances."
+  },
+  {
+    "id": "weird_facts_0008",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which amphibian can survive having much of its body water frozen during winter?",
+    "answers": [
+      "Fire salamander",
+      "Cane toad",
+      "Wood frog",
+      "Axolotl"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wood frogs accumulate glucose that helps protect their cells during freezing."
+  },
+  {
+    "id": "weird_facts_0009",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which insect can recognise individual faces of other members of its own species?",
+    "answers": [
+      "Housefly",
+      "Paper wasp",
+      "Flea",
+      "Silkworm"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Northern paper wasps can learn the distinctive facial patterns of their nestmates."
+  },
+  {
+    "id": "weird_facts_0010",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal cannot stick its tongue out of its mouth because a membrane holds it in place?",
+    "answers": [
+      "Crocodile",
+      "Giraffe",
+      "Chameleon",
+      "Komodo dragon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A crocodile's tongue is anchored to the floor of its mouth."
+  },
+  {
+    "id": "weird_facts_0011",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal is known for washing sandy food in water in a famous Japanese primate study?",
+    "answers": [
+      "Japanese macaque",
+      "Lemur",
+      "Gorilla",
+      "Sloth"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Japanese macaques on Koshima learned to wash sweet potatoes, a behaviour that spread through the group."
+  },
+  {
+    "id": "weird_facts_0012",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which bird can inflate a large red throat pouch to attract a mate?",
+    "answers": [
+      "Swan",
+      "Frigatebird",
+      "Penguin",
+      "Owl"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Male magnificent frigatebirds inflate their scarlet throat sacs during courtship."
+  },
+  {
+    "id": "weird_facts_0013",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal can use its tail as a fifth leg when moving slowly?",
+    "answers": [
+      "Fox",
+      "Kangaroo",
+      "Horse",
+      "Zebra"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kangaroos use their muscular tails to support and propel their bodies during slow movement."
+  },
+  {
+    "id": "weird_facts_0014",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which mammal spends much of its life hanging upside down from branches?",
+    "answers": [
+      "Beaver",
+      "Meerkat",
+      "Sloth",
+      "Panda"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sloths have curved claws that help them hang from branches with relatively little effort."
+  },
+  {
+    "id": "weird_facts_0015",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which insect produces light using a chemical reaction in its abdomen?",
+    "answers": [
+      "Termite",
+      "Firefly",
+      "Grasshopper",
+      "Flea"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fireflies produce light through a reaction involving luciferin and the enzyme luciferase."
+  },
+  {
+    "id": "weird_facts_0016",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal can detect prey using electrical signals picked up around its snout?",
+    "answers": [
+      "Shark",
+      "Tuna",
+      "Salmon",
+      "Goldfish"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sharks have sensory organs called ampullae of Lorenzini that detect weak electric fields."
+  },
+  {
+    "id": "weird_facts_0017",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which Australian bird is famous for imitating sounds such as camera shutters and other birds' calls?",
+    "answers": [
+      "Kookaburra",
+      "Emu",
+      "Lyrebird",
+      "Cassowary"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lyrebirds are remarkable mimics, copying sounds they hear in their surroundings."
+  },
+  {
+    "id": "weird_facts_0018",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which part of your body has no blood vessels in its transparent central tissue?",
+    "answers": [
+      "Cornea",
+      "Tongue",
+      "Liver",
+      "Eardrum"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The cornea receives oxygen largely from the air through the tear film when the eye is open."
+  },
+  {
+    "id": "weird_facts_0019",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which process is associated with the sound of cracking a knuckle?",
+    "answers": [
+      "Rapid cavity formation in joint fluid",
+      "Muscles tearing",
+      "Bones rubbing away",
+      "Tendons snapping in half"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Imaging studies link knuckle cracking to gas cavity formation in joint fluid, although the exact sound mechanism is debated."
+  },
+  {
+    "id": "weird_facts_0020",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which part of a human tooth is the hardest tissue in the body?",
+    "answers": [
+      "Pulp",
+      "Gum",
+      "Enamel",
+      "Root ligament"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tooth enamel is highly mineralised and protects the softer tissues beneath it."
+  },
+  {
+    "id": "weird_facts_0021",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What makes goosebumps appear on human skin?",
+    "answers": [
+      "Tiny muscles contracting",
+      "Hair follicles filling with air",
+      "Sweat freezing",
+      "Blood vessels bursting"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Small arrector pili muscles pull hairs upright when they contract."
+  },
+  {
+    "id": "weird_facts_0022",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which part of your body can produce a faint light that is too weak for your eyes to detect?",
+    "answers": [
+      "Skin",
+      "Hair tips",
+      "Tooth enamel",
+      "Fingernails only"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Human skin emits extremely weak light associated with normal metabolic reactions."
+  },
+  {
+    "id": "weird_facts_0023",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which sense is strongly linked to the experience of flavour when eating?",
+    "answers": [
+      "Touching with the hands",
+      "Smell",
+      "Balance",
+      "Hearing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Much of a food's perceived flavour comes from aromas reaching the nose from the mouth."
+  },
+  {
+    "id": "weird_facts_0024",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What is the main reason your voice sounds different on a recording?",
+    "answers": [
+      "Your ears temporarily close",
+      "Microphone invents extra notes",
+      "Air loses consonants",
+      "Bone conduction"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "When speaking, people hear vibrations conducted through their skull as well as sound travelling through air."
+  },
+  {
+    "id": "weird_facts_0025",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which part of the body contains the tiny stirrup-shaped stapes bone?",
+    "answers": [
+      "Nose",
+      "Ear",
+      "Ankle",
+      "Wrist"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The stapes transmits vibrations from the middle ear toward the inner ear."
+  },
+  {
+    "id": "weird_facts_0026",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What colour is human blood before it reaches the lungs for oxygen?",
+    "answers": [
+      "Dark red",
+      "Colourless",
+      "Blue",
+      "Green"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Deoxygenated human blood is dark red, not blue."
+  },
+  {
+    "id": "weird_facts_0027",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which everyday material can be made from the bark of a living tree without cutting it down?",
+    "answers": [
+      "Nylon",
+      "Glass",
+      "Concrete",
+      "Cork"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cork oak bark can be harvested repeatedly as the tree regrows its protective outer layer."
+  },
+  {
+    "id": "weird_facts_0028",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which fruit is botanically a berry despite lacking the word berry in its name?",
+    "answers": [
+      "Apple",
+      "Peach",
+      "Pear",
+      "Banana"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bananas develop from a single flower's ovary and meet the botanical definition of a berry."
+  },
+  {
+    "id": "weird_facts_0029",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What can happen to an astronaut's height during a long stay in space?",
+    "answers": [
+      "It permanently doubles",
+      "It increases temporarily",
+      "It decreases by half",
+      "It never changes"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Without Earth's usual gravitational loading, the spine can lengthen temporarily."
+  },
+  {
+    "id": "weird_facts_0030",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "On the Moon, which two objects did astronaut David Scott drop together in a famous 1971 experiment?",
+    "answers": [
+      "A stone and a balloon",
+      "A hammer and a feather",
+      "A wrench and a paperclip",
+      "A coin and a leaf"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "With negligible air resistance on the Moon, the hammer and feather reached the ground together."
+  },
+  {
+    "id": "weird_facts_0031",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which Victorian invention had a special guard to keep men's facial hair dry while drinking?",
+    "answers": [
+      "Drinking straw",
+      "Teapot",
+      "Moustache cup",
+      "Thermos flask"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Victorian moustache cups had a small guard to keep facial hair out of the drink."
+  },
+  {
+    "id": "weird_facts_0032",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What unusual colour can sunsets appear on Mars near the Sun?",
+    "answers": [
+      "Bright green",
+      "Purple",
+      "Blue",
+      "Black"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Fine Martian dust scatters light differently from Earth's atmosphere, producing bluish sunsets near the Sun."
+  },
+  {
+    "id": "weird_facts_0033",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which everyday writing material can be turned into diamonds under suitable laboratory conditions?",
+    "answers": [
+      "Chalk",
+      "Graphite",
+      "Ink",
+      "Wax"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Graphite and diamond are different arrangements of carbon atoms."
+  },
+  {
+    "id": "weird_facts_0034",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which common kitchen ingredient can be used to make a non-Newtonian mixture that stiffens when struck?",
+    "answers": [
+      "Table salt",
+      "Cornstarch",
+      "Olive oil",
+      "Baking yeast"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A mixture of cornstarch and water can resist sudden force while flowing under gentle pressure."
+  },
+  {
+    "id": "weird_facts_0035",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What unusual shape can a flame take in microgravity when burning a small fuel droplet?",
+    "answers": [
+      "A flat square",
+      "A spiral staircase",
+      "A perfect cube",
+      "A sphere"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Without ordinary buoyant convection, small flames in microgravity can become nearly spherical."
+  },
+  {
+    "id": "weird_facts_0036",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which planet has a famous hexagonal cloud pattern at its north pole?",
+    "answers": [
+      "Saturn",
+      "Mercury",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Saturn's northern hexagon is a persistent atmospheric jet-stream pattern."
+  },
+  {
+    "id": "weird_facts_0037",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which planet rotates on its side compared with most other planets?",
+    "answers": [
+      "Mars",
+      "Mercury",
+      "Uranus",
+      "Jupiter"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Uranus has an axial tilt of about 98 degrees, making its seasons particularly unusual."
+  },
+  {
+    "id": "weird_facts_0038",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which food is technically the seed of a tropical fruit rather than a true nut?",
+    "answers": [
+      "Chestnut",
+      "Hazelnut",
+      "Acorn",
+      "Cashew"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cashew seeds develop in kidney-shaped structures attached to the cashew apple."
+  },
+  {
+    "id": "weird_facts_0039",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which familiar fruit grows from a flower cluster that merges into one fruit?",
+    "answers": [
+      "Plum",
+      "Cherry",
+      "Peach",
+      "Pineapple"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A pineapple develops from many individual flowers whose fruits fuse together."
+  },
+  {
+    "id": "weird_facts_0040",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which popular dessert gets its name from an Italian phrase meaning roughly 'pick me up'?",
+    "answers": [
+      "Panna cotta",
+      "Tiramisu",
+      "Cannoli",
+      "Gelato"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Tiramisu combines coffee-soaked biscuits with a rich mascarpone mixture."
+  },
+  {
+    "id": "weird_facts_0041",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which common flavouring comes from the fruit of an orchid?",
+    "answers": [
+      "Cocoa",
+      "Peppermint",
+      "Vanilla",
+      "Ginger"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Vanilla pods develop from pollinated flowers of climbing orchids."
+  },
+  {
+    "id": "weird_facts_0042",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which vegetable is actually a swollen underground stem?",
+    "answers": [
+      "Carrot",
+      "Parsnip",
+      "Radish",
+      "Potato"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Potato tubers are modified stems, and their eyes are buds capable of sprouting."
+  },
+  {
+    "id": "weird_facts_0043",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which food gets its characteristic holes from carbon dioxide released by bacteria?",
+    "answers": [
+      "Yoghurt",
+      "Swiss-style cheese",
+      "Cream cheese",
+      "Butter"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Certain bacteria release carbon dioxide during cheese ripening, forming the holes known as eyes."
+  },
+  {
+    "id": "weird_facts_0044",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which fruit has tiny individual fruits on the outside of its fleshy surface?",
+    "answers": [
+      "Orange",
+      "Strawberry",
+      "Pear",
+      "Apple"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The tiny dots on a strawberry are individual fruits, each containing a seed."
+  },
+  {
+    "id": "weird_facts_0045",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which drink was traditionally sold in Britain in bottles sealed with a glass marble?",
+    "answers": [
+      "Carbonated lemonade",
+      "Milk",
+      "Coffee",
+      "Orange juice"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Codd-neck bottles use internal pressure to hold a marble against a rubber seal."
+  },
+  {
+    "id": "weird_facts_0046",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which food ingredient is obtained from the red stigmas of a crocus flower?",
+    "answers": [
+      "Saffron",
+      "Mustard",
+      "Black pepper",
+      "Turmeric"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Saffron harvesting is labour-intensive because each flower yields only three stigmas."
+  },
+  {
+    "id": "weird_facts_0047",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which food was used as a form of ration for workers building ancient Egyptian monuments?",
+    "answers": [
+      "Chocolate",
+      "Tomatoes",
+      "Potatoes",
+      "Beer"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Beer was an important part of ancient Egyptian workers' rations."
+  },
+  {
+    "id": "weird_facts_0048",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which vegetable can make urine smell unusual after eating it?",
+    "answers": [
+      "Asparagus",
+      "Celery",
+      "Cucumber",
+      "Lettuce"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Asparagus digestion produces volatile sulphur compounds that may be noticeable in urine."
+  },
+  {
+    "id": "weird_facts_0049",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which dessert was traditionally made with snow brought down from mountains in some ancient cultures?",
+    "answers": [
+      "Chocolate cake",
+      "Flavoured ice",
+      "Custard tart",
+      "Rice pudding"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Snow and ice were used to chill sweet refreshments long before electric refrigeration."
+  },
+  {
+    "id": "weird_facts_0050",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which fruit was once commonly called an alligator pear?",
+    "answers": [
+      "Papaya",
+      "Mango",
+      "Kiwi",
+      "Avocado"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The rough green skin and pear-like shape of some avocados inspired the nickname."
+  },
+  {
+    "id": "weird_facts_0051",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which snack was carried by some astronauts in place of bread because it produces fewer crumbs?",
+    "answers": [
+      "Tortillas",
+      "Crackers",
+      "Toast",
+      "Pretzels"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tortillas became a useful space food because loose crumbs can float into equipment."
+  },
+  {
+    "id": "weird_facts_0052",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which food is traditionally moulded into a shape resembling a small log at Christmas in France?",
+    "answers": [
+      "Crème brûlée",
+      "Croissant",
+      "Bûche de Noël",
+      "Macaron"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The French Christmas dessert resembles a Yule log, often decorated with chocolate bark patterns."
+  },
+  {
+    "id": "weird_facts_0053",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which food was once promoted in the United States as a medicinal ingredient in pills?",
+    "answers": [
+      "Marshmallow",
+      "Tomato",
+      "Potato chip",
+      "Ice cream"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "In the nineteenth century, tomato extracts were marketed as medicinal preparations."
+  },
+  {
+    "id": "weird_facts_0054",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which toy was inspired by a spring that fell and appeared to walk?",
+    "answers": [
+      "Yo-yo",
+      "Slinky",
+      "Hula hoop",
+      "Kite"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Engineer Richard James developed the Slinky after observing a spring fall from a shelf."
+  },
+  {
+    "id": "weird_facts_0055",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which packaging material was originally developed as a textured wallpaper?",
+    "answers": [
+      "Wax paper",
+      "Bubble wrap",
+      "Cardboard",
+      "Aluminium foil"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Bubble Wrap was originally intended to decorate walls, not protect packages."
+  },
+  {
+    "id": "weird_facts_0056",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which common office product was developed using an adhesive that stuck lightly rather than permanently?",
+    "answers": [
+      "Sticky notes",
+      "Paper clips",
+      "Staples",
+      "Rubber bands"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Post-it Notes grew out of an adhesive that was much weaker than originally intended."
+  },
+  {
+    "id": "weird_facts_0057",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which kitchen appliance was developed after radar technology revealed a surprising heating effect?",
+    "answers": [
+      "Blender",
+      "Microwave oven",
+      "Refrigerator",
+      "Dishwasher"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Percy Spencer investigated food heating near a magnetron, leading to microwave cooking technology."
+  },
+  {
+    "id": "weird_facts_0058",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which item was once marketed as a way to clean wallpaper before becoming a children's modelling material?",
+    "answers": [
+      "Crayons",
+      "Lego bricks",
+      "Play-Doh",
+      "Marbles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Play-Doh originated as a wallpaper-cleaning compound before being repurposed for children."
+  },
+  {
+    "id": "weird_facts_0059",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which unusual animal did Salvador Dalí famously walk on a leash in Paris?",
+    "answers": [
+      "Goat",
+      "Anteater",
+      "Peacock",
+      "Tortoise"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Photographs from 1969 show Salvador Dalí walking an anteater in Paris."
+  },
+  {
+    "id": "weird_facts_0060",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which toy's name is associated with US president Theodore Roosevelt?",
+    "answers": [
+      "Yo-yo",
+      "Jack-in-the-box",
+      "Teddy bear",
+      "Rubber duck"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The teddy bear was named after Roosevelt following a widely publicised hunting incident."
+  },
+  {
+    "id": "weird_facts_0061",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which material was used to make some early artificial Christmas trees in Germany?",
+    "answers": [
+      "Copper wire alone",
+      "Silk ribbons",
+      "Dyed goose feathers",
+      "Paper clips"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Feather trees were developed in Germany as an alternative to cut evergreen trees."
+  },
+  {
+    "id": "weird_facts_0062",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which natural substance was used to make early erasers before rubber became common?",
+    "answers": [
+      "Cheese",
+      "Bread",
+      "Honey",
+      "Butter"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Soft bread was historically used to remove pencil marks from paper."
+  },
+  {
+    "id": "weird_facts_0063",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which clothing item was once made with whalebone to create a stiff silhouette?",
+    "answers": [
+      "Gloves",
+      "Socks",
+      "Corset",
+      "Scarf"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Baleen from whales was used in some corsets because it was flexible yet strong."
+  },
+  {
+    "id": "weird_facts_0064",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which unusual object was used as a fashionable substitute for a handbag by some eighteenth-century women?",
+    "answers": [
+      "Metal helmet",
+      "Pocket tied around the waist",
+      "Wooden shoe",
+      "Glass bottle"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Separate fabric pockets were tied around the waist and accessed through openings in skirts."
+  },
+  {
+    "id": "weird_facts_0065",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which country's national animal is a mythical unicorn?",
+    "answers": [
+      "Ireland",
+      "Wales",
+      "Scotland",
+      "Iceland"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The unicorn has appeared in Scottish royal heraldry for centuries."
+  },
+  {
+    "id": "weird_facts_0066",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which country has a New Year tradition of eating twelve grapes at midnight?",
+    "answers": [
+      "Sweden",
+      "Thailand",
+      "Egypt",
+      "Spain"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "In Spain, people traditionally eat a grape with each of the twelve midnight clock chimes."
+  },
+  {
+    "id": "weird_facts_0067",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which country is associated with the Christmas tradition of eating a meal from KFC?",
+    "answers": [
+      "Japan",
+      "Brazil",
+      "Iceland",
+      "Greece"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A successful marketing campaign in the 1970s helped establish fried chicken as a Christmas meal in Japan."
+  },
+  {
+    "id": "weird_facts_0068",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which part of the United Kingdom has a festival where people roll a cheese down a steep hill and chase it?",
+    "answers": [
+      "Northern Ireland",
+      "Scotland",
+      "England",
+      "Wales"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Cooper's Hill cheese-rolling event takes place near Gloucester in England."
+  },
+  {
+    "id": "weird_facts_0069",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which object is traditionally hidden inside a French galette des rois?",
+    "answers": [
+      "A feather",
+      "A silver spoon",
+      "A small figurine",
+      "A candle"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A fève hidden in a galette des rois determines who receives the ceremonial crown."
+  },
+  {
+    "id": "weird_facts_0070",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which natural phenomenon can produce a rainbow at night when the Moon is bright?",
+    "answers": [
+      "Heat lightning",
+      "Dust devil",
+      "Solar eclipse",
+      "Moonbow"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Moonbows form when moonlight is refracted and reflected by water droplets."
+  },
+  {
+    "id": "weird_facts_0071",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal has been reported falling from the sky during unusual weather events?",
+    "answers": [
+      "Squirrels",
+      "Fish",
+      "Rabbits",
+      "Lizards"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Reports of fish falling with rain are sometimes attributed to strong winds lifting aquatic animals."
+  },
+  {
+    "id": "weird_facts_0072",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which type of precipitation can appear red when mixed with desert dust?",
+    "answers": [
+      "Rain",
+      "Freezing fog only",
+      "Hail only",
+      "Frost only"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Airborne mineral dust can colour rainfall reddish brown."
+  },
+  {
+    "id": "weird_facts_0073",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which desert is famous for flowering after unusually heavy rain?",
+    "answers": [
+      "Gobi Desert",
+      "Sahara Desert",
+      "Arabian Desert",
+      "Atacama Desert"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Dormant seeds in parts of the Atacama can sprout after exceptional rainfall."
+  },
+  {
+    "id": "weird_facts_0074",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which natural material can form when lightning melts sand?",
+    "answers": [
+      "Chalk",
+      "Granite",
+      "Marble",
+      "Fulgurite"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Fulgurites are glassy or fused structures formed by intense electrical heating of soil or sand."
+  },
+  {
+    "id": "weird_facts_0075",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What can turn the sky greenish during some intense thunderstorms?",
+    "answers": [
+      "Grass reflecting from the ground alone",
+      "Light interacting with storm clouds",
+      "A magnetic storm",
+      "A lunar eclipse"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Greenish storm skies are associated with particular lighting and cloud conditions, not a reliable tornado forecast."
+  },
+  {
+    "id": "weird_facts_0076",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which natural phenomenon can make distant ships appear to float above the horizon?",
+    "answers": [
+      "Solar flare",
+      "Superior mirage",
+      "Tidal bore",
+      "Lunar eclipse"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Layers of air at different temperatures can bend light and distort distant objects."
+  },
+  {
+    "id": "weird_facts_0077",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which natural phenomenon can produce snow that looks pink or red?",
+    "answers": [
+      "Growth of algae",
+      "Rusting ice",
+      "Moonlight",
+      "Volcanic heat"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Pigmented snow algae can give melting snow a reddish or pink colour."
+  },
+  {
+    "id": "weird_facts_0078",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which optical phenomenon creates coloured rings around the shadow of an observer in mist?",
+    "answers": [
+      "Sun dog",
+      "Light pillar",
+      "Glory",
+      "Green flash"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A glory forms when tiny water droplets scatter light back towards its source."
+  },
+  {
+    "id": "weird_facts_0079",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which planet's moon Titan has lakes filled mainly with liquid hydrocarbons?",
+    "answers": [
+      "Mars",
+      "Jupiter",
+      "Neptune",
+      "Saturn"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Titan's surface lakes and seas contain liquid methane and ethane."
+  },
+  {
+    "id": "weird_facts_0080",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which planet has a moon shaped somewhat like a potato called Phobos?",
+    "answers": [
+      "Earth",
+      "Venus",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Phobos orbits Mars in less than eight hours, faster than Mars completes one rotation."
+  },
+  {
+    "id": "weird_facts_0081",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which object in the sky moves gradually away from Earth by a few centimetres per year?",
+    "answers": [
+      "Polaris",
+      "Sun",
+      "Venus",
+      "Moon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Moon moves about 3.8 centimetres farther away from Earth each year."
+  },
+  {
+    "id": "weird_facts_0082",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal contributes to the production of white sand on many tropical beaches by grinding coral?",
+    "answers": [
+      "Clownfish",
+      "Seahorse",
+      "Parrotfish",
+      "Jellyfish"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Parrotfish help create tropical beaches by grinding coral and excreting it as fine sand."
+  },
+  {
+    "id": "weird_facts_0083",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal was famously put on trial in medieval Europe for damaging crops or harming people?",
+    "answers": [
+      "Elephant",
+      "Whale",
+      "Pig",
+      "Penguin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Surviving records document medieval European animal trials, including cases involving pigs."
+  },
+  {
+    "id": "weird_facts_0084",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which ancient people used small clay tokens to keep track of goods before writing developed?",
+    "answers": [
+      "Vikings",
+      "Incas",
+      "Mesopotamians",
+      "Maori"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Clay accounting tokens were used in the ancient Near East before the earliest written records."
+  },
+  {
+    "id": "weird_facts_0085",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which object was used as currency on the island of Yap in the form of giant disks?",
+    "answers": [
+      "Glass",
+      "Leather",
+      "Wood",
+      "Stone"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Yap's rai stones could change ownership without physically being moved."
+  },
+  {
+    "id": "weird_facts_0086",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which famous ship carried a large collection of Antarctic exploration supplies and was crushed by ice in 1915?",
+    "answers": [
+      "Mayflower",
+      "Beagle",
+      "Santa Maria",
+      "Endurance"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Ernest Shackleton's Endurance was found on the Antarctic seabed in 2022."
+  },
+  {
+    "id": "weird_facts_0087",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which ancient building type often included heated floors in ancient Rome?",
+    "answers": [
+      "Lighthouse",
+      "Windmill",
+      "Bathhouse",
+      "Granary"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Roman hypocaust systems circulated hot air beneath raised floors."
+  },
+  {
+    "id": "weird_facts_0088",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which historical fashion was made possible by a framework of hoops worn under a skirt?",
+    "answers": [
+      "Turban",
+      "Bow tie",
+      "Crinoline",
+      "Waistcoat"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Nineteenth-century cage crinolines supported wide skirts without requiring many heavy petticoats."
+  },
+  {
+    "id": "weird_facts_0089",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which famous artist wrote many notes in mirror writing?",
+    "answers": [
+      "Claude Monet",
+      "Leonardo da Vinci",
+      "Andy Warhol",
+      "Vincent van Gogh"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Leonardo often wrote from right to left in notebooks, producing writing easily read in a mirror."
+  },
+  {
+    "id": "weird_facts_0090",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal was famously sent as a diplomatic gift to Charlemagne by the Abbasid caliph?",
+    "answers": [
+      "Elephant",
+      "Polar bear",
+      "Gorilla",
+      "Kangaroo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The elephant Abul-Abbas arrived at Charlemagne's court in the early ninth century."
+  },
+  {
+    "id": "weird_facts_0091",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which famous board game was inspired by a game intended to criticise land monopolies?",
+    "answers": [
+      "Monopoly",
+      "Chess",
+      "Scrabble",
+      "Cluedo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Elizabeth Magie's Landlord's Game helped inspire Monopoly."
+  },
+  {
+    "id": "weird_facts_0092",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which famous building was originally a railway station before becoming a major Paris art museum?",
+    "answers": [
+      "Palace of Versailles",
+      "Louvre",
+      "Centre Pompidou",
+      "Musée d'Orsay"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Musée d'Orsay occupies a former railway station opened in 1900."
+  },
+  {
+    "id": "weird_facts_0093",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal is associated with the traditional story of Rome's founders being suckled in infancy?",
+    "answers": [
+      "Wolf",
+      "Bear",
+      "Goat",
+      "Deer"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Roman legend tells of a she-wolf caring for the twins Romulus and Remus."
+  },
+  {
+    "id": "weird_facts_0094",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal was sent on a French suborbital spaceflight in 1963 and returned alive?",
+    "answers": [
+      "Horse",
+      "Rabbit",
+      "Cat",
+      "Goat"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A cat named Félicette survived a French spaceflight in 1963."
+  },
+  {
+    "id": "weird_facts_0095",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which familiar item was used in early photography to support subjects during long exposures?",
+    "answers": [
+      "Sunglasses",
+      "Magnifying glass",
+      "Headrest",
+      "Umbrella"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Early photographic exposures could be long enough that portrait studios used supports to help subjects remain still."
+  },
+  {
+    "id": "weird_facts_0096",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which ancient monument was originally covered in smooth white limestone casing stones?",
+    "answers": [
+      "Great Pyramid of Giza",
+      "Colosseum",
+      "Parthenon",
+      "Stonehenge"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Much of the Great Pyramid's original polished casing was removed over the centuries."
+  },
+  {
+    "id": "weird_facts_0097",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which attraction at the 1893 Chicago World's Fair carried passengers in cabins around a giant rotating structure?",
+    "answers": [
+      "Helter-skelter",
+      "Roller coaster",
+      "Ferris wheel",
+      "Carousel"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The original Ferris wheel had 36 passenger cars and was named after its engineer."
+  },
+  {
+    "id": "weird_facts_0098",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal can carry a portable case made from small stones or plant fragments while it is a larva?",
+    "answers": [
+      "Dragonfly",
+      "Housefly",
+      "Caddisfly",
+      "Mosquito"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Many caddisfly larvae build protective cases from materials found in streams and ponds."
+  },
+  {
+    "id": "weird_facts_0099",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which British comedy group inspired the name of a popular programming language created by Guido van Rossum?",
+    "answers": [
+      "Monty Python",
+      "The Beatles",
+      "ABBA",
+      "The Three Stooges"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Guido van Rossum named Python after the comedy series Monty Python's Flying Circus."
+  },
+  {
+    "id": "weird_facts_0100",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which animal has a flexible snout that can be used as a snorkel while swimming?",
+    "answers": [
+      "Camel",
+      "Gorilla",
+      "Elephant",
+      "Rhinoceros"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Elephants can breathe through the tip of their trunks while much of the body is submerged."
+  },
+  {
+    "id": "weird_facts_0101",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which mammal can lower its body temperature close to freezing during hibernation?",
+    "answers": [
+      "Reindeer",
+      "Arctic ground squirrel",
+      "Polar bear",
+      "Arctic fox"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Arctic ground squirrels can enter deep torpor with body temperatures below zero Celsius without freezing solid."
+  },
+  {
+    "id": "weird_facts_0102",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which fish is capable of walking short distances on land using its fins?",
+    "answers": [
+      "Marlin",
+      "Herring",
+      "Sardine",
+      "Mudskipper"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mudskippers use their pectoral fins to move across mudflats and can exchange gases through moist skin and other surfaces."
+  },
+  {
+    "id": "weird_facts_0103",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal can use a bubble net to concentrate fish before feeding?",
+    "answers": [
+      "Manatee",
+      "Bottlenose dolphin",
+      "Humpback whale",
+      "Harbour seal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Some humpback whales cooperate to create curtains of bubbles that concentrate schooling fish."
+  },
+  {
+    "id": "weird_facts_0104",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which bird decorates a courtship structure with colourful objects?",
+    "answers": [
+      "Vulture",
+      "Stork",
+      "Bowerbird",
+      "Puffin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Male bowerbirds build and decorate bowers that serve as courtship displays rather than nests."
+  },
+  {
+    "id": "weird_facts_0105",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal is known to cultivate fungi as food inside its colonies?",
+    "answers": [
+      "Flea",
+      "Dragonfly",
+      "Leafcutter ant",
+      "Honeybee"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Leafcutter ants bring vegetation into their nests to cultivate a fungus that feeds the colony."
+  },
+  {
+    "id": "weird_facts_0106",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal can survive losing much of its body water by entering a tun state?",
+    "answers": [
+      "Leech",
+      "Earthworm",
+      "Snail",
+      "Tardigrade"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Many tardigrades survive extreme dryness by shrinking into a dormant state until water returns."
+  },
+  {
+    "id": "weird_facts_0107",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal produces a defensive jet that can become a large mass of slime in seawater?",
+    "answers": [
+      "Lamprey",
+      "Hagfish",
+      "Moray",
+      "Eel"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hagfish slime rapidly expands in water and can interfere with a predator's gills."
+  },
+  {
+    "id": "weird_facts_0108",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which bird sometimes uses its wings to shade water while hunting fish?",
+    "answers": [
+      "Puffin",
+      "Black heron",
+      "Flamingo",
+      "Ostrich"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Black herons create a canopy with their wings while hunting in shallow water."
+  },
+  {
+    "id": "weird_facts_0109",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal uses a snapping claw to generate a collapsing bubble that can stun prey?",
+    "answers": [
+      "Hermit crab",
+      "Spiny lobster",
+      "Sea cucumber",
+      "Pistol shrimp"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A pistol shrimp snaps its claw so quickly that it creates a collapsing bubble powerful enough to stun prey."
+  },
+  {
+    "id": "weird_facts_0110",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which mammal has a venom-delivering spur on the hind leg of adult males?",
+    "answers": [
+      "Echidna",
+      "Pangolin",
+      "Armadillo",
+      "Platypus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Male platypuses have venomous ankle spurs associated with competition during the breeding season."
+  },
+  {
+    "id": "weird_facts_0111",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal can eject some of its internal organs as a defence mechanism?",
+    "answers": [
+      "Coral",
+      "Sea star",
+      "Sea anemone",
+      "Sea cucumber"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Some sea cucumbers eject internal tissues and subsequently regenerate them."
+  },
+  {
+    "id": "weird_facts_0112",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which bird deliberately drops hard-shelled food onto roads, sometimes using passing cars to crack it?",
+    "answers": [
+      "Crow",
+      "Swallow",
+      "Heron",
+      "Partridge"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Some urban crows have learned to exploit traffic to break open nuts."
+  },
+  {
+    "id": "weird_facts_0113",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which insect can farm aphids for their sugary secretions?",
+    "answers": [
+      "Ant",
+      "Butterfly",
+      "Dragonfly",
+      "Mosquito"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Some ants protect aphids from predators and collect the honeydew they produce."
+  },
+  {
+    "id": "weird_facts_0114",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which reptile can direct a defensive squirt of blood from around its eyes?",
+    "answers": [
+      "Horned lizard",
+      "Green iguana",
+      "Gharial",
+      "Komodo dragon"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Some horned lizards release blood from vessels around the eyes when threatened."
+  },
+  {
+    "id": "weird_facts_0115",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal has orange front teeth partly because its enamel contains iron?",
+    "answers": [
+      "Horse",
+      "Deer",
+      "Rabbit",
+      "Beaver"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Beaver incisors have iron-rich outer enamel that helps resist wear."
+  },
+  {
+    "id": "weird_facts_0116",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which sea creature can carry stinging cells acquired from its prey?",
+    "answers": [
+      "Some nudibranchs",
+      "Sand dollars",
+      "Sea snakes",
+      "Sea turtles"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Certain nudibranchs store undischarged nematocysts from prey for their own defence."
+  },
+  {
+    "id": "weird_facts_0117",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal uses its long middle finger to extract grubs from wood?",
+    "answers": [
+      "Gibbon",
+      "Tarsier",
+      "Aye-aye",
+      "Capuchin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The aye-aye taps wood and uses its slender middle finger to probe for insect larvae."
+  },
+  {
+    "id": "weird_facts_0118",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which bird is famous for incubating its eggs in mounds heated by decomposing vegetation?",
+    "answers": [
+      "Malleefowl",
+      "Emperor penguin",
+      "Barn owl",
+      "Bald eagle"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Malleefowl regulate the temperature of their incubation mounds by moving soil and vegetation."
+  },
+  {
+    "id": "weird_facts_0119",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which organ can regrow a substantial portion of its mass after part is surgically removed?",
+    "answers": [
+      "Liver",
+      "Heart",
+      "Brain",
+      "Spleen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The liver has a remarkable capacity to restore its mass after partial removal."
+  },
+  {
+    "id": "weird_facts_0120",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which human organ has a large network of neurons sometimes called a second brain?",
+    "answers": [
+      "Spleen",
+      "Kidney",
+      "Pancreas",
+      "Gut"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The enteric nervous system controls many digestive functions through networks in the gastrointestinal tract."
+  },
+  {
+    "id": "weird_facts_0121",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "What causes the blind spot in each human eye?",
+    "answers": [
+      "Tears cover the retina",
+      "The lens has a tiny hole",
+      "The iris blocks the centre",
+      "The optic nerve exits the retina"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "There are no photoreceptors at the optic disc, where the optic nerve leaves the eye."
+  },
+  {
+    "id": "weird_facts_0122",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "What can fingerprints do after superficial skin damage heals?",
+    "answers": [
+      "Switch to another person's pattern",
+      "Reappear in the same pattern",
+      "Become square",
+      "Disappear permanently in every case"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Fingerprint ridges generally regenerate in their original pattern unless deeper skin layers are damaged."
+  },
+  {
+    "id": "weird_facts_0123",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "What substance is released into the skin by many mosquito bites and triggers itching indirectly?",
+    "answers": [
+      "Saliva",
+      "Tears",
+      "Sweat",
+      "Bile"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Mosquito saliva contains compounds that interfere with blood clotting and can trigger an immune response."
+  },
+  {
+    "id": "weird_facts_0124",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which substance produced in a sperm whale's digestive system has historically been prized by perfumers?",
+    "answers": [
+      "Ambergris",
+      "Beeswax",
+      "Resin",
+      "Lanolin"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ambergris can wash ashore after forming in the digestive system of sperm whales."
+  },
+  {
+    "id": "weird_facts_0125",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "What causes the characteristic smell of freshly cut grass?",
+    "answers": [
+      "Water evaporating from roots",
+      "Volatile compounds released by damaged plant cells",
+      "Oxygen newly made by the grass",
+      "Chlorophyll turning into sugar"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Damaged leaves release volatile green-leaf compounds that contribute to the familiar smell."
+  },
+  {
+    "id": "weird_facts_0126",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which type of light makes some scorpions glow a blue-green colour?",
+    "answers": [
+      "Radio",
+      "Ultraviolet",
+      "Microwave",
+      "Infrared"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Compounds in the outer cuticle of scorpions fluoresce under ultraviolet illumination."
+  },
+  {
+    "id": "weird_facts_0127",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which metal can melt in a warm hand because its melting point is just below 30 degrees Celsius?",
+    "answers": [
+      "Aluminium",
+      "Gallium",
+      "Silver",
+      "Copper"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pure gallium melts at about 29.8 degrees Celsius."
+  },
+  {
+    "id": "weird_facts_0128",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which substance can skip the liquid phase at normal atmospheric pressure as it warms?",
+    "answers": [
+      "Dry ice",
+      "Butter",
+      "Wax",
+      "Ordinary ice"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Solid carbon dioxide sublimates directly into gas at ordinary atmospheric pressure."
+  },
+  {
+    "id": "weird_facts_0129",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which material can be stretched into a thin thread by some spiders and is exceptionally tough for its weight?",
+    "answers": [
+      "Keratin hair",
+      "Silk",
+      "Cellulose paper",
+      "Calcium carbonate"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Spider dragline silk combines high tensile strength with substantial extensibility."
+  },
+  {
+    "id": "weird_facts_0130",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which type of ice can burn because it traps methane in a crystal structure?",
+    "answers": [
+      "Sea ice",
+      "Glacier ice",
+      "Frozen rain",
+      "Methane hydrate"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Methane hydrates contain gas molecules trapped within cages of water molecules."
+  },
+  {
+    "id": "weird_facts_0131",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which food ingredient was historically obtained from the sap of the sapodilla tree?",
+    "answers": [
+      "Baking powder",
+      "Table salt",
+      "Gelatin",
+      "Chewing gum base"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Chicle from sapodilla trees was traditionally used to make chewing gum."
+  },
+  {
+    "id": "weird_facts_0132",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which substance can remain liquid below its normal freezing point until disturbed?",
+    "answers": [
+      "Granite",
+      "Table salt",
+      "Dry sand",
+      "Pure water"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Supercooled water can freeze suddenly when ice crystals begin to form."
+  },
+  {
+    "id": "weird_facts_0133",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which planet has a day measured from sunrise to sunrise lasting about 176 Earth days?",
+    "answers": [
+      "Neptune",
+      "Saturn",
+      "Mars",
+      "Mercury"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mercury's rotation and orbital motion combine to produce a solar day lasting two Mercurian years."
+  },
+  {
+    "id": "weird_facts_0134",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which moon has a subsurface ocean and icy plumes that were sampled by the Cassini spacecraft?",
+    "answers": [
+      "Enceladus",
+      "Io",
+      "Phobos",
+      "Triton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cassini flew through plumes emitted from fractures near the south pole of Enceladus."
+  },
+  {
+    "id": "weird_facts_0135",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which moon of Jupiter is covered in active volcanoes powered largely by tidal heating?",
+    "answers": [
+      "Callisto",
+      "Io",
+      "Europa",
+      "Ganymede"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gravitational interactions continually flex Io's interior, generating heat that drives its volcanism."
+  },
+  {
+    "id": "weird_facts_0136",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which food is traditionally fermented with the bacterium Bacillus subtilis and becomes stringy?",
+    "answers": [
+      "Sauerkraut",
+      "Miso soup",
+      "Kimchi",
+      "Natto"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Natto is made from soybeans fermented by bacteria that produce its sticky texture."
+  },
+  {
+    "id": "weird_facts_0137",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which fruit produces an enzyme called bromelain that breaks down proteins?",
+    "answers": [
+      "Pineapple",
+      "Pear",
+      "Blueberry",
+      "Apple"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Fresh pineapple can interfere with gelatin setting because bromelain breaks down gelatin proteins."
+  },
+  {
+    "id": "weird_facts_0138",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which fruit contains a protein called miraculin that temporarily makes sour foods taste sweet?",
+    "answers": [
+      "Miracle berry",
+      "Gooseberry",
+      "Blackberry",
+      "Cranberry"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Miraculin alters the response of sweet taste receptors under acidic conditions."
+  },
+  {
+    "id": "weird_facts_0139",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which baked treat takes its English name from a Dutch word meaning little cake?",
+    "answers": [
+      "Bagel",
+      "Pretzel",
+      "Cookie",
+      "Muffin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The English word cookie comes from Dutch koekje, meaning little cake."
+  },
+  {
+    "id": "weird_facts_0140",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which traditional Scandinavian food is prepared by treating dried fish with an alkaline solution?",
+    "answers": [
+      "Smoked herring",
+      "Lutefisk",
+      "Gravlax",
+      "Fish roe"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Lutefisk develops a distinctive gelatinous texture during preparation."
+  },
+  {
+    "id": "weird_facts_0141",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which Peruvian cocktail traditionally combines grape brandy, lime juice and egg white?",
+    "answers": [
+      "Mojito",
+      "Pisco sour",
+      "Negroni",
+      "Margarita"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Pisco sour is traditionally topped with foam created by shaking egg white."
+  },
+  {
+    "id": "weird_facts_0142",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which fruit was named after a bird when marketed internationally from New Zealand?",
+    "answers": [
+      "Kiwifruit",
+      "Dragon fruit",
+      "Star fruit",
+      "Passion fruit"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "New Zealand exporters adopted the name kiwifruit in the twentieth century."
+  },
+  {
+    "id": "weird_facts_0143",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which substance gives tonic water its characteristic bitter flavour?",
+    "answers": [
+      "Caffeine",
+      "Vanillin",
+      "Menthol",
+      "Quinine"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Quinine was historically used against malaria and remains an ingredient in tonic water."
+  },
+  {
+    "id": "weird_facts_0144",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal-derived ingredient was traditionally used to clarify some beers?",
+    "answers": [
+      "Fish swim bladders",
+      "Chicken feathers",
+      "Sheep wool",
+      "Crab shells"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Isinglass made from fish swim bladders helps suspended particles settle in some beers."
+  },
+  {
+    "id": "weird_facts_0145",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which traditional Japanese food is made using koji, a culture of mould grown on grain or beans?",
+    "answers": [
+      "Miso",
+      "Sashimi",
+      "Tempura",
+      "Sushi rice alone"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Koji mould produces enzymes that break down proteins and starches during miso production."
+  },
+  {
+    "id": "weird_facts_0146",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which substance makes chillies feel hot without actually raising the temperature of the mouth by much?",
+    "answers": [
+      "Capsaicin",
+      "Caffeine",
+      "Lactose",
+      "Starch"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Capsaicin tricks your heat-sensing receptors into making your mouth feel hot."
+  },
+  {
+    "id": "weird_facts_0147",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "What unusual material was used to insulate early submarine telegraph cables?",
+    "answers": [
+      "Cotton candy",
+      "Gutta-percha",
+      "Silk alone",
+      "Beeswax alone"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gutta-percha, a natural material obtained from trees, provided waterproof electrical insulation."
+  },
+  {
+    "id": "weird_facts_0148",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "What did an ancient coin-operated vending machine described by Hero of Alexandria dispense?",
+    "answers": [
+      "Olive oil",
+      "Wine",
+      "Holy water",
+      "Milk"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hero of Alexandria described a machine that dispensed holy water when a coin activated a lever."
+  },
+  {
+    "id": "weird_facts_0149",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which unusual item was used in some early phonograph recordings as the recording surface?",
+    "answers": [
+      "Glass mirror",
+      "Tin foil",
+      "Leather sheet",
+      "Silk cloth"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Edison's early phonograph recorded sound vibrations on tin foil wrapped around a cylinder."
+  },
+  {
+    "id": "weird_facts_0150",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which item was famously adopted by Jonas Hanway in eighteenth-century London despite ridicule?",
+    "answers": [
+      "Umbrella",
+      "Wristwatch",
+      "Sunglasses",
+      "Backpack"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Jonas Hanway helped popularise umbrella use among men in London."
+  },
+  {
+    "id": "weird_facts_0151",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which object was originally called the 'Little Nipper' in a famous 1890s design?",
+    "answers": [
+      "Bottle opener",
+      "Safety razor",
+      "Mousetrap",
+      "Stapler"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "James Henry Atkinson patented a spring-loaded mousetrap design in 1899."
+  },
+  {
+    "id": "weird_facts_0152",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which kitchen appliance did Josephine Cochrane patent in 1886?",
+    "answers": [
+      "Electric kettle",
+      "Mechanical dishwasher",
+      "Pressure cooker",
+      "Food processor"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Cochrane patented her dishwasher in 1886 and marketed it to hotels and restaurants."
+  },
+  {
+    "id": "weird_facts_0153",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which animal's shiny wing covers were used to decorate historical embroidered clothing?",
+    "answers": [
+      "Butterfly",
+      "Dragonfly",
+      "Moth",
+      "Beetle"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Iridescent beetle wing covers were stitched into decorative textiles in South Asia and Europe."
+  },
+  {
+    "id": "weird_facts_0154",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which country once issued postage stamps made of chocolate-scented paper in 2013?",
+    "answers": [
+      "Norway",
+      "Portugal",
+      "Canada",
+      "Belgium"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Belgian postal authorities issued stamps with chocolate-themed imagery and a chocolate scent in 2013."
+  },
+  {
+    "id": "weird_facts_0155",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which city is famous for a historic underground network of passages containing millions of human remains?",
+    "answers": [
+      "Paris",
+      "Lisbon",
+      "Oslo",
+      "Madrid"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Paris Catacombs received remains transferred from overcrowded cemeteries beginning in the late eighteenth century."
+  },
+  {
+    "id": "weird_facts_0156",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which island is home to the annual festival known as Up Helly Aa, featuring a burning galley?",
+    "answers": [
+      "Madeira",
+      "Sicily",
+      "Isle of Wight",
+      "Shetland Mainland"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Lerwick's Up Helly Aa is a modern festival inspired by Shetland's Norse heritage."
+  },
+  {
+    "id": "weird_facts_0157",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which country's traditional sport of wife carrying has a world championship in Sonkajärvi?",
+    "answers": [
+      "Finland",
+      "Italy",
+      "Ireland",
+      "France"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Sonkajärvi event features competitors carrying partners through an obstacle course."
+  },
+  {
+    "id": "weird_facts_0158",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which fish makes elaborate circular patterns in sand to attract a mate?",
+    "answers": [
+      "Clownfish",
+      "Swordfish",
+      "Anchovy",
+      "White-spotted pufferfish"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Male white-spotted pufferfish sculpt intricate sand circles on the seabed during courtship."
+  },
+  {
+    "id": "weird_facts_0159",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which type of volcanic rock can float on water because of its numerous gas-filled cavities?",
+    "answers": [
+      "Pumice",
+      "Granite",
+      "Basalt without cavities",
+      "Obsidian"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Pumice is highly porous and can remain afloat until its pores fill with water."
+  },
+  {
+    "id": "weird_facts_0160",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which lake in Cameroon released a huge cloud of carbon dioxide in 1986?",
+    "answers": [
+      "Lake Victoria",
+      "Lake Malawi",
+      "Lake Chad",
+      "Lake Nyos"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Carbon dioxide accumulated in deep water at Lake Nyos before a sudden release in 1986."
+  },
+  {
+    "id": "weird_facts_0161",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which phenomenon is responsible for the moving stones of Racetrack Playa in Death Valley?",
+    "answers": [
+      "Lava flows",
+      "Underground magnets",
+      "Animal burrowing",
+      "Thin ice pushed by wind"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Researchers observed thin ice sheets moving rocks across a shallow flooded playa under light winds."
+  },
+  {
+    "id": "weird_facts_0162",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which natural formation is sometimes nicknamed an underwater icicle?",
+    "answers": [
+      "Geyser",
+      "Glacier",
+      "Brinicle",
+      "Stalactite"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Cold salty water draining from sea ice can freeze surrounding seawater into a downward-growing tube."
+  },
+  {
+    "id": "weird_facts_0163",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which phenomenon creates a luminous ring around the Sun through ice crystals in the atmosphere?",
+    "answers": [
+      "Aurora",
+      "Solar flare",
+      "Mirage alone",
+      "Halo"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hexagonal ice crystals can refract sunlight into a ring commonly seen at about 22 degrees from the Sun."
+  },
+  {
+    "id": "weird_facts_0164",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which country's Waitomo caves are famous for glowing larvae?",
+    "answers": [
+      "South Africa",
+      "Iceland",
+      "Chile",
+      "New Zealand"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The larvae of Arachnocampa luminosa produce light that attracts small flying insects into sticky threads."
+  },
+  {
+    "id": "weird_facts_0165",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which sea is named for floating brown algae rather than a surrounding coastline?",
+    "answers": [
+      "Red Sea",
+      "Black Sea",
+      "Sargasso Sea",
+      "Baltic Sea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Sargasso Sea is bounded by ocean currents and contains floating mats of Sargassum."
+  },
+  {
+    "id": "weird_facts_0166",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which organisms can make hot spring pools look orange, yellow or green?",
+    "answers": [
+      "Fish",
+      "Frogs",
+      "Crabs",
+      "Microbes"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Pigments in heat-loving microbial communities contribute to the striking colours of many hot springs."
+  },
+  {
+    "id": "weird_facts_0167",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which country has a famous pink lake called Lake Hillier?",
+    "answers": [
+      "India",
+      "Argentina",
+      "Australia",
+      "Mexico"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Salt-tolerant microorganisms are associated with the pink colour of Lake Hillier."
+  },
+  {
+    "id": "weird_facts_0168",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "What are coprolites formed from?",
+    "answers": [
+      "Preserved footprints",
+      "Fossilised eggs",
+      "Fossilised droppings",
+      "Ancient feathers"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Coprolites can preserve clues about the diet and digestive systems of ancient animals."
+  },
+  {
+    "id": "weird_facts_0169",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which object became the first product scanned commercially using a UPC barcode in 1974?",
+    "answers": [
+      "Chewing gum",
+      "A loaf of bread",
+      "A tin of beans",
+      "A bottle of milk"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A pack of Wrigley's Juicy Fruit was scanned at an Ohio supermarket in 1974."
+  },
+  {
+    "id": "weird_facts_0170",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which material was once used to make transparent windows in some historic ships and buildings in Asia?",
+    "answers": [
+      "Leather",
+      "Thin shells",
+      "Wool",
+      "Cork"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Translucent windowpane oyster shells were traditionally used in windows in parts of Asia."
+  },
+  {
+    "id": "weird_facts_0171",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal lineage predates the earliest known trees?",
+    "answers": [
+      "Turtles",
+      "Sharks",
+      "Crocodiles",
+      "Penguins"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Early shark relatives appear in the fossil record before the earliest known trees."
+  },
+  {
+    "id": "weird_facts_0172",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which organism can form huge underground networks, including a famous giant individual in Oregon?",
+    "answers": [
+      "Honey fungus",
+      "Blue whale",
+      "Saguaro cactus",
+      "Giant sequoia"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Genetic studies identified an extensive Armillaria fungal individual in Oregon's Malheur National Forest."
+  },
+  {
+    "id": "weird_facts_0173",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which mammal is known for a reversible winter change in the colour of the reflective layer behind its retina?",
+    "answers": [
+      "Musk ox",
+      "Polar bear",
+      "Moose",
+      "Reindeer"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The reflective layer behind a reindeer’s retina changes from golden in summer to blue in winter."
+  },
+  {
+    "id": "weird_facts_0174",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal can form a protective mucus cocoon around itself during sleep?",
+    "answers": [
+      "Manta rays",
+      "Some parrotfish",
+      "Sea turtles",
+      "Sea horses"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Certain parrotfish secrete mucus cocoons at night that can reduce exposure to parasites."
+  },
+  {
+    "id": "weird_facts_0175",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal is known for an exceptional ability to regenerate complex structures including limbs and parts of its heart?",
+    "answers": [
+      "Iguana",
+      "Crocodile",
+      "Axolotl",
+      "Tortoise"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Axolotls are important research models because they can regenerate multiple types of complex tissue."
+  },
+  {
+    "id": "weird_facts_0176",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which tiny jellyfish can return to an earlier stage of its life cycle?",
+    "answers": [
+      "Portuguese man-of-war",
+      "Moon jelly",
+      "Immortal jellyfish (Turritopsis dohrnii)",
+      "Sea nettle"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The immortal jellyfish can return to an earlier life stage under certain conditions, but it can still die."
+  },
+  {
+    "id": "weird_facts_0177",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which mammal has a remarkably low body temperature and a highly unusual toothless diet of ants and termites?",
+    "answers": [
+      "Red fox",
+      "European badger",
+      "Short-beaked echidna",
+      "Common shrew"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Echidnas have a relatively low body temperature for mammals and use a sticky tongue to capture prey."
+  },
+  {
+    "id": "weird_facts_0178",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which bird can remain in flight for months, as demonstrated by tracking studies of its nonbreeding period?",
+    "answers": [
+      "Peregrine falcon",
+      "European robin",
+      "Barn owl",
+      "Common swift"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tracking studies have shown some common swifts spend almost all of a ten-month nonbreeding period airborne."
+  },
+  {
+    "id": "weird_facts_0179",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which organ can contain a stone-like deposit called an otolith in its balance system?",
+    "answers": [
+      "Nose",
+      "Ear",
+      "Liver",
+      "Skin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Tiny calcium carbonate crystals in the inner ear help detect gravity and movement."
+  },
+  {
+    "id": "weird_facts_0180",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal can make a sound by rubbing its teeth together that resembles a squeak?",
+    "answers": [
+      "Snake",
+      "Octopus",
+      "Rat",
+      "Jellyfish"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Rats grind their teeth in a behaviour called bruxing, which can occur in relaxed or stressful situations."
+  },
+  {
+    "id": "weird_facts_0181",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which human gland produces melatonin mainly in response to darkness?",
+    "answers": [
+      "Pineal gland",
+      "Salivary gland",
+      "Thyroid gland",
+      "Adrenal cortex"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Melatonin secretion from the pineal gland is regulated by the body's circadian timing system."
+  },
+  {
+    "id": "weird_facts_0182",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which seabird was reported in a 2019 study to have rubbed its body with a stick held in its beak?",
+    "answers": [
+      "Emperor penguin",
+      "Atlantic puffin",
+      "Flamingo",
+      "Ostrich"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Two observations of puffins rubbing themselves with sticks were reported; whether this counts as tool use is disputed."
+  },
+  {
+    "id": "weird_facts_0183",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which element is named after the Greek word for green because of its yellow-green gas?",
+    "answers": [
+      "Helium",
+      "Neon",
+      "Chlorine",
+      "Argon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Chlorine's name derives from the Greek chloros, referring to its pale green colour."
+  },
+  {
+    "id": "weird_facts_0184",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which element was detected in the Sun's spectrum before being identified on Earth?",
+    "answers": [
+      "Neon",
+      "Krypton",
+      "Helium",
+      "Argon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A spectral line observed in sunlight in 1868 was associated with the element later named helium."
+  },
+  {
+    "id": "weird_facts_0185",
+    "category": "weird-facts",
+    "difficulty": "medium",
+    "question": "Which planet has winds that can exceed the speed of sound in Earth's atmosphere?",
+    "answers": [
+      "Mercury",
+      "Neptune",
+      "Venus",
+      "Mars"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Neptune has some of the fastest winds measured in the Solar System."
+  },
+  {
+    "id": "weird_facts_0186",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which astronomical object produces pulses as a beam of radiation sweeps past Earth?",
+    "answers": [
+      "Pulsar",
+      "Comet",
+      "Red giant",
+      "Asteroid"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Many pulsars are rapidly rotating neutron stars with beams of electromagnetic radiation."
+  },
+  {
+    "id": "weird_facts_0187",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which moon has a nitrogen-rich atmosphere and orbits its planet in the opposite direction to the planet's rotation?",
+    "answers": [
+      "Callisto",
+      "Europa",
+      "Ganymede",
+      "Triton"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Neptune's moon Triton follows a retrograde orbit, consistent with capture from a different region of the Solar System."
+  },
+  {
+    "id": "weird_facts_0188",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal product was used to make some early plastics for buttons and jewellery?",
+    "answers": [
+      "Eggshell",
+      "Wool",
+      "Honey",
+      "Milk"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Casein from milk can be processed into a hard plastic once used for buttons."
+  },
+  {
+    "id": "weird_facts_0189",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal's teeth are important traditional ceremonial valuables in Fiji?",
+    "answers": [
+      "Tiger",
+      "Crocodile",
+      "Horse",
+      "Sperm whale"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Polished sperm whale teeth, called tabua, are presented on important ceremonial occasions."
+  },
+  {
+    "id": "weird_facts_0190",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which traditional food ingredient is obtained from the dried bodies of female cochineal insects?",
+    "answers": [
+      "Annatto",
+      "Paprika",
+      "Turmeric",
+      "Carmine"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Carminic acid from cochineal insects is processed into red food and cosmetic colourings."
+  },
+  {
+    "id": "weird_facts_0191",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which edible substance is produced by a red alga and used as a culture medium in laboratories?",
+    "answers": [
+      "Gelatin",
+      "Agar",
+      "Pectin",
+      "Casein"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Agar forms gels at relatively low concentrations and is widely used in microbiology."
+  },
+  {
+    "id": "weird_facts_0192",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which food was used as a binder in a popular nineteenth-century photographic printing process?",
+    "answers": [
+      "Butter",
+      "Egg white",
+      "Rice",
+      "Sugar"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Albumen photographic prints used egg white to hold light-sensitive silver salts on paper."
+  },
+  {
+    "id": "weird_facts_0193",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which early photographic process produced images on silver-coated copper plates?",
+    "answers": [
+      "Woodcut",
+      "Photogravure",
+      "Cyanotype",
+      "Daguerreotype"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Daguerreotypes are direct positive images with a highly reflective metallic surface."
+  },
+  {
+    "id": "weird_facts_0194",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which mysterious ancient artefact contained a copper cylinder and an iron rod inside a clay vessel?",
+    "answers": [
+      "Baghdad Battery",
+      "Chinese seismometer",
+      "Greek clepsydra",
+      "Roman hypocaust"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The object called the Baghdad Battery has inspired electrical interpretations, but its original function is uncertain."
+  },
+  {
+    "id": "weird_facts_0195",
+    "category": "weird-facts",
+    "difficulty": "easy",
+    "question": "Which writing system used raised dots inspired in part by a military night-writing system?",
+    "answers": [
+      "Shorthand",
+      "Braille",
+      "Semaphore",
+      "Morse code"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Louis Braille adapted the idea of tactile dots into a compact six-dot reading and writing system."
+  },
+  {
+    "id": "weird_facts_0196",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which optical phenomenon produces bright spots beside the Sun when plate-shaped ice crystals refract light?",
+    "answers": [
+      "Sun dogs",
+      "Brocken spectres",
+      "Green flashes",
+      "Moonbows"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sun dogs commonly appear roughly 22 degrees to either side of the Sun."
+  },
+  {
+    "id": "weird_facts_0197",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which rare natural phenomenon creates a brief green colour near the upper edge of the Sun at sunrise or sunset?",
+    "answers": [
+      "Red sprite",
+      "Ball lightning",
+      "Green flash",
+      "Moon halo"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Atmospheric refraction and dispersion can briefly separate green light near the solar horizon."
+  },
+  {
+    "id": "weird_facts_0198",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal was observed guarding a clutch of eggs for more than four years in the deep sea?",
+    "answers": [
+      "Dolphin",
+      "Octopus",
+      "Sea turtle",
+      "Penguin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Researchers observed a deep-sea octopus brooding its eggs for 53 months."
+  },
+  {
+    "id": "weird_facts_0199",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which location is famous for natural nuclear fission reactors that operated roughly two billion years ago?",
+    "answers": [
+      "Lake Baikal, Russia",
+      "Yellowstone, USA",
+      "Oklo, Gabon",
+      "Mount Etna, Italy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Uranium deposits at Oklo once sustained natural fission reactions under suitable geological conditions."
+  },
+  {
+    "id": "weird_facts_0200",
+    "category": "weird-facts",
+    "difficulty": "hard",
+    "question": "Which animal was used in a real Norwegian experiment to transmit internet data in 2001?",
+    "answers": [
+      "Pigeon",
+      "Horse",
+      "Dog",
+      "Rabbit"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Bergen experiment implemented a humorous internet protocol using carrier pigeons."
+  }
+]

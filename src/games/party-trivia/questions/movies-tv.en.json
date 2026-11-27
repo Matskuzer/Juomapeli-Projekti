@@ -1,0 +1,5602 @@
+[
+  {
+    "id": "movies_0001",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the cowboy called in Toy Story?",
+    "answers": [
+      "Buzz",
+      "Andy",
+      "Rex",
+      "Woody"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tom Hanks voices Woody in the original English-language films."
+  },
+  {
+    "id": "movies_0002",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a young lion named Simba?",
+    "answers": [
+      "Madagascar",
+      "The Jungle Book",
+      "The Lion King",
+      "Ice Age"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Simba grows up in the African Pride Lands."
+  },
+  {
+    "id": "movies_0003",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays Jack in Titanic?",
+    "answers": [
+      "Matt Damon",
+      "Brad Pitt",
+      "Tom Cruise",
+      "Leonardo DiCaprio"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Kate Winslet plays Rose opposite him."
+  },
+  {
+    "id": "movies_0004",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which superhero is also known as Peter Parker?",
+    "answers": [
+      "Iron Man",
+      "Spider-Man",
+      "Batman",
+      "Superman"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Peter gains spider-like abilities after a bite."
+  },
+  {
+    "id": "movies_0005",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of Harry Potter's school?",
+    "answers": [
+      "Beauxbatons",
+      "Hogwarts",
+      "Durmstrang",
+      "Oxford"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Students at Hogwarts are sorted into four houses."
+  },
+  {
+    "id": "movies_0006",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a green ogre and a talking donkey?",
+    "answers": [
+      "Brave",
+      "Frozen",
+      "Tangled",
+      "Shrek"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The ogre lives in a swamp and values his privacy."
+  },
+  {
+    "id": "movies_0007",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV show features the coffee shop Central Perk?",
+    "answers": [
+      "Modern Family",
+      "How I Met Your Mother",
+      "The Office",
+      "Friends"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The six friends regularly meet on its orange sofa."
+  },
+  {
+    "id": "movies_0008",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In the Pirates of the Caribbean films, who plays Captain Jack Sparrow?",
+    "answers": [
+      "Orlando Bloom",
+      "Hugh Jackman",
+      "Colin Farrell",
+      "Johnny Depp"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jack captains the Black Pearl in the Pirates of the Caribbean series."
+  },
+  {
+    "id": "movies_0009",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a fish searching for his missing son?",
+    "answers": [
+      "Shark Tale",
+      "Finding Nemo",
+      "Finding Dory",
+      "Moana"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Nemo's father Marlin travels across the ocean with Dory."
+  },
+  {
+    "id": "movies_0010",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What kind of animal is Po in Kung Fu Panda?",
+    "answers": [
+      "Giant panda",
+      "Black bear",
+      "Tiger",
+      "Red panda"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Po works in a noodle shop before training in kung fu."
+  },
+  {
+    "id": "movies_0011",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In the Marvel films, which superhero uses a shield decorated with a star?",
+    "answers": [
+      "Thor",
+      "Captain America",
+      "Black Panther",
+      "Hawkeye"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "His shield is made from the fictional metal vibranium."
+  },
+  {
+    "id": "movies_0012",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which Disney film features sisters Elsa and Anna?",
+    "answers": [
+      "Tangled",
+      "Moana",
+      "Frozen",
+      "Brave"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Elsa has the power to create ice and snow."
+  },
+  {
+    "id": "movies_0013",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays the main character in Forrest Gump?",
+    "answers": [
+      "Robin Williams",
+      "Kevin Costner",
+      "John Travolta",
+      "Tom Hanks"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The film follows Forrest through major events in American history."
+  },
+  {
+    "id": "movies_0014",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows a chemistry teacher named Walter White?",
+    "answers": [
+      "The Wire",
+      "Breaking Bad",
+      "Better Call Saul",
+      "Narcos"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Walter teaches high school before entering the drug trade."
+  },
+  {
+    "id": "movies_0015",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What kind of creature is Dracula traditionally portrayed as?",
+    "answers": [
+      "Werewolf",
+      "Vampire",
+      "Ghost",
+      "Zombie"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The character comes from Bram Stoker's novel."
+  },
+  {
+    "id": "movies_0016",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a theme park full of cloned dinosaurs?",
+    "answers": [
+      "Godzilla",
+      "Jurassic Park",
+      "King Kong",
+      "Jumanji"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The park is built on a fictional island off Costa Rica."
+  },
+  {
+    "id": "movies_0017",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays the Terminator in the 1984 film The Terminator?",
+    "answers": [
+      "Bruce Willis",
+      "Arnold Schwarzenegger",
+      "Sylvester Stallone",
+      "Jean-Claude Van Damme"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The character is a machine sent back from the future."
+  },
+  {
+    "id": "movies_0018",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which character lives in a pineapple under the sea?",
+    "answers": [
+      "Mr. Krabs",
+      "Squidward Tentacles",
+      "Patrick Star",
+      "SpongeBob SquarePants"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "His underwater town is called Bikini Bottom."
+  },
+  {
+    "id": "movies_0019",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film series features the villain Darth Vader?",
+    "answers": [
+      "Alien",
+      "Star Wars",
+      "The Matrix",
+      "Star Trek"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Vader wears a distinctive black helmet and breathing apparatus."
+  },
+  {
+    "id": "movies_0020",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the fictional African nation in Black Panther?",
+    "answers": [
+      "Wakanda",
+      "Asgard",
+      "Genovia",
+      "Atlantis"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wakanda is a fictional African nation with advanced technology."
+  },
+  {
+    "id": "movies_0021",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a boy accidentally left behind at Christmas?",
+    "answers": [
+      "Elf",
+      "Home Alone",
+      "The Polar Express",
+      "The Santa Clause"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kevin must defend his home from two burglars."
+  },
+  {
+    "id": "movies_0022",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays the lead role in the Mission: Impossible film series?",
+    "answers": [
+      "Keanu Reeves",
+      "Tom Cruise",
+      "Matt Damon",
+      "Daniel Craig"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "His character is secret agent Ethan Hunt."
+  },
+  {
+    "id": "movies_0023",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film is set largely inside a girl's mind?",
+    "answers": [
+      "Up",
+      "Inside Out",
+      "Soul",
+      "Coco"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The emotions become characters who influence Riley's decisions."
+  },
+  {
+    "id": "movies_0024",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In the DC films, which superhero protects Gotham City?",
+    "answers": [
+      "Batman",
+      "Superman",
+      "Spider-Man",
+      "The Flash"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gotham is the home of Bruce Wayne and many of his enemies."
+  },
+  {
+    "id": "movies_0025",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the snowman in Frozen?",
+    "answers": [
+      "Olaf",
+      "Sven",
+      "Hans",
+      "Kristoff"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Olaf dreams of experiencing summer despite being made of snow."
+  },
+  {
+    "id": "movies_0026",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which Pixar film follows a small waste-compacting robot on an abandoned Earth?",
+    "answers": [
+      "Big Hero 6",
+      "WALL-E",
+      "Robots",
+      "The Iron Giant"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "WALL-E discovers a living plant, which becomes crucial to humanity’s possible return to Earth."
+  },
+  {
+    "id": "movies_0027",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which 1976 boxing film won the Academy Award for Best Picture?",
+    "answers": [
+      "Raging Bull",
+      "The Champ",
+      "Rocky",
+      "Million Dollar Baby"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sylvester Stallone wrote and starred in the film, which also won Oscars for directing and editing."
+  },
+  {
+    "id": "movies_0028",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the father in The Simpsons?",
+    "answers": [
+      "Herb",
+      "Homer",
+      "Ned",
+      "Bart"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Homer works at the Springfield nuclear power plant."
+  },
+  {
+    "id": "movies_0029",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays the title role in Mr. Bean?",
+    "answers": [
+      "Ricky Gervais",
+      "John Cleese",
+      "Steve Coogan",
+      "Rowan Atkinson"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The character relies heavily on physical comedy rather than dialogue."
+  },
+  {
+    "id": "movies_0030",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a magical nanny with an umbrella?",
+    "answers": [
+      "Nanny McPhee",
+      "Matilda",
+      "Enchanted",
+      "Mary Poppins"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Mary arrives to care for the Banks children in London."
+  },
+  {
+    "id": "movies_0031",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a young girl named Dorothy in a magical land?",
+    "answers": [
+      "Peter Pan",
+      "Labyrinth",
+      "The Wizard of Oz",
+      "Alice in Wonderland"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dorothy follows a yellow brick road with three companions."
+  },
+  {
+    "id": "movies_0032",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor played the Joker in The Dark Knight?",
+    "answers": [
+      "Heath Ledger",
+      "Jared Leto",
+      "Jack Nicholson",
+      "Joaquin Phoenix"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ledger's performance earned a posthumous Academy Award."
+  },
+  {
+    "id": "movies_0033",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "On which continent are King’s Landing and Winterfell located in Game of Thrones?",
+    "answers": [
+      "Essos",
+      "Westeros",
+      "Sothoryos",
+      "Ulthos"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Westeros contains the Seven Kingdoms and the Wall, while Essos lies across the Narrow Sea."
+  },
+  {
+    "id": "movies_0034",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What job does Remy dream of doing in Ratatouille?",
+    "answers": [
+      "Chef",
+      "Food critic",
+      "Baker",
+      "Waiter"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Remy has an exceptional sense of smell and taste."
+  },
+  {
+    "id": "movies_0035",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a young girl who uses telekinesis to stand up to a cruel headmistress?",
+    "answers": [
+      "The Parent Trap",
+      "Annie",
+      "Matilda",
+      "The Princess Diaries"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The story is based on a novel by Roald Dahl."
+  },
+  {
+    "id": "movies_0036",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays Neo in The Matrix?",
+    "answers": [
+      "Laurence Fishburne",
+      "Will Smith",
+      "Keanu Reeves",
+      "Christian Bale"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Neo discovers that his perceived world is a simulation."
+  },
+  {
+    "id": "movies_0037",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a giant ape brought to New York?",
+    "answers": [
+      "King Kong",
+      "Planet of the Apes",
+      "Rampage",
+      "Godzilla"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The original 1933 film ends at the Empire State Building."
+  },
+  {
+    "id": "movies_0038",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV series is set in the fictional town of Hawkins, Indiana?",
+    "answers": [
+      "Riverdale",
+      "The Vampire Diaries",
+      "Wednesday",
+      "Stranger Things"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hawkins is linked to another realm through the Upside Down."
+  },
+  {
+    "id": "movies_0039",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a young Viking who befriends a dragon?",
+    "answers": [
+      "Brave",
+      "Dragonheart",
+      "The Croods",
+      "How to Train Your Dragon"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hiccup calls his dragon Toothless."
+  },
+  {
+    "id": "movies_0040",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which model of car becomes a time machine in Back to the Future?",
+    "answers": [
+      "Ford Mustang",
+      "DeLorean DMC-12",
+      "Chevrolet Corvette",
+      "Pontiac Firebird"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The time machine’s distinctive gull-wing doors were a feature of the real DeLorean sports car."
+  },
+  {
+    "id": "movies_0041",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In the Superman films, what is Superman's everyday identity?",
+    "answers": [
+      "Barry Allen",
+      "Bruce Wayne",
+      "Tony Stark",
+      "Clark Kent"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Clark works as a journalist at the Daily Planet."
+  },
+  {
+    "id": "movies_0042",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a young woman who loses a glass slipper?",
+    "answers": [
+      "Cinderella",
+      "Beauty and the Beast",
+      "Snow White",
+      "Sleeping Beauty"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "A fairy godmother helps her attend a royal ball."
+  },
+  {
+    "id": "movies_0043",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays Iron Man in the Marvel films?",
+    "answers": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Mark Ruffalo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tony Stark creates powered armour using his engineering skills."
+  },
+  {
+    "id": "movies_0044",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the family dog in Family Guy?",
+    "answers": [
+      "Stewie",
+      "Peter",
+      "Chris",
+      "Brian"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Brian speaks and behaves like a human in the animated comedy."
+  },
+  {
+    "id": "movies_0045",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a family of superheroes in matching red costumes?",
+    "answers": [
+      "Big Hero 6",
+      "Megamind",
+      "The Incredibles",
+      "The Avengers"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Parr family tries to balance family life and superhero work."
+  },
+  {
+    "id": "movies_0046",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a teenage boy who can transform into an adult superhero by saying a magic word?",
+    "answers": [
+      "Shazam!",
+      "Black Adam",
+      "Doctor Strange",
+      "The Flash"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Billy Batson gains magical abilities from an ancient wizard."
+  },
+  {
+    "id": "movies_0047",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which character has a wooden nose that grows when he lies?",
+    "answers": [
+      "Pinocchio",
+      "Peter Pan",
+      "Aladdin",
+      "Geppetto"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The wooden puppet dreams of becoming a real boy."
+  },
+  {
+    "id": "movies_0048",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series features a paper company named Dunder Mifflin?",
+    "answers": [
+      "Community",
+      "The Office",
+      "Brooklyn Nine-Nine",
+      "Parks and Recreation"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The US version is mainly set in Scranton, Pennsylvania."
+  },
+  {
+    "id": "movies_0049",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features an elderly man flying his house with balloons?",
+    "answers": [
+      "Up",
+      "Soul",
+      "Luca",
+      "Onward"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Carl sets out to fulfil a long-held dream of adventure."
+  },
+  {
+    "id": "movies_0050",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which fairy tale character has extremely long magical hair in Tangled?",
+    "answers": [
+      "Ariel",
+      "Belle",
+      "Aurora",
+      "Rapunzel"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Her hair has healing powers linked to a magical flower."
+  },
+  {
+    "id": "movies_0051",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays Maximus in the 2000 film Gladiator?",
+    "answers": [
+      "Russell Crowe",
+      "Brad Pitt",
+      "Mel Gibson",
+      "Gerard Butler"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "His character is a Roman general forced into the arena."
+  },
+  {
+    "id": "movies_0052",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV show features a group of survivors fighting zombies?",
+    "answers": [
+      "Lost",
+      "The Walking Dead",
+      "Westworld",
+      "Prison Break"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The survivors also face dangerous conflicts with other groups."
+  },
+  {
+    "id": "movies_0053",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What kind of animal is the main character in the film Babe?",
+    "answers": [
+      "Dog",
+      "Cow",
+      "Sheep",
+      "Pig"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Babe learns how to herd sheep despite not being a sheepdog."
+  },
+  {
+    "id": "movies_0054",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which 1982 film follows a boy named Elliott who befriends an alien stranded on Earth?",
+    "answers": [
+      "Super 8",
+      "Close Encounters of the Third Kind",
+      "E.T. the Extra-Terrestrial",
+      "Men in Black"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Elliott helps the visitor try to return home."
+  },
+  {
+    "id": "movies_0055",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays Wolverine in the X-Men films?",
+    "answers": [
+      "Ryan Reynolds",
+      "James McAvoy",
+      "Hugh Jackman",
+      "Patrick Stewart"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wolverine has retractable claws and rapid healing abilities."
+  },
+  {
+    "id": "movies_0056",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which character is the main villain in the original 1994 Lion King?",
+    "answers": [
+      "Zazu",
+      "Mufasa",
+      "Shenzi",
+      "Scar"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Scar is Simba's uncle and wants the throne."
+  },
+  {
+    "id": "movies_0057",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film series features a character named Katniss Everdeen?",
+    "answers": [
+      "The Maze Runner",
+      "Twilight",
+      "The Hunger Games",
+      "Divergent"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Katniss represents District 12 in a televised contest."
+  },
+  {
+    "id": "movies_0058",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays John Watson in the BBC series Sherlock?",
+    "answers": [
+      "David Tennant",
+      "Andrew Scott",
+      "Benedict Cumberbatch",
+      "Martin Freeman"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Freeman also played Bilbo Baggins in Peter Jackson’s Hobbit trilogy."
+  },
+  {
+    "id": "movies_0059",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film follows a girl who sails across the ocean with Maui?",
+    "answers": [
+      "Frozen",
+      "Moana",
+      "Lilo & Stitch",
+      "Encanto"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The story draws inspiration from Polynesian seafaring traditions."
+  },
+  {
+    "id": "movies_0060",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which James Bond film introduced Daniel Craig as 007?",
+    "answers": [
+      "Die Another Day",
+      "GoldenEye",
+      "Casino Royale",
+      "Skyfall"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The 2006 film shows Bond early in his career as a double-O agent."
+  },
+  {
+    "id": "movies_0061",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays the title character in the film Elf?",
+    "answers": [
+      "Ben Stiller",
+      "Jim Carrey",
+      "Adam Sandler",
+      "Will Ferrell"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Buddy was raised by elves at the North Pole."
+  },
+  {
+    "id": "movies_0062",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What does the main character collect in the film The Little Mermaid?",
+    "answers": [
+      "Precious stones",
+      "Sea shells",
+      "Human objects",
+      "Magic spells"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ariel keeps objects from shipwrecks in a secret grotto."
+  },
+  {
+    "id": "movies_0063",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays the lead role in John Wick?",
+    "answers": [
+      "Jason Statham",
+      "Liam Neeson",
+      "Tom Hardy",
+      "Keanu Reeves"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "John is a retired assassin drawn back into his former world."
+  },
+  {
+    "id": "movies_0064",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays Walter White in Breaking Bad?",
+    "answers": [
+      "Aaron Paul",
+      "Bob Odenkirk",
+      "Dean Norris",
+      "Bryan Cranston"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cranston previously played Hal, the father in the sitcom Malcolm in the Middle."
+  },
+  {
+    "id": "movies_0065",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows a teenage member of the Addams family at Nevermore Academy?",
+    "answers": [
+      "Wednesday",
+      "Euphoria",
+      "Riverdale",
+      "The Umbrella Academy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Wednesday Addams investigates strange events at the school."
+  },
+  {
+    "id": "movies_0066",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the princess in The Little Mermaid?",
+    "answers": [
+      "Ariel",
+      "Aurora",
+      "Jasmine",
+      "Belle"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ariel collects human objects and dreams of life on land."
+  },
+  {
+    "id": "movies_0067",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a man stranded on an island with a volleyball?",
+    "answers": [
+      "The Beach",
+      "Cast Away",
+      "Life of Pi",
+      "The Martian"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The volleyball becomes his companion and is named Wilson."
+  },
+  {
+    "id": "movies_0068",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film series follows a group trying to destroy a powerful ring?",
+    "answers": [
+      "The Chronicles of Narnia",
+      "The Lord of the Rings",
+      "The Hobbit",
+      "Harry Potter"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The ring is central to Sauron's power."
+  },
+  {
+    "id": "movies_0069",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What alias does Walter White use in Breaking Bad?",
+    "answers": [
+      "Heisenberg",
+      "Saul Goodman",
+      "Gus Fring",
+      "Tuco Salamanca"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The alias refers to Werner Heisenberg, a physicist associated with quantum mechanics."
+  },
+  {
+    "id": "movies_0070",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays Jesse Pinkman in Breaking Bad?",
+    "answers": [
+      "Rami Malek",
+      "Bob Odenkirk",
+      "Pedro Pascal",
+      "Aaron Paul"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Paul won three Primetime Emmy Awards for his performance as Jesse Pinkman."
+  },
+  {
+    "id": "movies_0071",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film features a family with magical gifts living in Colombia?",
+    "answers": [
+      "Moana",
+      "Encanto",
+      "Coco",
+      "Rio"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The Madrigals live in a magical house called Casita."
+  },
+  {
+    "id": "movies_0072",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays the title role in the 2019 film Joker?",
+    "answers": [
+      "Heath Ledger",
+      "Robert Pattinson",
+      "Jared Leto",
+      "Joaquin Phoenix"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "His version of the character is named Arthur Fleck."
+  },
+  {
+    "id": "movies_0073",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the eerie, Hawkins-like realm in Stranger Things?",
+    "answers": [
+      "The Shadow Realm",
+      "The Other Side",
+      "The Dark Zone",
+      "The Upside Down"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Eleven gives this mysterious place its name in the first season."
+  },
+  {
+    "id": "movies_0074",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In Disney's 1991 film Beauty and the Beast, which young woman offers to take her father's place as the Beast's prisoner?",
+    "answers": [
+      "Ariel",
+      "Aurora",
+      "Belle",
+      "Jasmine"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Paige O’Hara provides both Belle’s speaking and singing voice in the original English version."
+  },
+  {
+    "id": "movies_0075",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays Thor in the Marvel films?",
+    "answers": [
+      "Chris Pratt",
+      "Chris Evans",
+      "Chris Pine",
+      "Chris Hemsworth"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Thor is inspired by the Norse god of thunder."
+  },
+  {
+    "id": "movies_0076",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a musician named Miguel in the Land of the Dead?",
+    "answers": [
+      "The Book of Life",
+      "Soul",
+      "Coco",
+      "Encanto"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The film draws on Mexico's Day of the Dead traditions."
+  },
+  {
+    "id": "movies_0077",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows an astronaut stranded on Mars?",
+    "answers": [
+      "Interstellar",
+      "Gravity",
+      "The Martian",
+      "Ad Astra"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mark Watney uses science to survive until rescue is possible."
+  },
+  {
+    "id": "movies_0078",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series features a group of scientists and their friend Penny?",
+    "answers": [
+      "Community",
+      "Friends",
+      "The Big Bang Theory",
+      "New Girl"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Penny lives across the hall from Leonard and Sheldon."
+  },
+  {
+    "id": "movies_0079",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In which country did Paddington Bear live before moving to London?",
+    "answers": [
+      "Brazil",
+      "Colombia",
+      "Ecuador",
+      "Peru"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Brown family meets Paddington at a London railway station, which gives him his name."
+  },
+  {
+    "id": "movies_0080",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In the Marvel films, which superhero is able to shrink to the size of an insect?",
+    "answers": [
+      "Iron Man",
+      "The Flash",
+      "Ant-Man",
+      "Green Lantern"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "His suit uses fictional Pym particles to change his size."
+  },
+  {
+    "id": "movies_0081",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the main setting of the movie The Breakfast Club?",
+    "answers": [
+      "A high school",
+      "A university dorm",
+      "A hotel",
+      "A shopping centre"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Five students spend a Saturday together in detention."
+  },
+  {
+    "id": "movies_0082",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays the main character in the film Mrs. Doubtfire?",
+    "answers": [
+      "Jim Carrey",
+      "Robin Williams",
+      "Eddie Murphy",
+      "Steve Martin"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "His character disguises himself as a nanny to spend time with his children."
+  },
+  {
+    "id": "movies_0083",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which sitcom features a character named Uncle Phil?",
+    "answers": [
+      "Family Matters",
+      "Full House",
+      "The Fresh Prince of Bel-Air",
+      "The Cosby Show"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Will moves from Philadelphia to live with his wealthy relatives."
+  },
+  {
+    "id": "movies_0084",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which hobbit carries the One Ring on the journey to Mordor in The Lord of the Rings trilogy?",
+    "answers": [
+      "Frodo Baggins",
+      "Bilbo Baggins",
+      "Merry Brandybuck",
+      "Pippin Took"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Frodo inherits the Ring from Bilbo at the beginning of The Fellowship of the Ring."
+  },
+  {
+    "id": "movies_0085",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film features Alex, a lion from New York’s Central Park Zoo?",
+    "answers": [
+      "Madagascar",
+      "The Lion King",
+      "Ice Age",
+      "The Wild"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Alex and his zoo friends are transported away from New York."
+  },
+  {
+    "id": "movies_0086",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays the title character in Deadpool?",
+    "answers": [
+      "Ryan Gosling",
+      "Chris Pratt",
+      "Ryan Reynolds",
+      "Mark Wahlberg"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Deadpool frequently speaks directly to the audience."
+  },
+  {
+    "id": "movies_0087",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a magic lamp and a genie?",
+    "answers": [
+      "Tangled",
+      "Sinbad",
+      "The Little Mermaid",
+      "Aladdin"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Aladdin discovers the lamp inside the Cave of Wonders."
+  },
+  {
+    "id": "movies_0088",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV series is about a wealthy family that loses its money and moves to a small town?",
+    "answers": [
+      "Modern Family",
+      "Arrested Development",
+      "The Good Place",
+      "Schitt's Creek"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Rose family lives in a motel while rebuilding their lives."
+  },
+  {
+    "id": "movies_0089",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the acorn-obsessed character in the Ice Age films?",
+    "answers": [
+      "Sid",
+      "Manny",
+      "Diego",
+      "Scrat"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Scrat is a fictional saber-toothed squirrel whose adventures often run separately from the main story."
+  },
+  {
+    "id": "movies_0090",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays Indiana Jones in the classic Indiana Jones films?",
+    "answers": [
+      "Harrison Ford",
+      "Sean Connery",
+      "Kevin Costner",
+      "Michael Douglas"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Indiana Jones is an archaeology professor who goes on dangerous expeditions."
+  },
+  {
+    "id": "movies_0091",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a giant shark terrorising a seaside town?",
+    "answers": [
+      "Jaws",
+      "Open Water",
+      "Deep Blue Sea",
+      "The Meg"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The fictional town of Amity depends on summer tourism."
+  },
+  {
+    "id": "movies_0092",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which science-fiction series follows a time traveller known as the Doctor?",
+    "answers": [
+      "Quantum Leap",
+      "The X-Files",
+      "Doctor Who",
+      "Star Trek"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The police box is a time machine called the TARDIS."
+  },
+  {
+    "id": "movies_0093",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a young elephant who can fly?",
+    "answers": [
+      "Bambi",
+      "Fantasia",
+      "Dumbo",
+      "The Jungle Book"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "His oversized ears become an unexpected advantage."
+  },
+  {
+    "id": "movies_0094",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays the lead role in the 1990 film Pretty Woman?",
+    "answers": [
+      "Michelle Pfeiffer",
+      "Sandra Bullock",
+      "Meg Ryan",
+      "Julia Roberts"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Richard Gere plays the wealthy businessman she meets."
+  },
+  {
+    "id": "movies_0095",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film follows a penguin named Mumble who loves to tap-dance?",
+    "answers": [
+      "Happy Feet",
+      "Madagascar",
+      "March of the Penguins",
+      "Surf’s Up"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Mumble expresses himself through dancing rather than singing."
+  },
+  {
+    "id": "movies_0096",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a character named Cruella de Vil?",
+    "answers": [
+      "101 Dalmatians",
+      "The Aristocats",
+      "Oliver & Company",
+      "Lady and the Tramp"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cruella is obsessed with fur and targets the Dalmatian puppies."
+  },
+  {
+    "id": "movies_0097",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which 1971 film stars Gene Wilder as a mysterious chocolate maker?",
+    "answers": [
+      "Chitty Chitty Bang Bang",
+      "Willy Wonka & the Chocolate Factory",
+      "Mary Poppins",
+      "Matilda"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The film adapts Roald Dahl’s novel Charlie and the Chocolate Factory."
+  },
+  {
+    "id": "movies_0098",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV show features a group of friends living in New York and a character called Ted Mosby?",
+    "answers": [
+      "How I Met Your Mother",
+      "Seinfeld",
+      "Friends",
+      "New Girl"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ted tells his children the story of how he met their mother."
+  },
+  {
+    "id": "movies_0099",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a young deer growing up in a forest?",
+    "answers": [
+      "The Fox and the Hound",
+      "The Lion King",
+      "Dumbo",
+      "Bambi"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bambi befriends a rabbit named Thumper."
+  },
+  {
+    "id": "movies_0100",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays the main character in the film The Mask?",
+    "answers": [
+      "Ben Stiller",
+      "Mike Myers",
+      "Adam Sandler",
+      "Jim Carrey"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A magical mask transforms Stanley Ipkiss into a chaotic alter ego."
+  },
+  {
+    "id": "movies_0101",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a lawyer who cannot lie for a day?",
+    "answers": [
+      "Yes Man",
+      "Liar Liar",
+      "The Truman Show",
+      "Bruce Almighty"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jim Carrey's character is affected by his son's birthday wish."
+  },
+  {
+    "id": "movies_0102",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a man whose entire life is secretly a TV show?",
+    "answers": [
+      "Edtv",
+      "The Truman Show",
+      "The Cable Guy",
+      "Pleasantville"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The town of Seahaven is actually a huge television set."
+  },
+  {
+    "id": "movies_0103",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a woman who attends Harvard Law School to prove herself?",
+    "answers": [
+      "Miss Congeniality",
+      "Clueless",
+      "Mean Girls",
+      "Legally Blonde"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Elle Woods challenges the assumptions people make about her."
+  },
+  {
+    "id": "movies_0104",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which comedy follows a bachelor party in Las Vegas that goes badly wrong?",
+    "answers": [
+      "Wedding Crashers",
+      "The Hangover",
+      "Old School",
+      "Superbad"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The group must find their missing friend before his wedding."
+  },
+  {
+    "id": "movies_0105",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film stars Sandra Bullock as an astronaut stranded in space?",
+    "answers": [
+      "The Martian",
+      "Gravity",
+      "Interstellar",
+      "Contact"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Much of the action takes place in orbit around Earth."
+  },
+  {
+    "id": "movies_0106",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a man who relives the same day again and again?",
+    "answers": [
+      "Groundhog Day",
+      "Click",
+      "50 First Dates",
+      "About Time"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bill Murray plays a weather reporter trapped in a time loop."
+  },
+  {
+    "id": "movies_0107",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays the father in Taken?",
+    "answers": [
+      "Jason Statham",
+      "Liam Neeson",
+      "Bruce Willis",
+      "Mel Gibson"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "His character is a former intelligence officer searching for his daughter."
+  },
+  {
+    "id": "movies_0108",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie is about a fashion magazine editor and her new assistant?",
+    "answers": [
+      "Working Girl",
+      "The Devil Wears Prada",
+      "Confessions of a Shopaholic",
+      "The Intern"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Meryl Streep plays the demanding editor Miranda Priestly."
+  },
+  {
+    "id": "movies_0109",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which family is associated with Winterfell in Game of Thrones?",
+    "answers": [
+      "House Lannister",
+      "House Tyrell",
+      "House Stark",
+      "House Greyjoy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Winterfell is the ancestral home of House Stark in the North of Westeros."
+  },
+  {
+    "id": "movies_0110",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a masked killer and a phone call in its opening scene?",
+    "answers": [
+      "Child's Play",
+      "Friday the 13th",
+      "Halloween",
+      "Scream"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The killer wears a white mask known as Ghostface."
+  },
+  {
+    "id": "movies_0111",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which horror film features a doll called Chucky?",
+    "answers": [
+      "The Conjuring",
+      "Insidious",
+      "Child's Play",
+      "Annabelle"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Chucky is a doll possessed by a criminal's spirit."
+  },
+  {
+    "id": "movies_0112",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which 2011 comedy follows Annie as she prepares for her best friend Lillian’s wedding?",
+    "answers": [
+      "Bridesmaids",
+      "27 Dresses",
+      "The Wedding Planner",
+      "The Proposal"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Kristen Wiig plays a maid of honour struggling with her own life."
+  },
+  {
+    "id": "movies_0113",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a group of dancers at a summer resort?",
+    "answers": [
+      "Dirty Dancing",
+      "Footloose",
+      "Grease",
+      "Flashdance"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Jennifer Grey plays a young woman known as Baby."
+  },
+  {
+    "id": "movies_0114",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film is set at a high school with a group called the Plastics?",
+    "answers": [
+      "Clueless",
+      "Easy A",
+      "Mean Girls",
+      "Heathers"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Plastics dominate the school's social hierarchy."
+  },
+  {
+    "id": "movies_0115",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which musical features the characters Danny and Sandy?",
+    "answers": [
+      "West Side Story",
+      "Grease",
+      "Dirty Dancing",
+      "Hairspray"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "John Travolta and Olivia Newton-John play the leads."
+  },
+  {
+    "id": "movies_0116",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor stars as a hitman in the film Pulp Fiction alongside John Travolta?",
+    "answers": [
+      "Morgan Freeman",
+      "Jamie Foxx",
+      "Denzel Washington",
+      "Samuel L. Jackson"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jackson plays Jules Winnfield."
+  },
+  {
+    "id": "movies_0117",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film is about a hotel caretaker who becomes increasingly unstable?",
+    "answers": [
+      "The Shining",
+      "The Others",
+      "Psycho",
+      "The Sixth Sense"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The isolated Overlook Hotel is central to the story."
+  },
+  {
+    "id": "movies_0118",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a boy who can see dead people?",
+    "answers": [
+      "Unbreakable",
+      "The Village",
+      "The Sixth Sense",
+      "Signs"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bruce Willis plays a child psychologist."
+  },
+  {
+    "id": "movies_0119",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a family trying to stay silent because monsters hunt by sound?",
+    "answers": [
+      "Bird Box",
+      "The Mist",
+      "Signs",
+      "A Quiet Place"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The family communicates largely through sign language."
+  },
+  {
+    "id": "movies_0120",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a woman trying to survive while wearing a blindfold outdoors?",
+    "answers": [
+      "The Road",
+      "Bird Box",
+      "The Happening",
+      "A Quiet Place"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sandra Bullock plays a mother protecting two children."
+  },
+  {
+    "id": "movies_0121",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV comedy is set in a police precinct in New York?",
+    "answers": [
+      "The Office",
+      "Parks and Recreation",
+      "Scrubs",
+      "Brooklyn Nine-Nine"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The precinct's captain is Raymond Holt."
+  },
+  {
+    "id": "movies_0122",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which medical comedy features a doctor named J.D.?",
+    "answers": [
+      "Scrubs",
+      "Grey's Anatomy",
+      "House",
+      "ER"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "J.D.'s daydreams often interrupt the hospital action."
+  },
+  {
+    "id": "movies_0123",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series features a doctor named Gregory House?",
+    "answers": [
+      "The Good Doctor",
+      "House",
+      "ER",
+      "New Amsterdam"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "House specialises in solving unusual medical cases."
+  },
+  {
+    "id": "movies_0124",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which drama follows the doctors at a Seattle hospital and features Meredith Grey?",
+    "answers": [
+      "The Resident",
+      "Grey's Anatomy",
+      "Chicago Med",
+      "ER"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Meredith is the central character when the series begins."
+  },
+  {
+    "id": "movies_0125",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV series follows survivors of a plane crash on a mysterious island?",
+    "answers": [
+      "Survivor",
+      "The 100",
+      "Manifest",
+      "Lost"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The flight is Oceanic 815."
+  },
+  {
+    "id": "movies_0126",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows brothers Michael Scofield and Lincoln Burrows?",
+    "answers": [
+      "Prison Break",
+      "The Blacklist",
+      "24",
+      "Breaking Bad"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Michael deliberately enters prison to help his brother escape."
+  },
+  {
+    "id": "movies_0127",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film features a girl entering a spirit world and working at a bathhouse?",
+    "answers": [
+      "Princess Mononoke",
+      "Howl's Moving Castle",
+      "Spirited Away",
+      "My Neighbor Totoro"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Chihiro must find a way to rescue her parents."
+  },
+  {
+    "id": "movies_0128",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which drama centres on a New Jersey mob boss and his family?",
+    "answers": [
+      "The Wire",
+      "Boardwalk Empire",
+      "Peaky Blinders",
+      "The Sopranos"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tony Soprano regularly visits a therapist."
+  },
+  {
+    "id": "movies_0129",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series features a Birmingham gang led by Tommy Shelby?",
+    "answers": [
+      "Vikings",
+      "Taboo",
+      "The Sopranos",
+      "Peaky Blinders"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The story begins in the aftermath of the First World War."
+  },
+  {
+    "id": "movies_0130",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor plays Hannibal Lecter in The Silence of the Lambs?",
+    "answers": [
+      "Jeremy Irons",
+      "Gary Oldman",
+      "Anthony Hopkins",
+      "Jack Nicholson"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Hopkins won an Oscar for his relatively brief appearance in the film."
+  },
+  {
+    "id": "movies_0131",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a security guard whose museum exhibits come to life at night?",
+    "answers": [
+      "The Mummy",
+      "Jumanji",
+      "National Treasure",
+      "Night at the Museum"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The first film takes place at a natural history museum in New York."
+  },
+  {
+    "id": "movies_0132",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series features lawyers Harvey Specter and Mike Ross?",
+    "answers": [
+      "The Good Wife",
+      "Better Call Saul",
+      "Suits",
+      "Boston Legal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mike joins a law firm despite lacking a law degree."
+  },
+  {
+    "id": "movies_0133",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows the life and reign of Queen Elizabeth II?",
+    "answers": [
+      "Bridgerton",
+      "Downton Abbey",
+      "Victoria",
+      "The Crown"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Different actors portray Elizabeth at different stages of her life."
+  },
+  {
+    "id": "movies_0134",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows the aristocratic Crawley family and its servants in early twentieth-century Britain?",
+    "answers": [
+      "Downton Abbey",
+      "The Crown",
+      "Upstairs Downstairs",
+      "Bridgerton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Crawley family lives on a large country estate."
+  },
+  {
+    "id": "movies_0135",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which South Korean series follows contestants competing in deadly versions of children’s games?",
+    "answers": [
+      "Black Mirror",
+      "Squid Game",
+      "Money Heist",
+      "Alice in Borderland"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The contestants wear numbered green tracksuits."
+  },
+  {
+    "id": "movies_0136",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series is about a gang robbing the Royal Mint of Spain?",
+    "answers": [
+      "Narcos",
+      "Lupin",
+      "Prison Break",
+      "Money Heist"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Professor plans the operation from outside the building."
+  },
+  {
+    "id": "movies_0137",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a giant worm-like creature on the desert planet Arrakis?",
+    "answers": [
+      "Dune",
+      "John Carter",
+      "Star Wars",
+      "The Fifth Element"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Arrakis is the source of a valuable substance called spice."
+  },
+  {
+    "id": "movies_0138",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series explores disturbing possibilities of technology in separate stories?",
+    "answers": [
+      "Westworld",
+      "Dark",
+      "Black Mirror",
+      "The Twilight Zone"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Most episodes have different characters and settings."
+  },
+  {
+    "id": "movies_0139",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows a young chess player named Beth Harmon?",
+    "answers": [
+      "Unorthodox",
+      "Inventing Anna",
+      "The Queen's Gambit",
+      "The Crown"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Anya Taylor-Joy plays the chess prodigy."
+  },
+  {
+    "id": "movies_0140",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows a football coach from America hired to manage an English club?",
+    "answers": [
+      "Welcome to Wrexham",
+      "Ted Lasso",
+      "Ballers",
+      "Friday Night Lights"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ted's fictional team is AFC Richmond."
+  },
+  {
+    "id": "movies_0141",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series follows a family that includes Jay, Gloria and Phil Dunphy?",
+    "answers": [
+      "Full House",
+      "Modern Family",
+      "Parenthood",
+      "The Middle"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The show uses interviews with its characters as part of its comedy."
+  },
+  {
+    "id": "movies_0142",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV comedy is set in a parks department in Pawnee?",
+    "answers": [
+      "Community",
+      "30 Rock",
+      "Parks and Recreation",
+      "The Office"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Leslie Knope is passionate about local government."
+  },
+  {
+    "id": "movies_0143",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which comedy features a study group at Greendale Community College?",
+    "answers": [
+      "Community",
+      "The Big Bang Theory",
+      "The Office",
+      "New Girl"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The group begins as a Spanish study group."
+  },
+  {
+    "id": "movies_0144",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which sitcom features a character named Jess who moves in with three men?",
+    "answers": [
+      "Happy Endings",
+      "Friends",
+      "New Girl",
+      "How I Met Your Mother"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Zooey Deschanel plays the enthusiastic teacher Jess Day."
+  },
+  {
+    "id": "movies_0145",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of Han Solo's spaceship?",
+    "answers": [
+      "Star Destroyer",
+      "Slave I",
+      "Millennium Falcon",
+      "Enterprise"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The ship is a modified freighter with a famously distinctive shape."
+  },
+  {
+    "id": "movies_0146",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In the James Bond film series, which actor played 007 immediately before Daniel Craig?",
+    "answers": [
+      "Sean Connery",
+      "Timothy Dalton",
+      "Pierce Brosnan",
+      "Roger Moore"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Brosnan's final Bond film was Die Another Day."
+  },
+  {
+    "id": "movies_0147",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which comedian plays a fictional version of himself in the sitcom Seinfeld?",
+    "answers": [
+      "Larry David",
+      "Ray Romano",
+      "Jerry Seinfeld",
+      "Kelsey Grammer"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Seinfeld was co-created by Jerry Seinfeld and Larry David."
+  },
+  {
+    "id": "movies_0148",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a man who becomes the father figure to three orphaned girls and has an army of Minions?",
+    "answers": [
+      "Hotel Transylvania",
+      "The Incredibles",
+      "Megamind",
+      "Despicable Me"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Gru originally plans to steal the Moon."
+  },
+  {
+    "id": "movies_0149",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a group of monsters who scare children to generate energy?",
+    "answers": [
+      "Inside Out",
+      "Monsters vs. Aliens",
+      "Monsters, Inc.",
+      "Hotel Transylvania"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sulley and Mike work at a company in Monstropolis."
+  },
+  {
+    "id": "movies_0150",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film features a city inhabited by animals and a rabbit police officer?",
+    "answers": [
+      "The Bad Guys",
+      "Zootopia",
+      "Sing",
+      "Madagascar"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Judy Hopps teams up with a fox named Nick Wilde."
+  },
+  {
+    "id": "movies_0151",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film follows a koala named Buster Moon trying to save his theatre with a music competition?",
+    "answers": [
+      "Rio",
+      "Happy Feet",
+      "Zootopia",
+      "Sing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "A koala named Buster Moon runs the theatre."
+  },
+  {
+    "id": "movies_0152",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a young blue macaw travelling to Brazil?",
+    "answers": [
+      "Rio",
+      "Madagascar",
+      "Happy Feet",
+      "The Wild"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Blu travels from Minnesota to Rio de Janeiro."
+  },
+  {
+    "id": "movies_0153",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film features a hotel run by Dracula?",
+    "answers": [
+      "The Addams Family",
+      "Hotel Transylvania",
+      "ParaNorman",
+      "Monster House"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Dracula builds the hotel as a refuge for monsters."
+  },
+  {
+    "id": "movies_0154",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of Frodo’s loyal travelling companion in The Lord of the Rings?",
+    "answers": [
+      "Meriadoc Brandybuck",
+      "Peregrin Took",
+      "Samwise Gamgee",
+      "Bilbo Baggins"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sam begins the story as Frodo’s gardener and accompanies him on his journey to Mordor."
+  },
+  {
+    "id": "movies_0155",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which girl escapes from Hawkins National Laboratory in the first episode of Stranger Things?",
+    "answers": [
+      "Eleven",
+      "Max",
+      "Nancy",
+      "Robin"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Millie Bobby Brown plays Eleven, who escapes from a secret laboratory in Hawkins."
+  },
+  {
+    "id": "movies_0156",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a video game villain who wants to become a hero?",
+    "answers": [
+      "Wreck-It Ralph",
+      "Ready Player One",
+      "Free Guy",
+      "Pixels"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ralph leaves his own arcade game to prove himself."
+  },
+  {
+    "id": "movies_0157",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a white inflatable robot named Baymax?",
+    "answers": [
+      "The Iron Giant",
+      "Big Hero 6",
+      "Robots",
+      "WALL-E"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Baymax was designed to provide medical care."
+  },
+  {
+    "id": "movies_0158",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film features two brothers on a magical quest to meet their father?",
+    "answers": [
+      "Soul",
+      "Coco",
+      "Onward",
+      "Luca"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The brothers live in a modern world populated by fantasy creatures."
+  },
+  {
+    "id": "movies_0159",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which Pixar film follows two young sea monsters exploring an Italian seaside town?",
+    "answers": [
+      "Moana",
+      "The Good Dinosaur",
+      "Luca",
+      "Finding Nemo"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "They take on human appearances when they are dry."
+  },
+  {
+    "id": "movies_0160",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which animated film follows a race car named Lightning McQueen?",
+    "answers": [
+      "Planes",
+      "Cars",
+      "Turbo",
+      "Speed Racer"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Lightning McQueen ends up in the small town of Radiator Springs on his way to a championship race."
+  },
+  {
+    "id": "movies_0161",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a clown named Pennywise?",
+    "answers": [
+      "Poltergeist",
+      "The Ring",
+      "It",
+      "The Grudge"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Pennywise terrorises children in the fictional town of Derry."
+  },
+  {
+    "id": "movies_0162",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Who plays Tommy Shelby in the TV series Peaky Blinders?",
+    "answers": [
+      "Cillian Murphy",
+      "Tom Hardy",
+      "Paul Anderson",
+      "Joe Cole"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cillian Murphy portrays Tommy Shelby, the leader of the Birmingham gang."
+  },
+  {
+    "id": "movies_0163",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features two agents who monitor aliens living on Earth?",
+    "answers": [
+      "Ghostbusters",
+      "The X-Files",
+      "Independence Day",
+      "Men in Black"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The agents use a device that can erase memories."
+  },
+  {
+    "id": "movies_0164",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which actor stars as a police officer trapped in a skyscraper in Die Hard?",
+    "answers": [
+      "Arnold Schwarzenegger",
+      "Bruce Willis",
+      "Steven Seagal",
+      "Mel Gibson"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "John McClane is visiting his wife during a Christmas party."
+  },
+  {
+    "id": "movies_0165",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a bus that must stay above a certain speed?",
+    "answers": [
+      "Fast Five",
+      "Die Hard",
+      "Speed",
+      "The Transporter"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Keanu Reeves and Sandra Bullock star in the action thriller."
+  },
+  {
+    "id": "movies_0166",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a former soldier named John Rambo?",
+    "answers": [
+      "First Blood",
+      "Commando",
+      "Predator",
+      "Rocky"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sylvester Stallone plays a troubled Vietnam veteran."
+  },
+  {
+    "id": "movies_0167",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a creature hunting soldiers in a jungle?",
+    "answers": [
+      "The Thing",
+      "Terminator 2: Judgment Day",
+      "Alien",
+      "Predator"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The creature uses advanced camouflage technology."
+  },
+  {
+    "id": "movies_0168",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a woman named Ellen Ripley facing a deadly creature in space?",
+    "answers": [
+      "Predator",
+      "Alien",
+      "Event Horizon",
+      "The Thing"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ripley works aboard the commercial spaceship Nostromo."
+  },
+  {
+    "id": "movies_0169",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a major alien invasion around the Fourth of July?",
+    "answers": [
+      "Deep Impact",
+      "Armageddon",
+      "Independence Day",
+      "War of the Worlds"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Will Smith plays a fighter pilot in the film."
+  },
+  {
+    "id": "movies_0170",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie is about oil drillers sent into space to stop an asteroid?",
+    "answers": [
+      "Armageddon",
+      "The Core",
+      "Deep Impact",
+      "Gravity"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bruce Willis plays the leader of the drilling team."
+  },
+  {
+    "id": "movies_0171",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a group of thieves carrying out a casino robbery in Las Vegas?",
+    "answers": [
+      "The Town",
+      "Ocean's Eleven",
+      "Now You See Me",
+      "The Italian Job"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "George Clooney plays Danny Ocean in the 2001 version."
+  },
+  {
+    "id": "movies_0172",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a team of magicians who carry out elaborate robberies?",
+    "answers": [
+      "Focus",
+      "The Prestige",
+      "Ocean's Eleven",
+      "Now You See Me"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The group performs under the name the Four Horsemen."
+  },
+  {
+    "id": "movies_0173",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a man who ages backwards?",
+    "answers": [
+      "Big",
+      "The Curious Case of Benjamin Button",
+      "13 Going on 30",
+      "The Age of Adaline"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Brad Pitt plays a man born with the appearance of an elderly person."
+  },
+  {
+    "id": "movies_0174",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a boy who wishes to become an adult overnight?",
+    "answers": [
+      "13 Going on 30",
+      "Freaky Friday",
+      "17 Again",
+      "Big"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tom Hanks plays the adult version of Josh Baskin."
+  },
+  {
+    "id": "movies_0175",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a mother and daughter swapping bodies?",
+    "answers": [
+      "Mean Girls",
+      "Clueless",
+      "Freaky Friday",
+      "The Parent Trap"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The 2003 version stars Jamie Lee Curtis and Lindsay Lohan."
+  },
+  {
+    "id": "movies_0176",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows twin sisters trying to reunite their divorced parents?",
+    "answers": [
+      "The Parent Trap",
+      "Freaky Friday",
+      "Matilda",
+      "It Takes Two"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Lindsay Lohan plays both twins in the 1998 version."
+  },
+  {
+    "id": "movies_0177",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a girl who discovers she is heir to a European throne?",
+    "answers": [
+      "A Cinderella Story",
+      "Enchanted",
+      "The Princess Diaries",
+      "Legally Blonde"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Mia learns that she is princess of the fictional Genovia."
+  },
+  {
+    "id": "movies_0178",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which romantic comedy features a bookshop owner who meets a famous actress?",
+    "answers": [
+      "Pretty Woman",
+      "You've Got Mail",
+      "Love Actually",
+      "Notting Hill"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hugh Grant plays a London bookshop owner."
+  },
+  {
+    "id": "movies_0179",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows several linked love stories around Christmas?",
+    "answers": [
+      "Four Weddings and a Funeral",
+      "The Holiday",
+      "Love Actually",
+      "Bridget Jones's Diary"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The ensemble includes Hugh Grant and Emma Thompson."
+  },
+  {
+    "id": "movies_0180",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film is about two women swapping homes for Christmas?",
+    "answers": [
+      "The Holiday",
+      "The Family Stone",
+      "Love Actually",
+      "Last Christmas"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The two homes are in England and California."
+  },
+  {
+    "id": "movies_0181",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a romance between a vampire named Edward and a human named Bella?",
+    "answers": [
+      "Beautiful Creatures",
+      "Twilight",
+      "The Host",
+      "The Vampire Diaries"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The story takes place partly in Forks, Washington."
+  },
+  {
+    "id": "movies_0182",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie follows a young woman named Bridget as she writes about her life?",
+    "answers": [
+      "Bridget Jones's Diary",
+      "Love Actually",
+      "Notting Hill",
+      "The Holiday"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Renée Zellweger plays Bridget in the film adaptation."
+  },
+  {
+    "id": "movies_0183",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film is about a journalist who writes about dating in New York and has friends named Miranda, Charlotte and Samantha?",
+    "answers": [
+      "The Devil Wears Prada",
+      "Confessions of a Shopaholic",
+      "Sex and the City",
+      "The Other Woman"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The film continues the story of the television series."
+  },
+  {
+    "id": "movies_0184",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series is about a wealthy group of teenagers on Manhattan's Upper East Side?",
+    "answers": [
+      "Gossip Girl",
+      "Pretty Little Liars",
+      "90210",
+      "The O.C."
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "An anonymous blogger reports on their lives."
+  },
+  {
+    "id": "movies_0185",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which series features a mysterious person sending messages signed A?",
+    "answers": [
+      "Pretty Little Liars",
+      "Riverdale",
+      "Gossip Girl",
+      "Elite"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Four friends receive threatening messages after a disappearance."
+  },
+  {
+    "id": "movies_0186",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "What is the name of the California town where Buffy the Vampire Slayer is mainly set?",
+    "answers": [
+      "Sunnydale",
+      "Riverdale",
+      "Mystic Falls",
+      "Beacon Hills"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Sunnydale is built over a Hellmouth, which attracts supernatural activity."
+  },
+  {
+    "id": "movies_0187",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV series follows brothers Sam and Dean Winchester as they hunt monsters?",
+    "answers": [
+      "Teen Wolf",
+      "The X-Files",
+      "Supernatural",
+      "Grimm"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Sam and Dean Winchester travel around the United States."
+  },
+  {
+    "id": "movies_0188",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which TV series features FBI agents Mulder and Scully?",
+    "answers": [
+      "Fringe",
+      "The X-Files",
+      "Criminal Minds",
+      "NCIS"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "They investigate cases involving unexplained phenomena."
+  },
+  {
+    "id": "movies_0189",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "In the Pirates of the Caribbean films, what is the name of Jack Sparrow's famous ship?",
+    "answers": [
+      "Black Pearl",
+      "Flying Dutchman",
+      "Queen Anne’s Revenge",
+      "HMS Interceptor"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Black Pearl was originally called the Wicked Wench in the franchise’s backstory."
+  },
+  {
+    "id": "movies_0190",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a group of boys trapped in a changing maze?",
+    "answers": [
+      "The Hunger Games",
+      "The Maze Runner",
+      "The Giver",
+      "Divergent"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Thomas arrives in a clearing surrounded by enormous walls."
+  },
+  {
+    "id": "movies_0191",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features dreams within dreams as part of a heist?",
+    "answers": [
+      "Tenet",
+      "Inception",
+      "The Matrix",
+      "Memento"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The team uses shared dreaming to enter other people's minds."
+  },
+  {
+    "id": "movies_0192",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a father travelling through space to find a new home for humanity?",
+    "answers": [
+      "Interstellar",
+      "Gravity",
+      "Arrival",
+      "The Martian"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Cooper joins a mission through a wormhole near Saturn."
+  },
+  {
+    "id": "movies_0193",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a linguist trying to communicate with alien visitors?",
+    "answers": [
+      "Arrival",
+      "Interstellar",
+      "District 9",
+      "Contact"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Amy Adams plays Louise Banks, who studies the visitors' language."
+  },
+  {
+    "id": "movies_0194",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film stars Sandra Bullock as an FBI agent who enters a beauty pageant?",
+    "answers": [
+      "The Heat",
+      "Speed",
+      "Miss Congeniality",
+      "The Proposal"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Her character goes undercover as a contestant."
+  },
+  {
+    "id": "movies_0195",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film follows a girl who pretends to be a male soldier to protect her father?",
+    "answers": [
+      "Moana",
+      "Mulan",
+      "Brave",
+      "Pocahontas"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The story is inspired by the legend of Hua Mulan."
+  },
+  {
+    "id": "movies_0196",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which movie features a Scottish princess who is skilled with a bow?",
+    "answers": [
+      "Frozen",
+      "Mulan",
+      "Brave",
+      "Tangled"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Merida wants to decide her own future."
+  },
+  {
+    "id": "movies_0197",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a boy raised by wolves in the jungle?",
+    "answers": [
+      "Tarzan",
+      "The Jungle Book",
+      "The Lion King",
+      "Bambi"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Mowgli befriends Baloo the bear and Bagheera the panther."
+  },
+  {
+    "id": "movies_0198",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which musical film features a woman named Maria caring for seven children in Austria?",
+    "answers": [
+      "My Fair Lady",
+      "Mary Poppins",
+      "The Sound of Music",
+      "Annie"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The film is based on the story of the von Trapp family."
+  },
+  {
+    "id": "movies_0199",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which musical film features a struggling actress and a jazz musician in Los Angeles?",
+    "answers": [
+      "A Star Is Born",
+      "La La Land",
+      "Moulin Rouge!",
+      "Chicago"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Emma Stone and Ryan Gosling play the central couple."
+  },
+  {
+    "id": "movies_0200",
+    "category": "movies-tv",
+    "difficulty": "easy",
+    "question": "Which film features a green-faced witch and a popular blonde witch as friends?",
+    "answers": [
+      "Wicked",
+      "Maleficent",
+      "Into the Woods",
+      "Enchanted"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The musical explores the witches' lives before Dorothy arrives in Oz."
+  },
+  {
+    "id": "movies_0201",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor played Batman in The Dark Knight and Patrick Bateman in American Psycho?",
+    "answers": [
+      "Robert Pattinson",
+      "George Clooney",
+      "Christian Bale",
+      "Ben Affleck"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bale played Batman in Christopher Nolan's trilogy."
+  },
+  {
+    "id": "movies_0202",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Who directed Titanic and Avatar?",
+    "answers": [
+      "Christopher Nolan",
+      "James Cameron",
+      "Peter Jackson",
+      "Steven Spielberg"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Both films made extensive use of visual effects to build their worlds."
+  },
+  {
+    "id": "movies_0203",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the private detective in Knives Out and Glass Onion?",
+    "answers": [
+      "Daniel Craig",
+      "Benedict Cumberbatch",
+      "Colin Firth",
+      "Hugh Grant"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "His detective character is named Benoit Blanc."
+  },
+  {
+    "id": "movies_0204",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of the hotel in The Shining?",
+    "answers": [
+      "Overlook Hotel",
+      "Hotel Cortez",
+      "Grand Budapest Hotel",
+      "Bates Motel"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The hotel is cut off from the outside world by winter weather."
+  },
+  {
+    "id": "movies_0205",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Thanos in Avengers: Infinity War and Avengers: Endgame?",
+    "answers": [
+      "Josh Brolin",
+      "Michael Fassbender",
+      "James Spader",
+      "Jeff Bridges"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Motion capture helped transform Brolin into the purple alien character."
+  },
+  {
+    "id": "movies_0206",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which director made Inception and Dunkirk?",
+    "answers": [
+      "Christopher Nolan",
+      "Ridley Scott",
+      "Denis Villeneuve",
+      "David Fincher"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Both films use unusual approaches to the passage of time."
+  },
+  {
+    "id": "movies_0207",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a board game that brings jungle dangers into the real world?",
+    "answers": [
+      "The Game",
+      "Jumanji",
+      "Zathura",
+      "Night at the Museum"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The 1995 film stars Robin Williams as a man trapped in the game for years."
+  },
+  {
+    "id": "movies_0208",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor played Freddie Mercury in Bohemian Rhapsody?",
+    "answers": [
+      "Rami Malek",
+      "Sacha Baron Cohen",
+      "Taron Egerton",
+      "Dev Patel"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Malek won the Best Actor Oscar for the performance."
+  },
+  {
+    "id": "movies_0209",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the famous concierge in The Grand Budapest Hotel?",
+    "answers": [
+      "Ralph Fiennes",
+      "Adrien Brody",
+      "Willem Dafoe",
+      "Edward Norton"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gustave H. is the hotel’s devoted concierge and mentor to a lobby boy."
+  },
+  {
+    "id": "movies_0210",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film stars Tom Hanks as the captain of a ship attacked by pirates?",
+    "answers": [
+      "Greyhound",
+      "Captain Phillips",
+      "Sully",
+      "Cast Away"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The thriller is based on the 2009 hijacking of the Maersk Alabama."
+  },
+  {
+    "id": "movies_0211",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of the fictional island where Jurassic Park is built?",
+    "answers": [
+      "Isla de Muerta",
+      "Isla Nublar",
+      "Isla Sorna",
+      "Skull Island"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The fictional island lies off the coast of Costa Rica."
+  },
+  {
+    "id": "movies_0212",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Who plays Dominic Toretto in the Fast & Furious films?",
+    "answers": [
+      "Paul Walker",
+      "Jason Statham",
+      "Vin Diesel",
+      "Dwayne Johnson"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dominic Toretto first appeared in The Fast and the Furious, released in 2001."
+  },
+  {
+    "id": "movies_0213",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of Gus Fring’s fast-food chain in Breaking Bad?",
+    "answers": [
+      "Los Pollos Hermanos",
+      "Big Kahuna Burger",
+      "Chick-fil-A",
+      "Cluckin’ Bell"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Gus presents himself as a successful restaurant businessman while concealing his criminal activities."
+  },
+  {
+    "id": "movies_0214",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which director is known for Pulp Fiction and Kill Bill?",
+    "answers": [
+      "Quentin Tarantino",
+      "Robert Rodriguez",
+      "Guy Ritchie",
+      "Martin Scorsese"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Both films divide their stories into distinctive chapters or sections."
+  },
+  {
+    "id": "movies_0215",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series is set around a fictional media empire run by the Roy family?",
+    "answers": [
+      "Billions",
+      "Mad Men",
+      "Succession",
+      "Empire"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The siblings compete over the future of their father's company."
+  },
+  {
+    "id": "movies_0216",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a prison inmate named Andy Dufresne?",
+    "answers": [
+      "Escape from Alcatraz",
+      "The Green Mile",
+      "The Longest Yard",
+      "The Shawshank Redemption"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The story was adapted from a Stephen King novella."
+  },
+  {
+    "id": "movies_0217",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a prison guard played by Tom Hanks and a prisoner named John Coffey?",
+    "answers": [
+      "The Shawshank Redemption",
+      "The Green Mile",
+      "The Terminal",
+      "Dead Man Walking"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "John Coffey has an extraordinary healing ability."
+  },
+  {
+    "id": "movies_0218",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the lead role in the film The Pursuit of Happyness?",
+    "answers": [
+      "Will Smith",
+      "Jamie Foxx",
+      "Denzel Washington",
+      "Idris Elba"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Smith's son Jaden plays his character's young son."
+  },
+  {
+    "id": "movies_0219",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie follows a man living in an airport terminal?",
+    "answers": [
+      "Up in the Air",
+      "Cast Away",
+      "The Terminal",
+      "Lost in Translation"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "His fictional homeland undergoes a political crisis while he is travelling."
+  },
+  {
+    "id": "movies_0220",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a computer named HAL 9000?",
+    "answers": [
+      "2001: A Space Odyssey",
+      "Solaris",
+      "Alien",
+      "Interstellar"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "HAL controls systems aboard the spacecraft Discovery One."
+  },
+  {
+    "id": "movies_0221",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which director made E.T. and Schindler's List?",
+    "answers": [
+      "James Cameron",
+      "Steven Spielberg",
+      "George Lucas",
+      "Ron Howard"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The two films show Spielberg's range from fantasy to historical drama."
+  },
+  {
+    "id": "movies_0222",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film is about a journalist investigating a powerful newspaper owner's life?",
+    "answers": [
+      "The Post",
+      "Spotlight",
+      "Citizen Kane",
+      "All the President's Men"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The film is famous for its innovative camera work and non-linear story."
+  },
+  {
+    "id": "movies_0223",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the older version of Charles Xavier in the original X-Men films?",
+    "answers": [
+      "Michael Caine",
+      "Anthony Hopkins",
+      "Ian McKellen",
+      "Patrick Stewart"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "James McAvoy later played a younger version of Xavier."
+  },
+  {
+    "id": "movies_0224",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which character is known as the Mother of Dragons in Game of Thrones?",
+    "answers": [
+      "Daenerys Targaryen",
+      "Cersei Lannister",
+      "Margaery Tyrell",
+      "Sansa Stark"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "She raises three dragons after their eggs hatch."
+  },
+  {
+    "id": "movies_0225",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What name does Saul Goodman use as a lawyer in the main 2002 storyline at the beginning of Better Call Saul?",
+    "answers": [
+      "Howard Hamlin",
+      "Jimmy McGill",
+      "Chuck McGill",
+      "Mike Ehrmantraut"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The series follows Jimmy’s transformation from a struggling lawyer into Saul Goodman."
+  },
+  {
+    "id": "movies_0226",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Tyrion Lannister in Game of Thrones?",
+    "answers": [
+      "Peter Dinklage",
+      "Nikolaj Coster-Waldau",
+      "Kit Harington",
+      "Sean Bean"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Tyrion is known for his wit and political intelligence."
+  },
+  {
+    "id": "movies_0227",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series is set in the fictional town of Stars Hollow?",
+    "answers": [
+      "One Tree Hill",
+      "Gilmore Girls",
+      "Dawson's Creek",
+      "Everwood"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The town is a close-knit community in Connecticut."
+  },
+  {
+    "id": "movies_0228",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of Walter White’s brother-in-law in Breaking Bad?",
+    "answers": [
+      "Steve Gomez",
+      "Mike Ehrmantraut",
+      "Gale Boetticher",
+      "Hank Schrader"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hank works for the Drug Enforcement Administration and is married to Skyler’s sister Marie."
+  },
+  {
+    "id": "movies_0229",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series features a woman named Eleanor who wakes up in an afterlife neighbourhood?",
+    "answers": [
+      "Upload",
+      "After Life",
+      "The Good Place",
+      "Dead to Me"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The comedy explores moral philosophy through its characters."
+  },
+  {
+    "id": "movies_0230",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which sitcom features the character Ron Swanson?",
+    "answers": [
+      "Parks and Recreation",
+      "Community",
+      "The Office",
+      "Brooklyn Nine-Nine"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Ron runs the parks department despite disliking government involvement."
+  },
+  {
+    "id": "movies_0231",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series features the fictional restaurant The Original Beef of Chicagoland?",
+    "answers": [
+      "Chef's Table",
+      "The Menu",
+      "Shameless",
+      "The Bear"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Carmy returns to Chicago to run his family's sandwich shop."
+  },
+  {
+    "id": "movies_0232",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What filmmaking technique creates the illusion of movement by moving physical objects slightly between individually photographed frames?",
+    "answers": [
+      "Stop-motion animation",
+      "Motion capture",
+      "Time-lapse photography",
+      "Slow motion"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Films such as Chicken Run use physical models that are moved slightly between frames."
+  },
+  {
+    "id": "movies_0233",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series follows a forensic bloodstain analyst who leads a secret double life as a killer?",
+    "answers": [
+      "Hannibal",
+      "Mindhunter",
+      "Dexter",
+      "You"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Michael C. Hall plays Dexter Morgan, who works for the Miami police department."
+  },
+  {
+    "id": "movies_0234",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series follows a group of workers whose memories are divided between work and home?",
+    "answers": [
+      "Severance",
+      "Black Mirror",
+      "Mr. Robot",
+      "Westworld"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The employees work for a mysterious corporation called Lumon."
+  },
+  {
+    "id": "movies_0235",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series features a hacker named Elliot Alderson?",
+    "answers": [
+      "Person of Interest",
+      "Halt and Catch Fire",
+      "Silicon Valley",
+      "Mr. Robot"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Rami Malek plays the cybersecurity engineer."
+  },
+  {
+    "id": "movies_0236",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which TV series follows a group of people trying to survive after a fungal outbreak?",
+    "answers": [
+      "The 100",
+      "Station Eleven",
+      "The Last of Us",
+      "The Walking Dead"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "It is adapted from a video game series."
+  },
+  {
+    "id": "movies_0237",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series features a bounty hunter travelling with Grogu?",
+    "answers": [
+      "Ahsoka",
+      "Andor",
+      "Obi-Wan Kenobi",
+      "The Mandalorian"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Grogu is often informally called Baby Yoda by fans."
+  },
+  {
+    "id": "movies_0238",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series is set in a theme park populated by artificial humans?",
+    "answers": [
+      "Dollhouse",
+      "Westworld",
+      "Lost",
+      "Black Mirror"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The park lets guests act out Wild West adventures."
+  },
+  {
+    "id": "movies_0239",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which director made the original 1977 Star Wars film?",
+    "answers": [
+      "Peter Jackson",
+      "Steven Spielberg",
+      "George Lucas",
+      "Ridley Scott"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Lucas founded Industrial Light & Magic to develop visual effects for the film."
+  },
+  {
+    "id": "movies_0240",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series follows a detective investigating the death of Laura Palmer?",
+    "answers": [
+      "Twin Peaks",
+      "The Killing",
+      "Fargo",
+      "True Detective"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The series mixes crime investigation with surreal elements."
+  },
+  {
+    "id": "movies_0241",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor played Gandalf in The Lord of the Rings and Magneto in the original X-Men films?",
+    "answers": [
+      "Christopher Lee",
+      "Patrick Stewart",
+      "Michael Gambon",
+      "Ian McKellen"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Both characters became major roles for McKellen in the early 2000s."
+  },
+  {
+    "id": "movies_0242",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Who plays Will Turner in the Pirates of the Caribbean films?",
+    "answers": [
+      "Johnny Depp",
+      "Geoffrey Rush",
+      "Orlando Bloom",
+      "Jack Davenport"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Orlando Bloom also plays the elf Legolas in The Lord of the Rings films."
+  },
+  {
+    "id": "movies_0243",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the lead role in the 2011 film Drive?",
+    "answers": [
+      "Joseph Gordon-Levitt",
+      "Bradley Cooper",
+      "Jake Gyllenhaal",
+      "Ryan Gosling"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "His unnamed character works as a stunt driver and getaway driver."
+  },
+  {
+    "id": "movies_0244",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film stars Jake Gyllenhaal as a man filming crime scenes for television news?",
+    "answers": [
+      "Enemy",
+      "Prisoners",
+      "Nightcrawler",
+      "Zodiac"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "His character sells dramatic footage to a local news station."
+  },
+  {
+    "id": "movies_0245",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film stars Natalie Portman as a ballet dancer?",
+    "answers": [
+      "Save the Last Dance",
+      "The Red Shoes",
+      "Center Stage",
+      "Black Swan"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The dancer is preparing for the lead role in Swan Lake."
+  },
+  {
+    "id": "movies_0246",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the main character in The Revenant?",
+    "answers": [
+      "Leonardo DiCaprio",
+      "Christian Bale",
+      "Brad Pitt",
+      "Tom Hardy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "DiCaprio won his first acting Oscar for the role."
+  },
+  {
+    "id": "movies_0247",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a group of soldiers searching for one paratrooper during World War II?",
+    "answers": [
+      "Fury",
+      "The Thin Red Line",
+      "Saving Private Ryan",
+      "Dunkirk"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The rescue mission follows the Normandy landings."
+  },
+  {
+    "id": "movies_0248",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film takes place largely during the evacuation of Allied troops from a French beach?",
+    "answers": [
+      "The Longest Day",
+      "Dunkirk",
+      "1917",
+      "Fury"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The story is told through land, sea and air perspectives."
+  },
+  {
+    "id": "movies_0249",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie follows two British soldiers carrying a message during World War I?",
+    "answers": [
+      "1917",
+      "Dunkirk",
+      "War Horse",
+      "All Quiet on the Western Front"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The film was edited to appear as a small number of long continuous shots."
+  },
+  {
+    "id": "movies_0250",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a mathematician named Alan Turing?",
+    "answers": [
+      "Hidden Figures",
+      "The Theory of Everything",
+      "A Beautiful Mind",
+      "The Imitation Game"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Turing helps break encrypted wartime communications."
+  },
+  {
+    "id": "movies_0251",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film depicts the early years of Facebook?",
+    "answers": [
+      "The Social Network",
+      "The Founder",
+      "Jobs",
+      "Steve Jobs"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The film focuses on friendships and legal disputes around the company."
+  },
+  {
+    "id": "movies_0252",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie follows three Black women working at NASA during the space race?",
+    "answers": [
+      "Apollo 13",
+      "First Man",
+      "Hidden Figures",
+      "The Right Stuff"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Their mathematical and engineering work contributes to early space missions."
+  },
+  {
+    "id": "movies_0253",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film stars Eddie Redmayne as physicist Stephen Hawking?",
+    "answers": [
+      "The Theory of Everything",
+      "Einstein and Eddington",
+      "A Beautiful Mind",
+      "The Imitation Game"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The film also follows Hawking's relationship with his first wife Jane."
+  },
+  {
+    "id": "movies_0254",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie follows a mathematician named John Nash?",
+    "answers": [
+      "The Imitation Game",
+      "Proof",
+      "Good Will Hunting",
+      "A Beautiful Mind"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Nash's work in game theory later earned him a Nobel memorial prize."
+  },
+  {
+    "id": "movies_0255",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a janitor at MIT with a talent for mathematics?",
+    "answers": [
+      "Dead Poets Society",
+      "Finding Forrester",
+      "Good Will Hunting",
+      "A Beautiful Mind"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Matt Damon and Ben Affleck won an Oscar for the screenplay."
+  },
+  {
+    "id": "movies_0256",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features an English teacher who inspires students through poetry?",
+    "answers": [
+      "School of Rock",
+      "Good Will Hunting",
+      "Dead Poets Society",
+      "Freedom Writers"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Robin Williams plays teacher John Keating."
+  },
+  {
+    "id": "movies_0257",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie stars Jack Black as a substitute teacher who forms a rock band?",
+    "answers": [
+      "School of Rock",
+      "Tenacious D in The Pick of Destiny",
+      "Pitch Perfect",
+      "High Fidelity"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "His students learn to perform together for a music competition."
+  },
+  {
+    "id": "movies_0258",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features an a cappella group called the Barden Bellas?",
+    "answers": [
+      "Hairspray",
+      "Step Up",
+      "Pitch Perfect",
+      "Glee"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The group competes against other college vocal ensembles."
+  },
+  {
+    "id": "movies_0259",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which musical film features a circus entrepreneur named P. T. Barnum?",
+    "answers": [
+      "Moulin Rouge!",
+      "Cabaret",
+      "Chicago",
+      "The Greatest Showman"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hugh Jackman plays a fictionalised version of the showman."
+  },
+  {
+    "id": "movies_0260",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film stars Lady Gaga as an aspiring singer and Bradley Cooper as a musician?",
+    "answers": [
+      "A Star Is Born",
+      "Begin Again",
+      "La La Land",
+      "Once"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The 2018 film is another version of a story first filmed in 1937."
+  },
+  {
+    "id": "movies_0261",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie follows a young drummer and a demanding music teacher?",
+    "answers": [
+      "Amadeus",
+      "Fame",
+      "School of Rock",
+      "Whiplash"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "J. K. Simmons plays instructor Terence Fletcher."
+  },
+  {
+    "id": "movies_0262",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows the rivalry between two magicians in Victorian London?",
+    "answers": [
+      "The Prestige",
+      "The Illusionist",
+      "Now You See Me",
+      "Hugo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Christian Bale and Hugh Jackman play competing performers."
+  },
+  {
+    "id": "movies_0263",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What does a film editor mainly do?",
+    "answers": [
+      "Arrange and cut filmed scenes",
+      "Operate the cinema projector",
+      "Design costumes",
+      "Write the soundtrack"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Editing controls the pace and order in which the audience sees the story."
+  },
+  {
+    "id": "movies_0264",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie tells much of its story backwards as a man investigates his wife's death?",
+    "answers": [
+      "Memento",
+      "Fight Club",
+      "Inception",
+      "Shutter Island"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The main character struggles to form new memories."
+  },
+  {
+    "id": "movies_0265",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film is set on an island containing a psychiatric hospital and stars Leonardo DiCaprio?",
+    "answers": [
+      "Shutter Island",
+      "Cape Fear",
+      "Inception",
+      "The Departed"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The story follows a federal marshal investigating a disappearance."
+  },
+  {
+    "id": "movies_0266",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie features an underground fighting club founded by a man named Tyler Durden?",
+    "answers": [
+      "Snatch",
+      "The Game",
+      "Fight Club",
+      "American Psycho"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Brad Pitt plays Tyler in the film adaptation of Chuck Palahniuk's novel."
+  },
+  {
+    "id": "movies_0267",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows an undercover police officer in a mob and a mob informant inside the police force?",
+    "answers": [
+      "Donnie Brasco",
+      "The Departed",
+      "Goodfellas",
+      "Heat"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The film adapts the Hong Kong thriller Infernal Affairs."
+  },
+  {
+    "id": "movies_0268",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a bank robber played by Robert De Niro and a detective played by Al Pacino?",
+    "answers": [
+      "The Irishman",
+      "Heat",
+      "Carlito's Way",
+      "Casino"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The two actors share a famous conversation in a diner."
+  },
+  {
+    "id": "movies_0269",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Tony Montana in the 1983 film Scarface?",
+    "answers": [
+      "Dustin Hoffman",
+      "Joe Pesci",
+      "Al Pacino",
+      "Robert De Niro"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Tony Montana builds a criminal empire in Miami."
+  },
+  {
+    "id": "movies_0270",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows the rise and fall of mob associate Henry Hill?",
+    "answers": [
+      "The Godfather",
+      "Goodfellas",
+      "The Irishman",
+      "Casino"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The story is based on Nicholas Pileggi's nonfiction book Wiseguy."
+  },
+  {
+    "id": "movies_0271",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which family is at the centre of The Godfather?",
+    "answers": [
+      "Soprano",
+      "Shelby",
+      "Montana",
+      "Corleone"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The family is led at first by Vito Corleone."
+  },
+  {
+    "id": "movies_0272",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Vito Corleone in the first Godfather film?",
+    "answers": [
+      "Al Pacino",
+      "Robert De Niro",
+      "James Caan",
+      "Marlon Brando"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Brando won an Academy Award for the performance."
+  },
+  {
+    "id": "movies_0273",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film stars Brad Pitt and Morgan Freeman as detectives investigating a series of crimes based on the seven deadly sins?",
+    "answers": [
+      "Prisoners",
+      "The Bone Collector",
+      "Se7en",
+      "Zodiac"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The detectives have very different approaches to their work."
+  },
+  {
+    "id": "movies_0274",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which 2023 film stars Cillian Murphy as a physicist leading the Manhattan Project?",
+    "answers": [
+      "The Imitation Game",
+      "Dunkirk",
+      "Tenet",
+      "Oppenheimer"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Christopher Nolan directed Oppenheimer, which won seven Academy Awards."
+  },
+  {
+    "id": "movies_0275",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a fictional African prince arriving in Queens, New York?",
+    "answers": [
+      "Trading Places",
+      "The Nutty Professor",
+      "Beverly Hills Cop",
+      "Coming to America"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Eddie Murphy plays Prince Akeem of Zamunda."
+  },
+  {
+    "id": "movies_0276",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows two men who accidentally become involved in a mix-up involving a briefcase and a woman travelling to Aspen?",
+    "answers": [
+      "Road Trip",
+      "Dumb and Dumber",
+      "Planes, Trains and Automobiles",
+      "Tommy Boy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jim Carrey and Jeff Daniels play Lloyd and Harry."
+  },
+  {
+    "id": "movies_0277",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Who plays Austin Powers in the Austin Powers film series?",
+    "answers": [
+      "Jim Carrey",
+      "Mike Myers",
+      "Will Ferrell",
+      "Ben Stiller"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Myers also plays the villain Dr. Evil."
+  },
+  {
+    "id": "movies_0278",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a male model named Derek who is drawn into a conspiracy?",
+    "answers": [
+      "Anchorman",
+      "Zoolander",
+      "Dodgeball",
+      "The Cable Guy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ben Stiller plays the fashion model."
+  },
+  {
+    "id": "movies_0279",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie features a news anchor named Ron Burgundy?",
+    "answers": [
+      "Talladega Nights",
+      "Step Brothers",
+      "Blades of Glory",
+      "Anchorman"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The comedy is set in the world of 1970s television news."
+  },
+  {
+    "id": "movies_0280",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a man who enters a dodgeball tournament to save a gym?",
+    "answers": [
+      "Semi-Pro",
+      "Happy Gilmore",
+      "The Waterboy",
+      "Dodgeball"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The team competes against a much better-funded rival gym."
+  },
+  {
+    "id": "movies_0281",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a former hockey player who takes up golf?",
+    "answers": [
+      "Caddyshack",
+      "Tin Cup",
+      "Happy Gilmore",
+      "The Waterboy"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Happy uses an unusual swing inspired by hockey."
+  },
+  {
+    "id": "movies_0282",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series follows advertising executives in the 1960s?",
+    "answers": [
+      "Suits",
+      "Mad Men",
+      "The Newsroom",
+      "The Crown"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Don Draper works on advertising campaigns in New York."
+  },
+  {
+    "id": "movies_0283",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie follows a man searching for treasure using clues connected to the Declaration of Independence?",
+    "answers": [
+      "Sahara",
+      "The Da Vinci Code",
+      "Indiana Jones and the Last Crusade",
+      "National Treasure"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Nicolas Cage plays treasure hunter Benjamin Franklin Gates."
+  },
+  {
+    "id": "movies_0284",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie features a professor named Robert Langdon investigating clues in the Louvre?",
+    "answers": [
+      "National Treasure",
+      "Angels & Demons",
+      "Inferno",
+      "The Da Vinci Code"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The story is adapted from Dan Brown's novel."
+  },
+  {
+    "id": "movies_0285",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a hotel called the Continental that serves assassins?",
+    "answers": [
+      "The Transporter",
+      "Hitman",
+      "John Wick",
+      "The Equalizer"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The hotel has strict rules against conducting business on its premises."
+  },
+  {
+    "id": "movies_0286",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a former CIA agent named Jason Bourne who has lost his memory?",
+    "answers": [
+      "Shooter",
+      "The Bourne Identity",
+      "Mission: Impossible",
+      "Jack Reacher"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Matt Damon plays the agent piecing together his past."
+  },
+  {
+    "id": "movies_0287",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the title character in the 2012 film Jack Reacher?",
+    "answers": [
+      "Mark Wahlberg",
+      "Jeremy Renner",
+      "Matt Damon",
+      "Tom Cruise"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Reacher is a former military police investigator."
+  },
+  {
+    "id": "movies_0288",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which Bond film features a villain named Le Chiffre?",
+    "answers": [
+      "Casino Royale",
+      "Spectre",
+      "Quantum of Solace",
+      "Skyfall"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Le Chiffre competes against Bond in a high-stakes poker game."
+  },
+  {
+    "id": "movies_0289",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which sitcom is centred on a bar in Boston?",
+    "answers": [
+      "Friends",
+      "Cheers",
+      "Frasier",
+      "Seinfeld"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Sam Malone is a former baseball player who runs the bar."
+  },
+  {
+    "id": "movies_0290",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of the volcano where the One Ring must be destroyed in The Lord of the Rings?",
+    "answers": [
+      "Mount Gundabad",
+      "Caradhras",
+      "Mount Doom",
+      "Erebor"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Ring was forged in Mount Doom, a volcano in the land of Mordor."
+  },
+  {
+    "id": "movies_0291",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor voices Mario in The Super Mario Bros. Movie (2023)?",
+    "answers": [
+      "Jack Black",
+      "Chris Pratt",
+      "Charlie Day",
+      "Seth Rogen"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Charlie Day voices Mario’s brother Luigi in the same film."
+  },
+  {
+    "id": "movies_0292",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series follows a family running a ranch in Montana?",
+    "answers": [
+      "Dallas",
+      "Yellowstone",
+      "Succession",
+      "The Sopranos"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Kevin Costner plays the family patriarch John Dutton."
+  },
+  {
+    "id": "movies_0293",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of the leader of the Autobots in Transformers?",
+    "answers": [
+      "Megatron",
+      "Starscream",
+      "Shockwave",
+      "Optimus Prime"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Optimus Prime transforms into a truck in the 2007 live-action film."
+  },
+  {
+    "id": "movies_0294",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which Studio Ghibli film is based on a novel by Diana Wynne Jones?",
+    "answers": [
+      "Spirited Away",
+      "Castle in the Sky",
+      "Princess Mononoke",
+      "Howl’s Moving Castle"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Hayao Miyazaki directed the adaptation of Jones’s fantasy novel."
+  },
+  {
+    "id": "movies_0295",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which Studio Ghibli film follows two sisters who encounter a large forest creature after moving to the countryside?",
+    "answers": [
+      "My Neighbor Totoro",
+      "Spirited Away",
+      "Ponyo",
+      "Arrietty"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Totoro became a symbol of Studio Ghibli."
+  },
+  {
+    "id": "movies_0296",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of the order that guards the Wall in Game of Thrones?",
+    "answers": [
+      "The Kingsguard",
+      "The Golden Company",
+      "The Brotherhood Without Banners",
+      "The Night’s Watch"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Castle Black is the principal stronghold of the Night’s Watch."
+  },
+  {
+    "id": "movies_0297",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a girl who discovers a hidden world behind a small door?",
+    "answers": [
+      "Monster House",
+      "ParaNorman",
+      "Corpse Bride",
+      "Coraline"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The other world seems appealing at first but has sinister features."
+  },
+  {
+    "id": "movies_0298",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a skeleton named Jack who discovers Christmas Town?",
+    "answers": [
+      "The Nightmare Before Christmas",
+      "Corpse Bride",
+      "Frankenweenie",
+      "Beetlejuice"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Jack is the Pumpkin King of Halloween Town."
+  },
+  {
+    "id": "movies_0299",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows chickens planning an escape from a farm?",
+    "answers": [
+      "Flushed Away",
+      "Chicken Run",
+      "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "Early Man"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The characters were brought to life using stop-motion animation."
+  },
+  {
+    "id": "movies_0300",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What does the term CGI stand for in filmmaking?",
+    "answers": [
+      "Computerised general illustration",
+      "Camera-guided imaging",
+      "Computer-generated imagery",
+      "Colour graphics interface"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "CGI can create digital characters and environments that are difficult to film physically."
+  },
+  {
+    "id": "movies_0301",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which animated film features a family of cavemen leaving their cave?",
+    "answers": [
+      "Early Man",
+      "The Croods",
+      "The Good Dinosaur",
+      "Ice Age"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The family explores a changing prehistoric world."
+  },
+  {
+    "id": "movies_0302",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which Pixar film follows a school music teacher named Joe Gardner who dreams of performing jazz professionally?",
+    "answers": [
+      "Coco",
+      "Soul",
+      "Inside Out",
+      "Onward"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Joe Gardner learns to reconsider what gives life meaning."
+  },
+  {
+    "id": "movies_0303",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a teenage girl who turns into a giant red panda?",
+    "answers": [
+      "Luca",
+      "Brave",
+      "Turning Red",
+      "Inside Out"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The story is set in Toronto in the early 2000s."
+  },
+  {
+    "id": "movies_0304",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a group of ghost hunters in New York?",
+    "answers": [
+      "The Frighteners",
+      "Men in Black",
+      "Ghostbusters",
+      "Beetlejuice"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The team uses specialised equipment to capture ghosts."
+  },
+  {
+    "id": "movies_0305",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Gus Fring in Breaking Bad and Better Call Saul?",
+    "answers": [
+      "Jonathan Banks",
+      "Michael Mando",
+      "Giancarlo Esposito",
+      "Mark Margolis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Esposito portrays the same character in both series."
+  },
+  {
+    "id": "movies_0306",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Who plays the title character in Barbie (2023), directed by Greta Gerwig?",
+    "answers": [
+      "Emma Stone",
+      "Margot Robbie",
+      "Florence Pugh",
+      "Anya Taylor-Joy"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ryan Gosling plays Ken in the film, which was released on the same day as Oppenheimer in the United States."
+  },
+  {
+    "id": "movies_0307",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a young shipwreck survivor stranded in a lifeboat with a Bengal tiger?",
+    "answers": [
+      "The Life Aquatic with Steve Zissou",
+      "Life of Pi",
+      "Cast Away",
+      "The Jungle Book"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Much of the film takes place aboard a small lifeboat."
+  },
+  {
+    "id": "movies_0308",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film stars Nicole Kidman as a cabaret performer named Satine?",
+    "answers": [
+      "Cabaret",
+      "Chicago",
+      "Moulin Rouge!",
+      "Burlesque"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The musical uses rearranged versions of popular songs."
+  },
+  {
+    "id": "movies_0309",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name of the fictional regime in The Handmaid’s Tale?",
+    "answers": [
+      "Panem",
+      "Oceania",
+      "Gilead",
+      "Genovia"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The series adapts Margaret Atwood’s 1985 dystopian novel."
+  },
+  {
+    "id": "movies_0310",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the main character in the 2019 film Once Upon a Time in Hollywood alongside Brad Pitt?",
+    "answers": [
+      "Leonardo DiCaprio",
+      "George Clooney",
+      "Matt Damon",
+      "Tom Cruise"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "DiCaprio plays actor Rick Dalton while Pitt plays his stunt double."
+  },
+  {
+    "id": "movies_0311",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film is set in a future where people enter a virtual world called the OASIS?",
+    "answers": [
+      "Ready Player One",
+      "Free Guy",
+      "The Matrix",
+      "Tron: Legacy"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The virtual world is filled with references to popular culture."
+  },
+  {
+    "id": "movies_0312",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a video game background character who discovers his world is a game?",
+    "answers": [
+      "Ready Player One",
+      "Pixels",
+      "Free Guy",
+      "Wreck-It Ralph"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Ryan Reynolds plays a cheerful bank teller named Guy."
+  },
+  {
+    "id": "movies_0313",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie features giant robots called Jaegers fighting giant monsters?",
+    "answers": [
+      "Godzilla",
+      "Transformers",
+      "Pacific Rim",
+      "Real Steel"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The Jaegers are typically controlled by two linked pilots."
+  },
+  {
+    "id": "movies_0314",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a father and son training a robot boxer?",
+    "answers": [
+      "Robot & Frank",
+      "Real Steel",
+      "Pacific Rim",
+      "Transformers"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hugh Jackman plays a former boxer in a world of robot fighting."
+  },
+  {
+    "id": "movies_0315",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a group of rebels on a mission to steal the plans for the Death Star?",
+    "answers": [
+      "The Force Awakens",
+      "The Phantom Menace",
+      "Solo: A Star Wars Story",
+      "Rogue One: A Star Wars Story"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The mission leads directly into the events of the original Star Wars film."
+  },
+  {
+    "id": "movies_0316",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "In which city does Frasier Crane host a radio show in the original Frasier sitcom?",
+    "answers": [
+      "Boston",
+      "Chicago",
+      "Seattle",
+      "Portland"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Frasier is a spin-off of Cheers, where the character first appeared."
+  },
+  {
+    "id": "movies_0317",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "In Star Wars: The Empire Strikes Back, which character trains Luke Skywalker on Dagobah?",
+    "answers": [
+      "Obi-Wan Kenobi",
+      "Mace Windu",
+      "Qui-Gon Jinn",
+      "Yoda"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Yoda lives in exile on the swamp-covered planet."
+  },
+  {
+    "id": "movies_0318",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Assane Diop in the French Netflix series Lupin?",
+    "answers": [
+      "Vincent Cassel",
+      "Jean Dujardin",
+      "Tahar Rahim",
+      "Omar Sy"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Assane takes inspiration from Maurice Leblanc’s fictional gentleman thief Arsène Lupin."
+  },
+  {
+    "id": "movies_0319",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Paul Atreides in Denis Villeneuve's Dune films?",
+    "answers": [
+      "Tom Holland",
+      "Timothée Chalamet",
+      "Austin Butler",
+      "Robert Pattinson"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Paul's family takes control of Arrakis at the start of the story."
+  },
+  {
+    "id": "movies_0320",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a taxi driver named Korben Dallas and a mysterious woman named Leeloo?",
+    "answers": [
+      "Blade Runner",
+      "Demolition Man",
+      "Total Recall",
+      "The Fifth Element"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bruce Willis and Milla Jovovich star in the futuristic adventure."
+  },
+  {
+    "id": "movies_0321",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie features a former police officer named Rick Deckard tasked with tracking down replicants?",
+    "answers": [
+      "Total Recall",
+      "Minority Report",
+      "The Terminator",
+      "Blade Runner"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The artificial humans are called replicants."
+  },
+  {
+    "id": "movies_0322",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays the lead in Blade Runner 2049?",
+    "answers": [
+      "Harrison Ford",
+      "Ryan Gosling",
+      "Jared Leto",
+      "Oscar Isaac"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Gosling plays Officer K, who investigates an unusual discovery."
+  },
+  {
+    "id": "movies_0323",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a police unit that arrests people before they commit crimes?",
+    "answers": [
+      "Minority Report",
+      "Total Recall",
+      "Equilibrium",
+      "Demolition Man"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The system relies on visions of the future from three individuals."
+  },
+  {
+    "id": "movies_0324",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a man who discovers memories of a life on Mars may have been implanted?",
+    "answers": [
+      "Total Recall",
+      "Minority Report",
+      "The Matrix",
+      "Demolition Man"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The 1990 version stars Arnold Schwarzenegger."
+  },
+  {
+    "id": "movies_0325",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a scientist named Seth Brundle who experiments with teleportation?",
+    "answers": [
+      "Re-Animator",
+      "The Fly",
+      "The Thing",
+      "The Invisible Man"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jeff Goldblum plays the scientist in the 1986 version."
+  },
+  {
+    "id": "movies_0326",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which horror film is set at an Antarctic research station where a creature can imitate people?",
+    "answers": [
+      "The Mist",
+      "The Fly",
+      "Alien",
+      "The Thing"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "John Carpenter directed the 1982 film."
+  },
+  {
+    "id": "movies_0327",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which movie features a cursed videotape that causes viewers to die seven days later?",
+    "answers": [
+      "The Ring",
+      "The Others",
+      "The Grudge",
+      "Insidious"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The American film is based on a Japanese horror film."
+  },
+  {
+    "id": "movies_0328",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which horror franchise features the recurring character John Kramer, played by Tobin Bell?",
+    "answers": [
+      "Final Destination",
+      "The Conjuring",
+      "Insidious",
+      "Saw"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The original Saw film was directed by James Wan and released in 2004."
+  },
+  {
+    "id": "movies_0329",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a family whose son falls into a mysterious coma linked to a supernatural realm?",
+    "answers": [
+      "Poltergeist",
+      "Sinister",
+      "Insidious",
+      "The Conjuring"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The supernatural realm is known as the Further."
+  },
+  {
+    "id": "movies_0330",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features paranormal investigators Ed and Lorraine Warren helping the Perron family?",
+    "answers": [
+      "The Amityville Horror",
+      "The Conjuring",
+      "Annabelle",
+      "Insidious"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The film draws on a case associated with the real-life Warrens."
+  },
+  {
+    "id": "movies_0331",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film follows a young photographer meeting his girlfriend’s family for the first time?",
+    "answers": [
+      "The Invitation",
+      "Nope",
+      "Us",
+      "Get Out"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Jordan Peele directed the social thriller."
+  },
+  {
+    "id": "movies_0332",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film features a group of people trapped in a supermarket by a mysterious fog?",
+    "answers": [
+      "The Happening",
+      "The Mist",
+      "The Fog",
+      "The Village"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "It is adapted from a Stephen King novella."
+  },
+  {
+    "id": "movies_0333",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series features a superhero team called the Seven?",
+    "answers": [
+      "The Umbrella Academy",
+      "Invincible",
+      "Watchmen",
+      "The Boys"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Seven are managed by the fictional corporation Vought International."
+  },
+  {
+    "id": "movies_0334",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is Maverick’s first name in Top Gun?",
+    "answers": [
+      "Nick",
+      "Tom",
+      "Bradley",
+      "Pete"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Tom Cruise plays Pete Mitchell, whose naval aviator call sign is Maverick."
+  },
+  {
+    "id": "movies_0335",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which actor plays Elizabeth Swann in the Pirates of the Caribbean films?",
+    "answers": [
+      "Keira Knightley",
+      "Natalie Portman",
+      "Penélope Cruz",
+      "Orlando Bloom"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Knightley first played Elizabeth Swann in The Curse of the Black Pearl in 2003."
+  },
+  {
+    "id": "movies_0336",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Who created and stars in the British comedy-drama Fleabag?",
+    "answers": [
+      "Olivia Colman",
+      "Aisling Bea",
+      "Sharon Horgan",
+      "Phoebe Waller-Bridge"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The series grew out of Waller-Bridge’s one-woman stage show."
+  },
+  {
+    "id": "movies_0337",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which series follows the legendary Norse warrior Ragnar Lothbrok?",
+    "answers": [
+      "The Last Kingdom",
+      "Vikings",
+      "Marco Polo",
+      "Black Sails"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Travis Fimmel plays Ragnar in the historical drama."
+  },
+  {
+    "id": "movies_0338",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What is the name for a short scene shown after the end credits?",
+    "answers": [
+      "Cold open",
+      "Flashback",
+      "Post-credits scene",
+      "Montage"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Such scenes often tease a sequel or add a final joke."
+  },
+  {
+    "id": "movies_0339",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "What does a Foley artist create for a movie?",
+    "answers": [
+      "Costumes",
+      "Everyday sound effects",
+      "Lighting plans",
+      "Subtitles"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Foley artists recreate sounds such as footsteps and rustling clothes in a studio."
+  },
+  {
+    "id": "movies_0340",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film was the first feature-length movie made entirely with computer-generated animation?",
+    "answers": [
+      "Toy Story",
+      "Shrek",
+      "The Lion King",
+      "Finding Nemo"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Pixar's 1995 film was a milestone in computer animation."
+  },
+  {
+    "id": "movies_0341",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film became the first non-English-language movie to win the Best Picture Oscar?",
+    "answers": [
+      "Amélie",
+      "Roma",
+      "Parasite",
+      "Crouching Tiger, Hidden Dragon"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bong Joon-ho's South Korean film won the award in 2020."
+  },
+  {
+    "id": "movies_0342",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which series features a mysterious town called Winden?",
+    "answers": [
+      "Twin Peaks",
+      "Dark",
+      "The OA",
+      "Stranger Things"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The German series explores time travel and family connections."
+  },
+  {
+    "id": "movies_0343",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Who directed the first two Harry Potter films?",
+    "answers": [
+      "David Yates",
+      "Alfonso Cuarón",
+      "Peter Jackson",
+      "Chris Columbus"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Columbus also directed Home Alone and Mrs. Doubtfire."
+  },
+  {
+    "id": "movies_0344",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which director made the animated films Spirited Away and Princess Mononoke?",
+    "answers": [
+      "Hayao Miyazaki",
+      "John Lasseter",
+      "Isao Takahata",
+      "Makoto Shinkai"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Miyazaki co-founded the Japanese animation studio Studio Ghibli."
+  },
+  {
+    "id": "movies_0345",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor provided the original English voice of Darth Vader in Star Wars?",
+    "answers": [
+      "Mark Hamill",
+      "Alec Guinness",
+      "James Earl Jones",
+      "David Prowse"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "David Prowse wore the costume while Jones supplied the character's voice."
+  },
+  {
+    "id": "movies_0346",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which series features a character named Omar Little?",
+    "answers": [
+      "The Shield",
+      "The Wire",
+      "Snowfall",
+      "The Sopranos"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Omar is a recurring figure in the show's depiction of Baltimore."
+  },
+  {
+    "id": "movies_0347",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor was originally cast as Marty McFly in Back to the Future before Michael J. Fox took over?",
+    "answers": [
+      "Corey Feldman",
+      "Tom Cruise",
+      "Eric Stoltz",
+      "Matthew Broderick"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Several weeks of filming took place before the role was recast."
+  },
+  {
+    "id": "movies_0348",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor played the T-1000 in Terminator 2: Judgment Day?",
+    "answers": [
+      "Robert Patrick",
+      "Arnold Schwarzenegger",
+      "Michael Biehn",
+      "Edward Furlong"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The liquid-metal character was created using a mixture of digital and practical effects."
+  },
+  {
+    "id": "movies_0349",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor played the original Dumbledore in the first two Harry Potter films?",
+    "answers": [
+      "Ian McKellen",
+      "Michael Gambon",
+      "Alan Rickman",
+      "Richard Harris"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Michael Gambon took over the role after Harris died."
+  },
+  {
+    "id": "movies_0350",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor voices the dragon Smaug in The Hobbit trilogy?",
+    "answers": [
+      "Martin Freeman",
+      "Orlando Bloom",
+      "Andy Serkis",
+      "Benedict Cumberbatch"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Cumberbatch also performed motion capture for the dragon."
+  },
+  {
+    "id": "movies_0351",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays Gollum in Peter Jackson's The Lord of the Rings trilogy?",
+    "answers": [
+      "Martin Freeman",
+      "Sean Astin",
+      "Elijah Wood",
+      "Andy Serkis"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "His performance was used as the basis for the digital character."
+  },
+  {
+    "id": "movies_0352",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays the young version of Vito Corleone in The Godfather Part II?",
+    "answers": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Robert Duvall",
+      "James Caan"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "De Niro won an Oscar for the role, as Marlon Brando had for the older Vito."
+  },
+  {
+    "id": "movies_0353",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actress played both the bride in Kill Bill and Mia Wallace in Pulp Fiction?",
+    "answers": [
+      "Lucy Liu",
+      "Daryl Hannah",
+      "Bridget Fonda",
+      "Uma Thurman"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Both roles were directed by Quentin Tarantino."
+  },
+  {
+    "id": "movies_0354",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor played the villain Hans Gruber in Die Hard?",
+    "answers": [
+      "Gary Oldman",
+      "Jeremy Irons",
+      "Alan Rickman",
+      "Sean Bean"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The film was Rickman's first major feature-film role."
+  },
+  {
+    "id": "movies_0355",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor played the villain in No Country for Old Men?",
+    "answers": [
+      "Benicio del Toro",
+      "Antonio Banderas",
+      "Javier Bardem",
+      "Josh Brolin"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bardem won an Oscar for portraying Anton Chigurh."
+  },
+  {
+    "id": "movies_0356",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Who plays Captain Hector Barbossa in the Pirates of the Caribbean films?",
+    "answers": [
+      "Bill Nighy",
+      "Ian McShane",
+      "Jonathan Pryce",
+      "Geoffrey Rush"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Geoffrey Rush won an Academy Award for his performance in the 1996 film Shine."
+  },
+  {
+    "id": "movies_0357",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actress plays the title role in the 2001 film Amélie?",
+    "answers": [
+      "Juliette Binoche",
+      "Audrey Tautou",
+      "Marion Cotillard",
+      "Eva Green"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The character secretly tries to improve the lives of people around her."
+  },
+  {
+    "id": "movies_0358",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "What is the name of the law firm co-founded by Howard Hamlin’s father and Chuck McGill in Better Call Saul?",
+    "answers": [
+      "Davis & Main",
+      "Schweikart & Cokely",
+      "Wexler & McGill",
+      "Hamlin, Hamlin & McGill"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The firm is commonly referred to as HHM throughout the series."
+  },
+  {
+    "id": "movies_0359",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays Elton John in Rocketman?",
+    "answers": [
+      "Taron Egerton",
+      "Daniel Radcliffe",
+      "Rami Malek",
+      "Jamie Bell"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Egerton performed the songs himself for the musical film."
+  },
+  {
+    "id": "movies_0360",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor played Johnny Cash in Walk the Line?",
+    "answers": [
+      "Val Kilmer",
+      "Bradley Cooper",
+      "Joaquin Phoenix",
+      "Jeff Bridges"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Reese Witherspoon won an Oscar for playing June Carter Cash."
+  },
+  {
+    "id": "movies_0361",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film won Best Picture at the Oscars after a mistaken announcement for La La Land?",
+    "answers": [
+      "Arrival",
+      "Manchester by the Sea",
+      "Lion",
+      "Moonlight"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The wrong envelope was handed to the presenters at the 2017 ceremony."
+  },
+  {
+    "id": "movies_0362",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film won Best Picture at the Academy Awards ceremony held in 2004?",
+    "answers": [
+      "The Lord of the Rings: The Return of the King",
+      "Master and Commander: The Far Side of the World",
+      "Lost in Translation",
+      "Mystic River"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The film won all eleven Oscars for which it was nominated."
+  },
+  {
+    "id": "movies_0363",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which animated film was the first to receive a Best Picture Oscar nomination?",
+    "answers": [
+      "The Lion King",
+      "Beauty and the Beast",
+      "Toy Story",
+      "Shrek"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The 1991 film was nominated before a separate animated feature category existed."
+  },
+  {
+    "id": "movies_0364",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film won the first Oscar for Best Animated Feature?",
+    "answers": [
+      "Shrek",
+      "Monsters, Inc.",
+      "Jimmy Neutron: Boy Genius",
+      "Toy Story"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The award was first presented in 2002."
+  },
+  {
+    "id": "movies_0365",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which film uses the fictional language Na’vi?",
+    "answers": [
+      "Dune",
+      "Avatar",
+      "Star Trek",
+      "The Fifth Element"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Linguist Paul Frommer developed Na’vi for the inhabitants of Pandora."
+  },
+  {
+    "id": "movies_0366",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which fictional Star Trek language did Marc Okrand develop into a fully structured language?",
+    "answers": [
+      "Dothraki",
+      "Klingon",
+      "Elvish",
+      "Na'vi"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Klingon has its own vocabulary and grammar."
+  },
+  {
+    "id": "movies_0367",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which country produced the original version of the TV series The Office?",
+    "answers": [
+      "United States",
+      "United Kingdom",
+      "Australia",
+      "Canada"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Ricky Gervais and Stephen Merchant created the original British series."
+  },
+  {
+    "id": "movies_0368",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which country produced the original series that inspired the US show Homeland?",
+    "answers": [
+      "Israel",
+      "France",
+      "Canada",
+      "United Kingdom"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Israeli series is known in English as Prisoners of War."
+  },
+  {
+    "id": "movies_0369",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "In House of the Dragon, what is the name of Rhaenyra Targaryen’s dragon?",
+    "answers": [
+      "Caraxes",
+      "Vhagar",
+      "Meleys",
+      "Syrax"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Syrax is named after a goddess of Old Valyria."
+  },
+  {
+    "id": "movies_0370",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which TV series was adapted from the novels by Andrzej Sapkowski?",
+    "answers": [
+      "The Wheel of Time",
+      "The Witcher",
+      "Game of Thrones",
+      "Shadow and Bone"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The books were originally written in Polish."
+  },
+  {
+    "id": "movies_0371",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which author wrote the novel that inspired Blade Runner?",
+    "answers": [
+      "Arthur C. Clarke",
+      "Isaac Asimov",
+      "Frank Herbert",
+      "Philip K. Dick"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The novel is titled Do Androids Dream of Electric Sheep?"
+  },
+  {
+    "id": "movies_0372",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which author wrote the book that inspired Jurassic Park?",
+    "answers": [
+      "Stephen King",
+      "Michael Crichton",
+      "Dan Brown",
+      "John Grisham"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Crichton's novel explores the dangers of commercialised genetic engineering."
+  },
+  {
+    "id": "movies_0373",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which author wrote the novella that inspired The Shawshank Redemption?",
+    "answers": [
+      "Michael Crichton",
+      "Tom Clancy",
+      "Stephen King",
+      "John Grisham"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The novella is called Rita Hayworth and Shawshank Redemption."
+  },
+  {
+    "id": "movies_0374",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which author wrote the novel behind the film The Princess Bride?",
+    "answers": [
+      "Neil Gaiman",
+      "J. R. R. Tolkien",
+      "William Goldman",
+      "Roald Dahl"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Goldman also wrote the screenplay for the adaptation."
+  },
+  {
+    "id": "movies_0375",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film was adapted from a novel by Chuck Palahniuk?",
+    "answers": [
+      "Trainspotting",
+      "Fight Club",
+      "American Psycho",
+      "The Beach"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "David Fincher directed the adaptation."
+  },
+  {
+    "id": "movies_0376",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film was inspired by the Japanese movie Seven Samurai?",
+    "answers": [
+      "The Magnificent Seven",
+      "True Grit",
+      "High Noon",
+      "The Good, the Bad and the Ugly"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The Western relocates the story of hired defenders to a Mexican village."
+  },
+  {
+    "id": "movies_0377",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Who plays Davy Jones in Pirates of the Caribbean: Dead Man’s Chest?",
+    "answers": [
+      "Bill Nighy",
+      "Geoffrey Rush",
+      "Ian McShane",
+      "Stellan Skarsgård"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Bill Nighy’s performance was used to create the character’s digitally animated face."
+  },
+  {
+    "id": "movies_0378",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which director made the original Japanese film Rashomon?",
+    "answers": [
+      "Akira Kurosawa",
+      "Hayao Miyazaki",
+      "Bong Joon-ho",
+      "Ang Lee"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The film is famous for telling the same event through conflicting accounts."
+  },
+  {
+    "id": "movies_0379",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film features the fictional town of Bedford Falls?",
+    "answers": [
+      "Miracle on 34th Street",
+      "Holiday Inn",
+      "White Christmas",
+      "It's a Wonderful Life"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "George Bailey's life is closely tied to the town and its residents."
+  },
+  {
+    "id": "movies_0380",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film features a character named Holly Golightly?",
+    "answers": [
+      "Breakfast at Tiffany's",
+      "Funny Face",
+      "Sabrina",
+      "Roman Holiday"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Audrey Hepburn plays the character in the adaptation of Truman Capote's novella."
+  },
+  {
+    "id": "movies_0381",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "What is the name of the high school in The Vampire Diaries?",
+    "answers": [
+      "Beacon Hills High School",
+      "Sunnydale High School",
+      "Mystic Falls High School",
+      "Riverdale High School"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The series takes place in the fictional Virginia town of Mystic Falls."
+  },
+  {
+    "id": "movies_0382",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays King Théoden of Rohan in Peter Jackson’s Lord of the Rings films?",
+    "answers": [
+      "John Rhys-Davies",
+      "David Wenham",
+      "Sean Bean",
+      "Bernard Hill"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "Bernard Hill also played Captain Edward Smith in James Cameron’s Titanic."
+  },
+  {
+    "id": "movies_0383",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Who plays Homelander in The Boys?",
+    "answers": [
+      "Karl Urban",
+      "Chace Crawford",
+      "Antony Starr",
+      "Jensen Ackles"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Antony Starr also played the lead character in the television series Banshee."
+  },
+  {
+    "id": "movies_0384",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which director made the film The Grand Budapest Hotel?",
+    "answers": [
+      "Tim Burton",
+      "Wes Anderson",
+      "Christopher Nolan",
+      "David Fincher"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "The film uses different screen aspect ratios for different periods in the story."
+  },
+  {
+    "id": "movies_0385",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which director made the 2019 South Korean film Parasite?",
+    "answers": [
+      "James Wan",
+      "Park Chan-wook",
+      "Bong Joon-ho",
+      "Ang Lee"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The film contrasts two families living very different lives in Seoul."
+  },
+  {
+    "id": "movies_0386",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film is famous for a shower scene scored with sharp string sounds?",
+    "answers": [
+      "Vertigo",
+      "The Birds",
+      "Psycho",
+      "Rear Window"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Bernard Herrmann composed the score for Alfred Hitchcock's film."
+  },
+  {
+    "id": "movies_0387",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which film follows a photographer who watches his neighbours from his apartment?",
+    "answers": [
+      "Vertigo",
+      "North by Northwest",
+      "Rear Window",
+      "Psycho"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The entire mystery unfolds largely from the photographer's limited viewpoint."
+  },
+  {
+    "id": "movies_0388",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays the main character in the original 1968 Planet of the Apes?",
+    "answers": [
+      "Charlton Heston",
+      "Paul Newman",
+      "Kirk Douglas",
+      "Steve McQueen"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "His character Taylor is an astronaut on an unfamiliar planet."
+  },
+  {
+    "id": "movies_0389",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays the title character in the 1980 film The Elephant Man?",
+    "answers": [
+      "Anthony Hopkins",
+      "Gary Oldman",
+      "John Hurt",
+      "Daniel Day-Lewis"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The film is based on the life of Joseph Merrick, called John in the film."
+  },
+  {
+    "id": "movies_0390",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays the character Pablo Escobar in the first two seasons of Narcos?",
+    "answers": [
+      "Pedro Pascal",
+      "Boyd Holbrook",
+      "Wagner Moura",
+      "Diego Luna"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Wagner Moura is a Brazilian actor who learned Spanish for the role."
+  },
+  {
+    "id": "movies_0391",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "What is the name of Arya Stark’s sword in Game of Thrones?",
+    "answers": [
+      "Ice",
+      "Needle",
+      "Oathkeeper",
+      "Longclaw"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Jon Snow gives Arya the sword before leaving Winterfell to join the Night’s Watch."
+  },
+  {
+    "id": "movies_0392",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actress plays the lead role in the 2003 film Lost in Translation alongside Bill Murray?",
+    "answers": [
+      "Keira Knightley",
+      "Kirsten Dunst",
+      "Scarlett Johansson",
+      "Natalie Portman"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The two central characters meet in a hotel in Tokyo."
+  },
+  {
+    "id": "movies_0393",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Who plays Valery Legasov in the 2019 miniseries Chernobyl?",
+    "answers": [
+      "Stellan Skarsgård",
+      "Emily Watson",
+      "Paul Ritter",
+      "Jared Harris"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The miniseries dramatizes the 1986 nuclear disaster and its aftermath."
+  },
+  {
+    "id": "movies_0394",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "What is the name of the fictional band’s guitarist played by Christopher Guest in This Is Spinal Tap?",
+    "answers": [
+      "David St. Hubbins",
+      "Nigel Tufnel",
+      "Derek Smalls",
+      "Ian Faith"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Guest co-wrote the mockumentary with its other principal performers and director Rob Reiner."
+  },
+  {
+    "id": "movies_0395",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "What is the abbreviation for the original Redwood charter in Sons of Anarchy?",
+    "answers": [
+      "SAMCRO",
+      "Mayans MC",
+      "The Lost MC",
+      "The Vagos"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "SAMCRO stands for Sons of Anarchy Motorcycle Club, Redwood Original, the charter at the centre of the series."
+  },
+  {
+    "id": "movies_0396",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays Agent Hobbs in the Fast & Furious films?",
+    "answers": [
+      "Dwayne Johnson",
+      "Jason Statham",
+      "Tyrese Gibson",
+      "John Cena"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Luke Hobbs first appears in Fast Five, released in 2011."
+  },
+  {
+    "id": "movies_0397",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Who plays Rick O’Connell in The Mummy (1999)?",
+    "answers": [
+      "Brendan Fraser",
+      "Hugh Jackman",
+      "Nicolas Cage",
+      "Russell Crowe"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Brendan Fraser returned as Rick O’Connell in The Mummy Returns."
+  },
+  {
+    "id": "movies_0398",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which series features a fictional company called Pied Piper?",
+    "answers": [
+      "Mr. Robot",
+      "The IT Crowd",
+      "Mythic Quest",
+      "Silicon Valley"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The comedy follows a technology startup developing compression software."
+  },
+  {
+    "id": "movies_0399",
+    "category": "movies-tv",
+    "difficulty": "medium",
+    "question": "Which 1999 science-fiction film popularised the visual effect known as bullet time?",
+    "answers": [
+      "The Matrix",
+      "The Thirteenth Floor",
+      "Dark City",
+      "Equilibrium"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "The effect uses multiple camera viewpoints to create the impression of moving around a moment slowed in time."
+  },
+  {
+    "id": "movies_0400",
+    "category": "movies-tv",
+    "difficulty": "hard",
+    "question": "Which actor plays Jack Reacher in the television series Reacher, which premiered in 2022?",
+    "answers": [
+      "Tom Cruise",
+      "Jon Bernthal",
+      "Alan Ritchson",
+      "Chris Hemsworth"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The series is adapted from Lee Child’s Jack Reacher novels."
+  }
+]
