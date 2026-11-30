@@ -171,8 +171,9 @@ function CardBack({small=false}:{small?:boolean}){
 type RoomSession={code:string;playerId:string;token:string;hostId:string};
 type ApiReply={code:string;playerId:string;token:string;state:State};
 const SESSION_KEY='kippix.bus-driver-room';
+const API_BASE_URL=(import.meta.env.VITE_API_URL??'').replace(/\/$/,'');
 async function api<T>(path:string,token?:string,body?:unknown):Promise<T>{
- const response=await fetch(`/api/rooms${path}`,{method:body===undefined?'GET':'POST',headers:{'content-type':'application/json',...(token?{authorization:`Bearer ${token}`}:{})},...(body===undefined?{}:{body:JSON.stringify(body)})});
+ const response=await fetch(`${API_BASE_URL}/api/rooms${path}`,{method:body===undefined?'GET':'POST',headers:{'content-type':'application/json',...(token?{authorization:`Bearer ${token}`}:{})},...(body===undefined?{}:{body:JSON.stringify(body)})});
  const value=await response.json();
  if(!response.ok)throw new Error(value.error??'The room request failed.');
  return value as T;

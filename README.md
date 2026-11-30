@@ -25,6 +25,11 @@ For separate processes, use `npm run server` and `npm run dev:web` in two termin
 ## Deploy
 `dist/` is static (relative base path) and can be uploaded to a static host.
 
+### Bus Driver online backend
+The Bus Driver client can use a separately hosted API by setting `VITE_API_URL` to the API origin when building the frontend (for example, `https://your-api.example`). Set `FRONTEND_ORIGIN` on the API service to the exact public frontend origin (for example, `https://your-site.vercel.app`). The API listens on the platform-provided `PORT` and can be started with `npm start`.
+
+Set `REDIS_URL` on the backend to enable shared room storage. Rooms expire after four hours. Without `REDIS_URL`, local development uses in-memory storage, and room state is lost when the server restarts. Never expose Redis credentials in `VITE_*` frontend variables.
+
 ## Structure
 `src/games/cheers/`, `src/games/ravit/`, `src/games/higher-lower/`, `src/games/case-opening/`, and `src/games/party-trivia/` keep each game's logic, tests, and UI separate. Party Trivia's JSON question banks are in `src/games/party-trivia/questions/`. `src/games/bus-driver/` contains Bus Driver's local game UI; its rules are shared from `shared/busGame.mjs`.
 
