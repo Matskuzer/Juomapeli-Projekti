@@ -2,16 +2,11 @@ import {useEffect, useMemo, useState} from 'react';
 import {ArrowLeft, BusFront, CircleHelp, Volume2, VolumeX} from 'lucide-react';
 import {Btn} from '../../components/ui';
 import type {Player as SetupPlayer} from '../cheers/cheersTypes';
-import {
- advanceAutoPyramid,createRoom,finishChallenge,publicState,respondToPyramid,restartRoom,setReady,startGame,
- submitChallengeGuess,submitGuess,updateSettings as updateRoomSettings,
-} from '../../../shared/busGame.mjs';
-import type {Room} from '../../../shared/busGame.mjs';
 
 type Language='en'|'fi';
 type Card={id:string;rank:string;suit:string};
 type Guess={guess:string;card:Card;correct:boolean};
-type Player={id:string;name:string;penalties:number;cardsRemaining:number;hand?:Card[];guesses?:Guess[]};
+type Player={id:string;name:string;ready:boolean;penalties:number;cardsRemaining:number;hand?:Card[];guesses?:Guess[]};
 type Settings={tieRule:'incorrect'|'retry';rowPoints:number[];challengeLength:number;guessPenalty:number;responseMode:'sequential'|'simultaneous';turnOrder:'forward'|'reverse';matchingRule:'one'|'all'};
 type Reveal={playerId:string;round:number;guess:string;card:Card;correct:boolean|null;retry:boolean};
 type State={
@@ -23,6 +18,7 @@ type State={
 };
 type Action=
  |{type:'settings';settings:Settings}
+ |{type:'ready';ready:boolean}
  |{type:'start'}
  |{type:'guess';guess:string}
  |{type:'pyramid';action:{type:'pass'}|{type:'play';cardId:string;targetId:string}}
@@ -41,10 +37,10 @@ const copy={
   responseMode:'How players answer the pyramid',sequential:'One player at a time',simultaneous:'Everyone at once',turnOrder:'Who answers first',forward:'In player order',reverse:'In reverse player order',
   rowPoints:'Pyramid points (bottom to top)',rowPointsHelp:'Points given when a matching card is played. Defaults are 1, 2, 3, 4, 5.',
   alcoholMode:'Penalties are points only. No alcohol is required; everyone may skip a penalty.',start:'Start game',
-  soloAllowed:'Play with 1–6 players. Pass the device to the active player for their turn. Cards are visible to everyone.',
+  soloAllowed:'Each player joins on their own phone. Only you can see the cards in your hand.',
   round:'Round',redBlack:'Red or black?',higherLower:'Higher or lower?',insideOutside:'Inside or outside?',suit:'Guess the suit',
   red:'Red',black:'Black',higher:'Higher',lower:'Lower',inside:'Inside',outside:'Outside',
-  yourTurn:"{name}'s turn",waitingTurn:'Waiting for',yourHand:"Players' cards",scoreboard:'Scoreboard',penalties:'Points',
+  yourTurn:"{name}'s turn",waitingTurn:'Waiting for',yourHand:'Your cards',scoreboard:'Scoreboard',penalties:'Points',
   correct:'Correct!',retry:'Same value! Guess again.',challengeMiss:'Wrong guess — the challenge restarts.',guess:'Guess',
   pyramid:'The pyramid',row:'Row',rowPenalty:'points',yourResponse:'{name} responds',matching:'Matching card in your hand',
   chooseCard:'Choose a matching card',target:'Give the points to',playCard:'Play card',pass:'Pass',
@@ -59,7 +55,7 @@ const copy={
   revealed:'Latest reveal',waitingPyramid:'Waiting for matching cards…',yourGuess:'Your guess',
   newDeckNote:'A fresh deck ({number}) was created after the previous deck ran out.',
   guessed:'guessed',rowLabel:['Bottom','Row 2','Row 3','Row 4','Top'],
-  stages:['Color','Higher / lower','Inside / outside','Suit'],privateHand:'All players’ cards are shown.',
+  stages:['Color','Higher / lower','Inside / outside','Suit'],privateHand:'Your hand is only visible on your phone.',
   gameRules:['Each player guesses four successive cards; a wrong guess adds one point.',
    'Aces are high. Equal higher/lower cards follow the selected retry rule; exact inside/outside boundaries count as outside.',
    'The pyramid is revealed bottom to top. Play a matching-rank card to assign that row’s points to another player.',
@@ -78,10 +74,10 @@ const copy={
   responseMode:'Miten pyramidiin vastataan',sequential:'Yksi pelaaja kerrallaan',simultaneous:'Kaikki yhtä aikaa',turnOrder:'Kuka vastaa ensin',forward:'Pelaajajärjestyksessä',reverse:'Käänteisessä järjestyksessä',
   rowPoints:'Pyramidin pisteet (alhaalta ylös)',rowPointsHelp:'Pisteet, jotka saa samanarvoisen kortin pelaamisesta. Oletus: 1, 2, 3, 4, 5.',
   alcoholMode:'Rangaistukset ovat vain pisteitä. Alkoholia ei tarvita, ja rangaistuksen voi aina ohittaa.',start:'Aloita peli',
-  soloAllowed:'Pelaa 1–6 pelaajalla. Anna laite vuorossa olevalle. Kaikkien kortit näkyvät.',
+  soloAllowed:'Jokainen liittyy omalla puhelimellaan. Vain sinä näet oman kätesi kortit.',
   round:'Kierros',redBlack:'Punainen vai musta?',higherLower:'Suurempi vai pienempi?',insideOutside:'Väliin vai ohi?',suit:'Arvaa maa',
   red:'Punainen',black:'Musta',higher:'Suurempi',lower:'Pienempi',inside:'Väliin',outside:'Ohi',
-  yourTurn:'{name} pelaa',waitingTurn:'Odotetaan pelaajaa',yourHand:'Pelaajien kortit',scoreboard:'Pistetilanne',penalties:'Pisteet',
+  yourTurn:'{name} pelaa',waitingTurn:'Odotetaan pelaajaa',yourHand:'Omat korttisi',scoreboard:'Pistetilanne',penalties:'Pisteet',
   correct:'Oikein!',retry:'Sama arvo! Haaste alkaa alusta.',challengeMiss:'Väärä arvaus — haaste alkaa alusta.',guess:'Arvaa',
   pyramid:'Pyramidi',row:'Rivi',rowPenalty:'pistettä',yourResponse:'{name} vastaa',matching:'Kädessäsi on samaa numeroa oleva kortti',
   chooseCard:'Valitse samaa numeroa oleva kortti',target:'Kenelle annat pisteet?',playCard:'Pelaa kortti',pass:'Ohita',
@@ -96,7 +92,7 @@ const copy={
   revealed:'Viimeisin paljastus',waitingPyramid:'Odotetaan samanarvoisia kortteja…',yourGuess:'Arvauksesi',
   newDeckNote:'Uusi pakka ({number}) sekoitettiin edellisen loputtua.',
   guessed:'arvasi',rowLabel:['Alin','Rivi 2','Rivi 3','Rivi 4','Ylin'],
-  stages:['Väri','Suurempi / pienempi','Väliin / ohi','Maa'],privateHand:'Kaikkien pelaajien kortit näkyvät.',
+  stages:['Väri','Suurempi / pienempi','Väliin / ohi','Maa'],privateHand:'Kätesi näkyy vain omassa puhelimessasi.',
   gameRules:['Jokainen arvaa neljä korttia peräkkäin; väärä arvaus lisää yhden pisteen.',
    'Ässä on suurin. Tasatut suurempi/pienempi-arvaukset noudattavat valittua sääntöä; väliin-rajat lasketaan ohi-arvaukseksi.',
    'Pyramidi käännetään alhaalta ylös. Pelaa samaa numeroa oleva kortti ja anna rivin pisteet toiselle.',
@@ -172,57 +168,41 @@ function CardBack({small=false}:{small?:boolean}){
  return <div className={`flip flex aspect-[5/7] ${small?'w-14 sm:w-16':'w-24 sm:w-32'} items-center justify-center rounded-xl border-2 border-cyan-200/70 bg-[repeating-linear-gradient(45deg,#083344,#083344_5px,#155e75_5px,#155e75_10px)] text-2xl text-cyan-100 shadow-xl`}>✦</div>;
 }
 
-function createLocalRoom(players:SetupPlayer[]):Room{
- const [host,...others]=players;
- const room=createRoom('LOCAL',host.id,host.name);
- room.players.push(...others.map(player=>({id:player.id,name:player.name,ready:false,penalties:0,hand:[],guesses:[]})));
- return room;
-}
-
-function activePlayerId(room:Room):string{
- if(room.status==='guessing')return room.players[room.playerIndex]?.id??room.hostId;
- if(room.status==='pyramid'){
-  const card=room.pyramid[room.pyramidIndex];
-  const order=room.settings.turnOrder==='reverse'?[...room.players].reverse():room.players;
-  const eligible=(player:Room['players'][number])=>player.hand.some(held=>held.rank===card?.rank);
-  const responder=room.settings.responseMode==='sequential'
-   ?order.slice(room.responseIndex).find(eligible)
-   :order.find(player=>!room.respondedPlayers.includes(player.id)&&eligible(player));
-  return responder?.id??room.hostId;
- }
- return room.status==='challenge'?room.busDriverId??room.hostId:room.hostId;
-}
-
-function localState(room:Room):State{
- const state=publicState(room,activePlayerId(room),new Set(room.players.map(player=>player.id))) as State;
- return {
-  ...state,
-  players:room.players.map((player,index)=>({...state.players[index],hand:player.hand,guesses:player.guesses})),
- };
+type RoomSession={code:string;playerId:string;token:string;hostId:string};
+type ApiReply={code:string;playerId:string;token:string;state:State};
+const SESSION_KEY='kippix.bus-driver-room';
+async function api<T>(path:string,token?:string,body?:unknown):Promise<T>{
+ const response=await fetch(`/api/rooms${path}`,{method:body===undefined?'GET':'POST',headers:{'content-type':'application/json',...(token?{authorization:`Bearer ${token}`}:{})},...(body===undefined?{}:{body:JSON.stringify(body)})});
+ const value=await response.json();
+ if(!response.ok)throw new Error(value.error??'The room request failed.');
+ return value as T;
 }
 
 export default function BusDriverGame({players:setupPlayers,onExit,active=true}:{players:SetupPlayer[];onExit:()=>void;active?:boolean}){
  const [language,setLanguage]=useState<Language>('en');
  const t=copy[language];
- const [room]=useState(()=>createLocalRoom(setupPlayers));
- const [state,setState]=useState(()=>localState(room));
+ const [session,setSession]=useState<RoomSession|null>(null);
+ const [state,setState]=useState<State|null>(null);
+ const [name,setName]=useState(setupPlayers[0]?.name??'');
+ const [roomCode,setRoomCode]=useState('');
  const [error,setError]=useState('');
  const [busy,setBusy]=useState(false);
  const [showRules,setShowRules]=useState(false);
  const [sound,setSound]=useState(false);
  const [selectedCard,setSelectedCard]=useState('');
  const [targetId,setTargetId]=useState('');
- const players=state.players;
- const gamePlayers=state.players;
- const currentPlayerId=activePlayerId(room);
- const me=gamePlayers.find(player=>player.id===currentPlayerId);
+ const players=state?.players??[];
+ const gamePlayers=players;
+ const currentPlayerId=state?.currentPlayerId??state?.currentResponsePlayerId??state?.busDriverId??session?.playerId??'';
+ const isHost=session?.playerId===state?.hostId;
+ const me=gamePlayers.find(player=>player.id===session?.playerId);
  const myTurn=Boolean(
-  (state.status==='guessing'&&state.currentPlayerId===currentPlayerId)||
-  (state.status==='pyramid'&&state.canRespond)||
-  (state.status==='challenge'&&state.busDriverId===currentPlayerId)
+  (state?.status==='guessing'&&state.currentPlayerId===session?.playerId)||
+  (state?.status==='pyramid'&&state.canRespond)||
+  (state?.status==='challenge'&&state.busDriverId===session?.playerId)
  );
  const title=useMemo(()=>state?.status==='guessing'?roundTitle(state.round,language):state?.status==='pyramid'?t.pyramid:state?.status==='challenge'?t.challenge:state?.status==='over'?t.gameOver:t.lobby,[state?.status,state?.round,language,t]);
- const visibleHand=me?.hand??[];
+ const visibleHand=players.find(player=>player.id===session?.playerId)?.hand??[];
  const matchingCards=state?.status==='pyramid'&&state.pyramid[state.pyramidIndex]
   ? visibleHand.filter(card=>card.rank===state?.pyramid[state.pyramidIndex]?.rank):[];
  const options=state?.status==='challenge'
@@ -243,38 +223,54 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
  }
 
  useEffect(()=>{
-  if(!active||!state.autoAdvancing)return;
-  const timer=window.setInterval(()=>{
-   if(advanceAutoPyramid(room)){setState(localState(room));setError('');}
-  },100);
-  return()=>window.clearInterval(timer);
- },[room,state.autoAdvancing,active]);
+  const saved=sessionStorage.getItem(SESSION_KEY);
+  if(!saved)return;
+  try{const restored=JSON.parse(saved) as RoomSession;setSession(restored);}
+  catch{sessionStorage.removeItem(SESSION_KEY);}
+ },[]);
 
- function act(action:Action){
+ useEffect(()=>{
+  if(!session||!active)return;
+  let cancelled=false;
+  const refresh=async()=>{
+   try{const result=await api<{state:State}>(`/${session.code}`,session.token);if(!cancelled)setState(result.state);}
+   catch(reason){if(!cancelled)setError(reason instanceof Error?localizeError(reason.message,language):t.error);}
+  };
+  void refresh();
+  const timer=window.setInterval(()=>void refresh(),1000);
+  return()=>{cancelled=true;window.clearInterval(timer);};
+ },[session,active,language,t.error]);
+
+ async function enterRoom(mode:'create'|'join'){
   setBusy(true);setError('');
   try{
-   const actorId=activePlayerId(room);
-   switch(action.type){
-    case 'settings':updateRoomSettings(room,room.hostId,action.settings);break;
-    case 'start':room.players.forEach(player=>setReady(room,player.id,true));startGame(room,room.hostId);break;
-    case 'guess':submitGuess(room,actorId,action.guess);break;
-    case 'pyramid':respondToPyramid(room,actorId,action.action);break;
-    case 'challenge':submitChallengeGuess(room,actorId,action.guess);break;
-    case 'end':finishChallenge(room,room.hostId);break;
-    case 'restart':restartRoom(room,room.hostId);break;
-   }
-   setState(localState(room));setSelectedCard('');setTargetId('');playClick();
+   const result=mode==='create'
+    ?await api<ApiReply>('',undefined,{name})
+    :await api<ApiReply>(`/${roomCode.trim().toUpperCase()}`,undefined,{name});
+   const next:RoomSession={code:result.code,playerId:result.playerId,token:result.token,hostId:result.state.hostId};
+   sessionStorage.setItem(SESSION_KEY,JSON.stringify(next));setSession(next);setState(result.state);
+  }catch(reason){setError(reason instanceof Error?localizeError(reason.message,language):t.error);}
+  finally{setBusy(false);}
+ }
+
+ async function act(action:Action){
+  setBusy(true);setError('');
+  try{
+   if(!session)throw new Error('Join a room first.');
+   const result=await api<{state:State}>(`/${session.code}/actions`,session.token,action);
+   setState(result.state);setSelectedCard('');setTargetId('');playClick();
   }catch(reason){setError(reason instanceof Error?localizeError(reason.message,language):t.error);}
   finally{setBusy(false);}
  }
 
  function updateSettings(patch:Partial<Settings>){
-  if(!state)return;
+  if(!state||session?.playerId!==state.hostId)return;
   void act({type:'settings',settings:{...state.settings,...patch}});
  }
 
  function leave(){
-  if(state.status!=='lobby'&&state.status!=='over'&&!window.confirm(t.confirmLeave))return;
+  if(state&&state.status!=='lobby'&&state.status!=='over'&&!window.confirm(t.confirmLeave))return;
+  sessionStorage.removeItem(SESSION_KEY);setSession(null);setState(null);
   onExit();
  }
 
@@ -285,12 +281,21 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
   return `${suitName(value,language)} ${value}`;
  };
 
- const activeCard=state.status==='pyramid'?state.pyramid[state.pyramidIndex]:null;
+ const activeCard=state?.status==='pyramid'?state.pyramid[state.pyramidIndex]:null;
  const currentPlayer=gamePlayers.find(player=>player.id===currentPlayerId);
- const currentResponder=gamePlayers.find(player=>player.id===state.currentResponsePlayerId);
- const challengePlayer=gamePlayers.find(player=>player.id===state.busDriverId);
- const tiebreakCards=state.event?.type==='tiebreak'&&Array.isArray(state.event.cards)?state.event.cards as {playerId:string;card:Card}[]:[];
- const visibleReveal=state.lastReveal;
+ const currentResponder=gamePlayers.find(player=>player.id===state?.currentResponsePlayerId);
+ const challengePlayer=gamePlayers.find(player=>player.id===state?.busDriverId);
+ const tiebreakCards=state?.event?.type==='tiebreak'&&Array.isArray(state.event.cards)?state.event.cards as {playerId:string;card:Card}[]:[];
+ const visibleReveal=state?.lastReveal;
+
+ if(!session||!state)return <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center gap-4 p-5">
+  <header className="text-center"><p className="text-xs font-bold uppercase tracking-widest text-cyan-300">{t.title}</p><h1 className="mt-2 text-3xl font-black">{language==='fi'?'Pelaa omilla puhelimilla':'Play on your phones'}</h1><p className="mt-2 text-sm text-zinc-400">{language==='fi'?'Luo huone tai liity kaverin huoneeseen huonekoodilla.':'Create a room or join a friend with a room code.'}</p></header>
+  {error&&<p role="alert" className="rounded-xl border border-red-400/30 bg-red-500/10 p-3 text-sm text-red-200">{error}</p>}
+  <label className="space-y-1 text-sm"><span>{language==='fi'?'Pelaajan nimi':'Player name'}</span><input value={name} maxLength={24} onChange={event=>setName(event.target.value)} className="h-12 w-full rounded-xl bg-zinc-900 px-3" placeholder={language==='fi'?'Nimi':'Name'}/></label>
+  <Btn disabled={busy||!name.trim()} onClick={()=>void enterRoom('create')}>{language==='fi'?'Luo uusi huone':'Create room'}</Btn>
+  <div className="flex gap-2"><input aria-label={language==='fi'?'Huonekoodi':'Room code'} value={roomCode} maxLength={6} onChange={event=>setRoomCode(event.target.value.toUpperCase())} className="h-12 min-w-0 flex-1 rounded-xl bg-zinc-900 px-3 uppercase tracking-widest" placeholder={language==='fi'?'Huonekoodi':'Room code'}/><Btn disabled={busy||!name.trim()||roomCode.trim().length!==6} onClick={()=>void enterRoom('join')}>{language==='fi'?'Liity':'Join'}</Btn></div>
+  <button onClick={onExit} className="py-2 text-sm text-zinc-400">{language==='fi'?'Takaisin':'Back'}</button>
+ </main>;
 
  return <div className="mx-auto flex min-h-screen max-w-7xl flex-col gap-4 p-3 sm:p-5">
   <header className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/10 bg-black/20 p-3">
@@ -312,18 +317,20 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
 
   {state.status==='lobby'&&<main className="grid flex-1 gap-4 lg:grid-cols-[1fr_1fr]">
    <section className="space-y-4 rounded-3xl border border-white/10 bg-white/5 p-4 sm:p-6">
-    <div><p className="text-xs uppercase tracking-widest text-zinc-400">{t.lobby}</p><h2 className="text-2xl font-black">{t.players} ({players.length}/6)</h2></div>
+    <div><p className="text-xs uppercase tracking-widest text-zinc-400">{t.lobby}</p><h2 className="text-2xl font-black">{t.players} ({players.length}/6)</h2><p className="mt-2 text-sm text-zinc-400">{language==='fi'?'Huonekoodi':'Room code'}: <b className="select-all text-2xl tracking-[.2em] text-cyan-200">{state.code}</b></p></div>
     <ul className="space-y-2">{players.map((player,index)=><li key={player.id} className="flex items-center gap-3 rounded-xl bg-black/20 p-3">
-     <span className="grid size-8 shrink-0 place-items-center rounded-full bg-cyan-400/10 text-sm font-black text-cyan-200">{index+1}</span><b>{player.name}</b>
+     <span className="grid size-8 shrink-0 place-items-center rounded-full bg-cyan-400/10 text-sm font-black text-cyan-200">{index+1}</span><b className="flex-1">{player.name}{player.id===state.hostId?' · Host':''}</b><span className={`text-xs font-bold ${player.ready?'text-emerald-300':'text-zinc-500'}`}>{player.ready?(language==='fi'?'Valmis':'Ready'):(language==='fi'?'Odottaa':'Waiting')}</span>
     </li>)}</ul>
+    <p className="text-xs text-zinc-400">{language==='fi'?'Jokainen avaa pelin omalla puhelimellaan, kirjoittaa nimensä ja liittyy tällä koodilla.':'Each player opens the game on their phone, enters a name, and joins with this code.'}</p>
+    <Btn tone="ghost" disabled={busy} onClick={()=>act({type:'ready',ready:!players.find(player=>player.id===session?.playerId)?.ready})}>{players.find(player=>player.id===session?.playerId)?.ready?(language==='fi'?'Peru valmius':'Not ready'):(language==='fi'?'Olen valmis':'I am ready')}</Btn>
    </section>
    <section className="space-y-4 rounded-3xl border border-white/10 bg-white/5 p-4 sm:p-6">
     <div><h2 className="text-xl font-black">{t.settings}</h2><p className="mt-1 text-sm text-zinc-400">{t.settingsHint}</p></div>
      <fieldset className="space-y-3 rounded-2xl border border-cyan-300/15 bg-cyan-950/20 p-3">
       <legend className="px-1 text-sm font-bold text-cyan-100">{t.simpleSettings}</legend>
-      <SettingStepper label={t.guessPenalty} value={state.settings.guessPenalty} unit={t.pointsUnit} disabled={busy} decreaseLabel={t.decrease.replace('{setting}',t.guessPenalty)} increaseLabel={t.increase.replace('{setting}',t.guessPenalty)} onChange={value=>updateSettings({guessPenalty:value})}/>
+      <SettingStepper label={t.guessPenalty} value={state.settings.guessPenalty} unit={t.pointsUnit} disabled={busy||!isHost} decreaseLabel={t.decrease.replace('{setting}',t.guessPenalty)} increaseLabel={t.increase.replace('{setting}',t.guessPenalty)} onChange={value=>updateSettings({guessPenalty:value})}/>
       <div className="space-y-1">
-       <SettingStepper label={t.challengeLength} value={state.settings.challengeLength} unit={t.challengeUnit} max={4} disabled={busy} decreaseLabel={t.decrease.replace('{setting}',t.challengeLength)} increaseLabel={t.increase.replace('{setting}',t.challengeLength)} onChange={value=>updateSettings({challengeLength:value})}/>
+       <SettingStepper label={t.challengeLength} value={state.settings.challengeLength} unit={t.challengeUnit} max={4} disabled={busy||!isHost} decreaseLabel={t.decrease.replace('{setting}',t.challengeLength)} increaseLabel={t.increase.replace('{setting}',t.challengeLength)} onChange={value=>updateSettings({challengeLength:value})}/>
        <p className="px-2 text-xs text-zinc-400">{t.challengeHelp}</p>
       </div>
      </fieldset>
@@ -333,32 +340,32 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
       </summary>
       <div className="space-y-4 border-t border-white/10 p-3">
        <label className="block space-y-1 text-sm"><span className="text-zinc-300">{t.tieRule}</span>
-        <select value={state.settings.tieRule} disabled={busy} onChange={event=>updateSettings({tieRule:event.target.value as Settings['tieRule']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
+        <select value={state.settings.tieRule} disabled={busy||!isHost} onChange={event=>updateSettings({tieRule:event.target.value as Settings['tieRule']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
          <option value="incorrect">{t.tieIncorrect}</option><option value="retry">{t.tieRetry}</option>
         </select>
        </label>
        <fieldset className="space-y-2"><legend className="mb-1 text-sm text-zinc-200">{t.rowPoints}</legend><p className="mb-2 text-xs text-zinc-400">{t.rowPointsHelp}</p>
-        {state.settings.rowPoints.map((points,index)=><SettingStepper key={index} label={t.rowLabel[index]} value={points} unit={t.pointsUnit} disabled={busy} decreaseLabel={t.decrease.replace('{setting}',t.rowLabel[index])} increaseLabel={t.increase.replace('{setting}',t.rowLabel[index])} onChange={value=>{const rowPoints=[...state.settings.rowPoints];rowPoints[index]=value;updateSettings({rowPoints});}}/>)}
+        {state.settings.rowPoints.map((points,index)=><SettingStepper key={index} label={t.rowLabel[index]} value={points} unit={t.pointsUnit} disabled={busy||!isHost} decreaseLabel={t.decrease.replace('{setting}',t.rowLabel[index])} increaseLabel={t.increase.replace('{setting}',t.rowLabel[index])} onChange={value=>{const rowPoints=[...state.settings.rowPoints];rowPoints[index]=value;updateSettings({rowPoints});}}/>)}
        </fieldset>
        <label className="block space-y-1 text-sm"><span className="text-zinc-300">{t.responseMode}</span>
-        <select value={state.settings.responseMode} disabled={busy} onChange={event=>updateSettings({responseMode:event.target.value as Settings['responseMode']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
+        <select value={state.settings.responseMode} disabled={busy||!isHost} onChange={event=>updateSettings({responseMode:event.target.value as Settings['responseMode']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
          <option value="sequential">{t.sequential}</option><option value="simultaneous">{t.simultaneous}</option>
         </select>
        </label>
        <label className="block space-y-1 text-sm"><span className="text-zinc-300">{t.matchingRule}</span>
-        <select value={state.settings.matchingRule} disabled={busy} onChange={event=>updateSettings({matchingRule:event.target.value as Settings['matchingRule']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
+        <select value={state.settings.matchingRule} disabled={busy||!isHost} onChange={event=>updateSettings({matchingRule:event.target.value as Settings['matchingRule']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
          <option value="one">{t.one}</option><option value="all">{t.all}</option>
         </select>
        </label>
        <label className="block space-y-1 text-sm"><span className="text-zinc-300">{t.turnOrder}</span>
-        <select value={state.settings.turnOrder} disabled={busy} onChange={event=>updateSettings({turnOrder:event.target.value as Settings['turnOrder']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
+        <select value={state.settings.turnOrder} disabled={busy||!isHost} onChange={event=>updateSettings({turnOrder:event.target.value as Settings['turnOrder']})} className="h-11 w-full rounded-xl border border-white/10 bg-zinc-900 px-3">
          <option value="forward">{t.forward}</option><option value="reverse">{t.reverse}</option>
         </select>
        </label>
       </div>
      </details>
      <p className="rounded-xl bg-emerald-500/10 p-3 text-sm text-emerald-200">{t.alcoholMode}</p>
-    <Btn disabled={busy||players.length<1} onClick={()=>act({type:'start'})}>{t.start}</Btn>
+    {isHost&&<Btn disabled={busy||players.length<1||players.some(player=>!player.ready)} onClick={()=>act({type:'start'})}>{t.start}</Btn>}
     <p className="text-center text-xs text-zinc-500">{t.soloAllowed}</p>
    </section>
   </main>}
@@ -420,13 +427,13 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
      })}</div>
      {state.event?.type==='challengeReveal'&&<p className="rounded-xl bg-black/20 p-3 text-sm">{Boolean(state.event.correct)?t.correct:t.challengeMiss}</p>}
      {myTurn?<div className="mx-auto grid max-w-lg grid-cols-2 gap-3">{options.map(option=><button key={option} disabled={busy} onClick={()=>void act({type:'challenge',guess:option})} className="min-h-14 rounded-2xl border border-rose-300/20 bg-rose-500/10 p-3 font-black hover:bg-rose-500/20 disabled:opacity-40">{optionLabel(option)}</button>)}</div>:<p className="text-zinc-400">{t.waitingTurn} {challengePlayer?.name}</p>}
-     <button disabled={busy} onClick={()=>act({type:'end'})} className="rounded-xl bg-red-500/15 px-4 py-2 text-sm font-bold text-red-200">{t.endChallenge}</button>
+     {isHost&&<button disabled={busy} onClick={()=>act({type:'end'})} className="rounded-xl bg-red-500/15 px-4 py-2 text-sm font-bold text-red-200">{t.endChallenge}</button>}
     </section>}
 
     {state.status==='over'&&<section className="space-y-4 rounded-3xl border border-emerald-400/20 bg-emerald-950/30 p-6 text-center">
      <h2 className="text-3xl font-black text-emerald-200">{t.gameOver}</h2>
      <p className="text-xl">{state.challengeOutcome==='complete'?t.challengeWon:state.challengeOutcome==='ended'?t.challengeEnded:`${challengePlayer?.name} · ${t.busDriver}`}</p>
-     <Btn onClick={()=>act({type:'restart'})}>{t.restart}</Btn>
+     {isHost&&<Btn onClick={()=>act({type:'restart'})}>{t.restart}</Btn>}
     </section>}
 
    </main>

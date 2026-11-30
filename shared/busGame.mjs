@@ -213,9 +213,8 @@ export function publicState(room, viewerId, connectedIds = new Set()) {
     pyramidIndex: room.pyramidIndex,
     autoAdvancing: room.pyramidAutoAdvanceAt !== null,
     currentResponsePlayerId: room.status === 'pyramid' && room.settings.responseMode === 'sequential'
-      && responseOrder(room)[room.responseIndex]?.id === viewerId
-      && own.hand.some(held => held.rank === room.pyramid[room.pyramidIndex]?.rank)
-      ? viewerId : undefined,
+      ? responseOrder(room).slice(room.responseIndex).find(player => player.hand.some(held => held.rank === room.pyramid[room.pyramidIndex]?.rank))?.id
+      : undefined,
     canRespond: room.status === 'pyramid' && (room.settings.responseMode === 'simultaneous'
       ? !room.respondedPlayers.includes(viewerId) && own.hand.some(held => held.rank === room.pyramid[room.pyramidIndex]?.rank)
       : responseOrder(room)[room.responseIndex]?.id === viewerId
