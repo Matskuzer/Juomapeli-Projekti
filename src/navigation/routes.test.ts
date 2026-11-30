@@ -10,8 +10,8 @@ describe('browser routes', () => {
     expect(routeUrl({screen:'game',game:'trivia',run:0,triviaView:'setup'},'https://example.com/')).toBe('/?game=trivia&view=setup');
     expect(routeUrl({screen:'game',game:'trivia',run:0,triviaView:'play'},'https://example.com/')).toBe('/?game=trivia&view=play');
   });
-  it('reloads game links into setup without creating sessions', () => {
-    expect(initialRoute('https://example.com/?game=bus&view=game').screen).toBe('setup');
+  it('restores Bus Driver room links directly and reloads other game links into setup', () => {
+    expect(initialRoute('https://example.com/?game=bus&view=game').screen).toBe('game');
     expect(initialRoute('https://example.com/?game=trivia&view=play').triviaView).toBe('setup');
     expect(initialRoute('https://example.com/?game=unknown&view=game')).toEqual(HOME_ROUTE);
     expect(initialRoute('https://example.com/?view=privacy').screen).toBe('privacy');

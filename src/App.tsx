@@ -30,6 +30,11 @@ export default function App(){
   }
  },[route.screen,route.game,route.run]);
  const openGame=(game:Game)=>{
+  if(game==='bus'){
+   setSavedGames(current=>current.some(item=>item.game==='bus'&&item.run===0)?current:[...current,{game:'bus',run:0,players:[],kingMode:'cup'}]);
+   navigate({screen:'game',game:'bus',run:0});
+   return;
+  }
   if(game==='trivia'||game==='case'){
    setSavedGames(current=>current.some(item=>item.game===game&&item.run===0)?current:[...current,{game,run:0,players:[],kingMode:'cup'}]);
    navigate({screen:'game',game,run:0,triviaView:game==='trivia'?'setup':undefined});
@@ -55,7 +60,7 @@ export default function App(){
    return <div key={saved.game+'-'+saved.run} hidden={!active}>
     {saved.game==='trivia'?<PartyTriviaGame active={active} view={route.triviaView??'setup'} onStartSession={()=>navigate({screen:'game',game:'trivia',run:saved.run,triviaView:'play'})} onSetup={()=>navigate({screen:'game',game:'trivia',run:saved.run,triviaView:'setup'})} onExit={()=>navigate(HOME_ROUTE)}/>
     :saved.game==='case'?<CaseOpeningGame active={active} onExit={()=>backTo(HOME_ROUTE)}/>
-    :saved.game==='bus'?<BusDriverGame active={active} players={saved.players} onExit={exit}/>
+    :saved.game==='bus'?<BusDriverGame active={active} players={saved.players} onExit={()=>backTo(HOME_ROUTE)}/>
     :saved.game==='ravit'?<RavitGame active={active} players={saved.players} onExit={exit} onRestart={restart}/>
     :saved.game==='higher-lower'?<HigherLowerGame players={saved.players} onExit={exit} onRestart={restart}/>
     :<CheersGame active={active} players={saved.players} kingMode={saved.kingMode} shoutWord={saved.shoutWord} onExit={exit} onRestart={restart}/>}
