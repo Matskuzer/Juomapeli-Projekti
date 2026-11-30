@@ -4,7 +4,7 @@ import { createClient } from 'redis';
 import { setTimeout as delay } from 'node:timers/promises';
 import {
   addPlayer, advanceAutoPyramid, createRoom, finishChallenge, publicState, restartRoom, respondToPyramid,
-  setReady, startGame, submitChallengeGuess, submitGuess, updateSettings,
+  removePlayer, setReady, startGame, submitChallengeGuess, submitGuess, updateSettings,
 } from './shared/busGame.mjs';
 
 const rooms = new Map();
@@ -198,6 +198,11 @@ const server = createServer(async (request, response) => {
         advanceAutoPyramid(game);
         switch (body.type) {
           case 'ready': setReady(game, playerId, body.ready); break;
+          case 'kick':
+            removePlayer(game, playerId, body.targetPlayerId);
+            room.tokens.delete(body.targetPlayerId);
+            room.lastSeen.delete(body.targetPlayerId);
+            break;
           case 'settings': updateSettings(game, playerId, body.settings); break;
           case 'start': startGame(game, playerId, Math.random, max => randomInt(max)); break;
           case 'guess': submitGuess(game, playerId, body.guess); break;

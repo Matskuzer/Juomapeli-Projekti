@@ -39,6 +39,7 @@ export function createDeck(): Card[];
 export function shuffledDeck(random?: () => number, randomInt?: (max: number) => number): Card[];
 export function createRoom(code: string, hostId: string, hostName: string): Room;
 export function addPlayer(room: Room, id: string, name: string): void;
+export function removePlayer(room: Room, hostId: string, playerId: string): void;
 export function updateSettings(room: Room, playerId: string, settings: Room['settings']): void;
 export function setReady(room: Room, playerId: string, ready: boolean): void;
 export function startGame(room: Room, playerId: string, random?: () => number, randomInt?: (max: number) => number): void;

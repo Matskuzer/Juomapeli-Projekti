@@ -1,6 +1,6 @@
 import {describe,expect,it} from 'vitest';
 import {
- addPlayer,advanceAutoPyramid,createDeck,createRoom,publicState,RANKS,respondToPyramid,restartRoom,setReady,shuffledDeck,startGame,
+ addPlayer,advanceAutoPyramid,createDeck,createRoom,publicState,RANKS,removePlayer,respondToPyramid,restartRoom,setReady,shuffledDeck,startGame,
  submitChallengeGuess,submitGuess,
 } from '../../../shared/busGame.mjs';
 import type {Card,Room} from '../../../shared/busGame.mjs';
@@ -18,6 +18,16 @@ function cardsWithout(...excluded:string[]):Card[]{
 }
 
 describe('Bus Driver game rules',()=>{
+ it('lets the host remove another player from the lobby only',()=>{
+  const room=createRoom('ABC234','a','Ari');
+  addPlayer(room,'b','Bea');
+  removePlayer(room,'a','b');
+  expect(room.players.map(player=>player.id)).toEqual(['a']);
+  addPlayer(room,'b','Bea');
+  expect(()=>removePlayer(room,'b','a')).toThrow('Only the host can do that.');
+  room.status='guessing';
+  expect(()=>removePlayer(room,'a','b')).toThrow('Players can only be removed while the room is in the lobby.');
+ });
  it('creates a standard deck of 52 unique physical cards',()=>{
   const deck=createDeck();
   expect(deck).toHaveLength(52);

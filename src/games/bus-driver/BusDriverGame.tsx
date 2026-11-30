@@ -18,6 +18,7 @@ type State={
 };
 type Action=
  |{type:'settings';settings:Settings}
+ |{type:'kick';targetPlayerId:string}
  |{type:'ready';ready:boolean}
  |{type:'start'}
  |{type:'guess';guess:string}
@@ -224,10 +225,10 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
  }
 
  useEffect(()=>{
-  const saved=sessionStorage.getItem(SESSION_KEY);
+  const saved=localStorage.getItem(SESSION_KEY)??sessionStorage.getItem(SESSION_KEY);
   if(!saved)return;
-  try{const restored=JSON.parse(saved) as RoomSession;setSession(restored);}
-  catch{sessionStorage.removeItem(SESSION_KEY);}
+  try{const restored=JSON.parse(saved) as RoomSession;localStorage.setItem(SESSION_KEY,JSON.stringify(restored));sessionStorage.removeItem(SESSION_KEY);setSession(restored);}
+  catch{localStorage.removeItem(SESSION_KEY);sessionStorage.removeItem(SESSION_KEY);}
  },[]);
 
  useEffect(()=>{
@@ -235,7 +236,7 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
   let cancelled=false;
   const refresh=async()=>{
    try{const result=await api<{state:State}>(`/${session.code}`,session.token);if(!cancelled)setState(result.state);}
-   catch(reason){if(!cancelled)setError(reason instanceof Error?localizeError(reason.message,language):t.error);}
+   catch(reason){if(!cancelled){const message=reason instanceof Error?reason.message:'';if(message.includes('session is not valid')||message.includes('not part of this room')){localStorage.removeItem(SESSION_KEY);sessionStorage.removeItem(SESSION_KEY);setSession(null);setState(null);}setError(message?localizeError(message,language):t.error);}}
   };
   void refresh();
   const timer=window.setInterval(()=>void refresh(),1000);
@@ -249,7 +250,7 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
     ?await api<ApiReply>('',undefined,{name})
     :await api<ApiReply>(`/${roomCode.trim().toUpperCase()}`,undefined,{name});
    const next:RoomSession={code:result.code,playerId:result.playerId,token:result.token,hostId:result.state.hostId};
-   sessionStorage.setItem(SESSION_KEY,JSON.stringify(next));setSession(next);setState(result.state);
+   localStorage.setItem(SESSION_KEY,JSON.stringify(next));setSession(next);setState(result.state);
   }catch(reason){setError(reason instanceof Error?localizeError(reason.message,language):t.error);}
   finally{setBusy(false);}
  }
@@ -271,7 +272,7 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
 
  function leave(){
   if(state&&state.status!=='lobby'&&state.status!=='over'&&!window.confirm(t.confirmLeave))return;
-  sessionStorage.removeItem(SESSION_KEY);setSession(null);setState(null);
+  localStorage.removeItem(SESSION_KEY);sessionStorage.removeItem(SESSION_KEY);setSession(null);setState(null);
   onExit();
  }
 
@@ -290,11 +291,11 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
  const visibleReveal=state?.lastReveal;
 
  if(!session||!state)return <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center gap-4 p-5">
-  <header className="text-center"><p className="text-xs font-bold uppercase tracking-widest text-cyan-300">{t.title}</p><h1 className="mt-2 text-3xl font-black">{language==='fi'?'Pelaa omilla puhelimilla':'Play on your phones'}</h1><p className="mt-2 text-sm text-zinc-400">{language==='fi'?'Luo huone tai liity kaverin huoneeseen huonekoodilla.':'Create a room or join a friend with a room code.'}</p></header>
+  <header className="relative text-center"><button aria-label={t.language} onClick={()=>setLanguage(language==='en'?'fi':'en')} className="absolute right-0 top-0 rounded-xl border border-white/15 px-3 py-2 text-sm font-bold">{language==='en'?'EN':'FI'}</button><p className="text-xs font-bold uppercase tracking-widest text-cyan-300">{t.title}</p><h1 className="mt-2 text-3xl font-black">{language==='fi'?'Pelaa omilla puhelimilla':'Play on your phones'}</h1><p className="mt-2 text-sm text-zinc-400">{language==='fi'?'Luo huone tai liity kaverin huoneeseen huonekoodilla.':'Create a room or join a friend with a room code.'}</p></header>
   {error&&<p role="alert" className="rounded-xl border border-red-400/30 bg-red-500/10 p-3 text-sm text-red-200">{error}</p>}
-  <label className="space-y-1 text-sm"><span>{language==='fi'?'Pelaajan nimi':'Player name'}</span><input value={name} maxLength={24} onChange={event=>setName(event.target.value)} className="h-12 w-full rounded-xl bg-zinc-900 px-3" placeholder={language==='fi'?'Nimi':'Name'}/></label>
-  <Btn disabled={busy||!name.trim()} onClick={()=>void enterRoom('create')}>{language==='fi'?'Luo uusi huone':'Create room'}</Btn>
-  <div className="flex gap-2"><input aria-label={language==='fi'?'Huonekoodi':'Room code'} value={roomCode} maxLength={6} onChange={event=>setRoomCode(event.target.value.toUpperCase())} className="h-12 min-w-0 flex-1 rounded-xl bg-zinc-900 px-3 uppercase tracking-widest" placeholder={language==='fi'?'Huonekoodi':'Room code'}/><Btn disabled={busy||!name.trim()||roomCode.trim().length!==6} onClick={()=>void enterRoom('join')}>{language==='fi'?'Liity':'Join'}</Btn></div>
+  <label className="space-y-1 text-sm"><span>{language==='fi'?'Pelaajan nimi':'Player name'}</span><input value={name} maxLength={24} onChange={event=>setName(event.target.value)} className="h-12 w-full rounded-xl border border-white/20 bg-zinc-900 px-3 text-white placeholder:text-zinc-500 focus:border-cyan-300 focus:outline-none" placeholder={language==='fi'?'Nimi':'Name'}/></label>
+  <section className="space-y-3 rounded-2xl border border-white/10 bg-white/5 p-4"><h2 className="text-lg font-bold">{language==='fi'?'Luo huone':'Create a room'}</h2><Btn disabled={busy||!name.trim()} onClick={()=>void enterRoom('create')}>{language==='fi'?'Luo uusi huone':'Create room'}</Btn></section>
+  <section className="space-y-3 rounded-2xl border border-white/10 bg-white/5 p-4"><h2 className="text-lg font-bold">{language==='fi'?'Liity huoneeseen':'Join a room'}</h2><div className="flex gap-2"><input aria-label={language==='fi'?'Huonekoodi':'Room code'} value={roomCode} maxLength={6} onChange={event=>setRoomCode(event.target.value.toUpperCase())} className="h-12 min-w-0 flex-1 rounded-xl border border-white/25 bg-zinc-950 px-3 font-bold text-white uppercase tracking-widest placeholder:font-normal placeholder:text-zinc-400 focus:border-cyan-300 focus:outline-none" placeholder={language==='fi'?'Syötä 6-merkkinen koodi':'Enter 6-character code'}/><Btn disabled={busy||!name.trim()||roomCode.trim().length!==6} onClick={()=>void enterRoom('join')}>{language==='fi'?'Liity':'Join'}</Btn></div></section>
   <button onClick={onExit} className="py-2 text-sm text-zinc-400">{language==='fi'?'Takaisin':'Back'}</button>
  </main>;
 
@@ -321,6 +322,7 @@ export default function BusDriverGame({players:setupPlayers,onExit,active=true}:
     <div><p className="text-xs uppercase tracking-widest text-zinc-400">{t.lobby}</p><h2 className="text-2xl font-black">{t.players} ({players.length}/6)</h2><p className="mt-2 text-sm text-zinc-400">{language==='fi'?'Huonekoodi':'Room code'}: <b className="select-all text-2xl tracking-[.2em] text-cyan-200">{state.code}</b></p></div>
     <ul className="space-y-2">{players.map((player,index)=><li key={player.id} className="flex items-center gap-3 rounded-xl bg-black/20 p-3">
      <span className="grid size-8 shrink-0 place-items-center rounded-full bg-cyan-400/10 text-sm font-black text-cyan-200">{index+1}</span><b className="flex-1">{player.name}{player.id===state.hostId?' · Host':''}</b><span className={`text-xs font-bold ${player.ready?'text-emerald-300':'text-zinc-500'}`}>{player.ready?(language==='fi'?'Valmis':'Ready'):(language==='fi'?'Odottaa':'Waiting')}</span>
+     {isHost&&player.id!==state.hostId&&<button type="button" disabled={busy} onClick={()=>{if(window.confirm(language==='fi'?`Poistetaanko ${player.name} huoneesta?`:`Remove ${player.name} from the room?`))void act({type:'kick',targetPlayerId:player.id});}} className="rounded-lg border border-red-300/20 px-2.5 py-1.5 text-xs font-bold text-red-200 hover:bg-red-400/10 disabled:opacity-40">{language==='fi'?'Poista':'Remove'}</button>}
     </li>)}</ul>
     <p className="text-xs text-zinc-400">{language==='fi'?'Jokainen avaa pelin omalla puhelimellaan, kirjoittaa nimensä ja liittyy tällä koodilla.':'Each player opens the game on their phone, enters a name, and joins with this code.'}</p>
     <Btn tone="ghost" disabled={busy} onClick={()=>act({type:'ready',ready:!players.find(player=>player.id===session?.playerId)?.ready})}>{players.find(player=>player.id===session?.playerId)?.ready?(language==='fi'?'Peru valmius':'Not ready'):(language==='fi'?'Olen valmis':'I am ready')}</Btn>

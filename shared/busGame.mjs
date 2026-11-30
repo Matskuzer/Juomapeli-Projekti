@@ -58,6 +58,15 @@ export function addPlayer(room, id, name) {
   room.players.push({ id, name, ready: false, penalties: 0, hand: [], guesses: [] });
 }
 
+export function removePlayer(room, hostId, playerId) {
+  requireHost(room, hostId);
+  if (room.status !== 'lobby') throw new Error('Players can only be removed while the room is in the lobby.');
+  if (playerId === room.hostId) throw new Error('The host cannot be removed from the room.');
+  const index = room.players.findIndex(player => player.id === playerId);
+  if (index < 0) throw new Error('Player is not in this room.');
+  room.players.splice(index, 1);
+}
+
 export function updateSettings(room, playerId, settings) {
   requireHost(room, playerId);
   if (room.status !== 'lobby') throw new Error('Game settings can only be changed in the lobby.');
