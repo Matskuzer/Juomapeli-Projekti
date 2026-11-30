@@ -11,6 +11,7 @@ export interface HigherLowerState{
  deck:Card[];
  revealedCards:Card[];
  dealerIndex:number|null;
+ guesserIndex:number|null;
  round:number;
  currentCard:Card|null;
  phase:Phase;
@@ -29,14 +30,14 @@ export const isRankComplete=(cards:Card[],rank:Rank)=>cards.filter(card=>card.ra
 const draw=(deck:Card[])=>({card:deck[0]??null,remaining:deck.slice(1)});
 
 export function createHigherLowerGame(players:Player[],rnd:()=>number=Math.random):HigherLowerState{
- return {players,deck:shuffle(createDeck(),rnd),revealedCards:[],dealerIndex:null,round:0,currentCard:null,phase:'chooseDealer',firstGuess:null,hint:null,guessWasCorrect:null,guessStreak:null,guessStreakCount:0,dealerChanged:false,playerSips:0,dealerSips:0};
+ return {players,deck:shuffle(createDeck(),rnd),revealedCards:[],dealerIndex:null,guesserIndex:null,round:0,currentCard:null,phase:'chooseDealer',firstGuess:null,hint:null,guessWasCorrect:null,guessStreak:null,guessStreakCount:0,dealerChanged:false,playerSips:0,dealerSips:0};
 }
 
 export function chooseDealer(s:HigherLowerState,dealerIndex:number):HigherLowerState{
  if(s.phase!=='chooseDealer'||!Number.isInteger(dealerIndex)||dealerIndex<0||dealerIndex>=s.players.length)return s;
  const {card,remaining}=draw(s.deck);
  if(!card)return {...s,phase:'over'};
- return {...s,deck:remaining,dealerIndex,currentCard:card,phase:'firstGuess'};
+ return {...s,deck:remaining,dealerIndex,guesserIndex:(dealerIndex+1)%s.players.length,currentCard:card,phase:'firstGuess'};
 }
 
 export function guessRank(s:HigherLowerState,guess:Rank):HigherLowerState{
@@ -61,12 +62,16 @@ export function nextHigherLowerRound(s:HigherLowerState):HigherLowerState{
  const guessStreakCount=s.guessStreak===guessStreak?s.guessStreakCount+1:1;
  const dealerChanged=guessStreakCount===3&&s.players.length>1&&s.deck.length>0;
  const dealerIndex=dealerChanged?(s.dealerIndex+1)%s.players.length:s.dealerIndex;
+ let guesserIndex=s.guesserIndex;
+ if(guesserIndex!==null&&s.players.length>1){
+  do guesserIndex=(guesserIndex+1)%s.players.length; while(guesserIndex===dealerIndex);
+ }
  const nextGuessStreak=dealerChanged?null:guessStreak;
  const nextGuessStreakCount=dealerChanged?0:guessStreakCount;
  if(!s.deck.length)return {...s,round,guessStreak:nextGuessStreak,guessStreakCount:nextGuessStreakCount,dealerChanged:false,phase:'over'};
  const {card,remaining}=draw(s.deck);
  if(!card)return {...s,round,phase:'over'};
- return {...s,deck:remaining,dealerIndex,round,currentCard:card,phase:'firstGuess',firstGuess:null,hint:null,guessWasCorrect:null,guessStreak:nextGuessStreak,guessStreakCount:nextGuessStreakCount,dealerChanged,playerSips:0,dealerSips:0};
+ return {...s,deck:remaining,dealerIndex,guesserIndex,round,currentCard:card,phase:'firstGuess',firstGuess:null,hint:null,guessWasCorrect:null,guessStreak:nextGuessStreak,guessStreakCount:nextGuessStreakCount,dealerChanged,playerSips:0,dealerSips:0};
 }
 
 export function dismissDealerChange(s:HigherLowerState):HigherLowerState{
