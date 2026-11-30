@@ -31,7 +31,7 @@ export default function HigherLowerGame({players,onExit,onRestart}:{players:Play
  const [s,setS]=useState(()=>createHigherLowerGame(players));
  const [selectedDealer,setSelectedDealer]=useState<number|null>(null);
  const dealer=s.dealerIndex===null?null:s.players[s.dealerIndex];
- const guesser=s.dealerIndex===null?null:s.players[(s.dealerIndex+1)%s.players.length];
+ const guesser=s.guesserIndex===null?null:s.players[s.guesserIndex];
  const previousDealer=s.dealerIndex===null?null:s.players[(s.dealerIndex+s.players.length-1)%s.players.length];
  const revealed=s.phase==='result';
  const exit=()=>{if(window.confirm('Leave this game?'))onExit();};

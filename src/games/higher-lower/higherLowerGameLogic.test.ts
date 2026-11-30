@@ -70,6 +70,17 @@ describe('Higher or Lower logic',()=>{
   expect(game).toMatchObject({dealerIndex:1,guessStreak:null,guessStreakCount:0,dealerChanged:true});
   expect(dismissDealerChange(game)).toMatchObject({dealerIndex:1,dealerChanged:false});
  });
+ it('advances the guesser after every card while skipping the dealer',()=>{
+  let game=startedGame();
+  expect(game.guesserIndex).toBe(1);
+  game=nextHigherLowerRound(finishRound(game,'right'));
+  expect(game.guesserIndex).toBe(2);
+  game=nextHigherLowerRound(finishRound(game,'right'));
+  expect(game.guesserIndex).toBe(1);
+  game=nextHigherLowerRound(finishRound(game,'right'));
+  expect(game.dealerIndex).toBe(1);
+  expect(game.guesserIndex).toBe(2);
+ });
  it('resets a wrong streak when a card is guessed correctly',()=>{
   let game=startedGame();
   game=nextHigherLowerRound(finishRound(game,'wrong'));
